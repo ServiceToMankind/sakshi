@@ -2608,7 +2608,7 @@
       "attempts": 0,
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "outcome": "staged_pending"
+      "outcome": "published"
     },
     "27afa76eaecb122cb482fe2671a4daa48e54bf47111d2aea9f28238646539221": {
       "attempts": 0,
@@ -15808,7 +15808,7 @@
       "attempts": 0,
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
-      "outcome": "staged_pending"
+      "outcome": "published"
     },
     "f11a8f4d7667d91d8f05ebd63e2cb12b6c88bd2a5af0d28a24eb9bc57744ca0a": {
       "attempts": 0,
