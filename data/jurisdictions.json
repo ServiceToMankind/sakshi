@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T00:00:00Z",
+  "generated_at": "2026-11-29T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 0,
       "district": "Delhi",
       "longest_pending": {
-        "days": 330,
+        "days": 331,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 48,
+      "median_pending_days": 49,
       "pre_chargesheet": 9,
       "state": "DL",
       "total": 41,
@@ -117,10 +117,10 @@
       "convictions": 2,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 424,
+        "days": 425,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 424,
+      "median_pending_days": 425,
       "state": "TN",
       "total": 6,
       "under_trial": 1,
@@ -137,6 +137,21 @@
       "total": 6,
       "under_trial": 0,
       "under_trial_pct": 0
+    },
+    {
+      "acquittals": 1,
+      "convictions": 0,
+      "district": "East",
+      "longest_pending": {
+        "days": 555,
+        "id": "SKS-2025-DL-000002"
+      },
+      "median_pending_days": 332,
+      "pre_chargesheet": 2,
+      "state": "DL",
+      "total": 5,
+      "under_trial": 1,
+      "under_trial_pct": 20
     },
     {
       "acquittals": 0,
@@ -271,21 +286,6 @@
       "under_trial_pct": 40
     },
     {
-      "acquittals": 1,
-      "convictions": 0,
-      "district": "East",
-      "longest_pending": {
-        "days": 554,
-        "id": "SKS-2025-DL-000002"
-      },
-      "median_pending_days": 331,
-      "pre_chargesheet": 1,
-      "state": "DL",
-      "total": 4,
-      "under_trial": 1,
-      "under_trial_pct": 25
-    },
-    {
       "acquittals": 0,
       "convictions": 0,
       "district": "North West Delhi",
@@ -302,10 +302,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1525,
+        "days": 1526,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 812,
+      "median_pending_days": 813,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -1591,6 +1591,17 @@
       "longest_pending": null,
       "median_pending_days": null,
       "state": "KA",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 1,
+      "district": "Kozhikode",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "KL",
       "total": 1,
       "under_trial": 0,
       "under_trial_pct": 0
