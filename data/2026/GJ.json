@@ -1,5 +1,33 @@
 [
   {
+    "accused_count": 1,
+    "category": "harassment",
+    "confidence": 0.92,
+    "days_since_reported": 0,
+    "district": "Vadodara",
+    "first_published": "2026-11-30",
+    "id": "SKS-2026-GJ-000009",
+    "incident_reported_date": "2026-11-30",
+    "institutional_actions": [],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Amar Ujala",
+        "retrieved": "2026-11-30",
+        "source_type": "news_article",
+        "url": "https://www.amarujala.com/entertainment/bollywood/swara-bhaskar-shared-post-on-bhuvan-bam-parul-university-controversy-2026-11-30",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "GJ",
+    "status": "FIR_FILED",
+    "summary": "A comedian allegedly made obscene remarks and gestures during a live show at a university. One male comedian was accused of performing obscene humor during the event. The incident occurred at a university campus in Vadodara district. University authorities filed a police complaint regarding the performance. Police registered an official report following the complaint.",
+    "title": "Police file FIR against comedian over obscene remarks at university event",
+    "verification_note": "Approved genuine reported case of sexual harassment and obscenity involving an FIR filed in Vadodara, Gujarat.",
+    "verified": true
+  },
+  {
     "accused_count": 11,
     "category": "rape",
     "confidence": 0.95,
@@ -7,7 +35,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Dahod",
     "first_published": "2026-11-17",
     "id": "SKS-2026-GJ-000008",
@@ -39,7 +67,7 @@
     "accused_count": 9,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 53,
+    "days_since_reported": 54,
     "district": "Surendranagar",
     "first_published": "2026-10-11",
     "id": "SKS-2026-GJ-000005",
@@ -68,7 +96,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 59,
+    "days_since_reported": 60,
     "district": "Amreli",
     "fir_ref": {
       "station": "Jafrabad Police Station"
@@ -102,7 +130,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 88,
+    "days_since_reported": 89,
     "district": "Surat",
     "first_published": "2026-09-02",
     "id": "SKS-2026-GJ-000003",
@@ -131,7 +159,7 @@
     "accused_count": 5,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "UNKNOWN",
     "first_published": "2026-09-01",
     "id": "SKS-2026-GJ-000002",
@@ -159,7 +187,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "Unknown",
     "first_published": "2026-09-27",
     "id": "SKS-2026-GJ-000004",
@@ -186,7 +214,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 120,
+    "days_since_reported": 121,
     "district": "Surat",
     "first_published": "2026-08-29",
     "id": "SKS-2026-GJ-000001",

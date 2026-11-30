@@ -1,0 +1,60 @@
+[
+  {
+    "accused_count": 4,
+    "category": "pocso",
+    "cnr": "MPHC010168862026",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Madhya Pradesh",
+      "next_hearing": null
+    },
+    "days_since_reported": 851,
+    "district": "Anuppur",
+    "fir_ref": {
+      "number": "438/2024",
+      "station": "Chorhata"
+    },
+    "first_published": "2026-11-30",
+    "id": "SKS-2024-MP-000001",
+    "incident_reported_date": "2024-08",
+    "institutional_actions": [
+      "convicted",
+      "appeal_filed",
+      "bail_granted",
+      "bail_denied"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 5",
+      "POCSO 6",
+      "POCSO 16",
+      "POCSO 17",
+      "BNS 64(2)(M)",
+      "BNS 137(2)",
+      "BNS 87",
+      "BNS 61(2)"
+    ],
+    "sentence_years": 20,
+    "sources": [
+      {
+        "publisher": "Madhya Pradesh High Court",
+        "retrieved": "2026-11-30",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/17805620/",
+        "url_carries_identifying_slug": true
+      },
+      {
+        "publisher": "Madhya Pradesh High Court",
+        "retrieved": "2026-11-30",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/182112770/",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "MP",
+    "status": "APPEAL_PENDING",
+    "summary": "In August 2024, four people were accused of the aggravated penetrative assault on a child in Anuppur, Madhya Pradesh. The charges also include kidnapping, abduction, criminal conspiracy and abetment. Bail was granted. Bail was denied. The accused were convicted and sentenced each to 20 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — Anuppur (2024) — appeal pending",
+    "verified": true
+  }
+]
