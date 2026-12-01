@@ -1,0 +1,48 @@
+[
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Fast Track Special Court for Expeditious Trial and Disposal of Rape and POCSO Act Cases, LB Nagar",
+      "next_hearing": null
+    },
+    "days_since_reported": 579,
+    "district": "Hyderabad",
+    "fir_ref": {
+      "station": "Nagole"
+    },
+    "first_published": "2026-12-01",
+    "id": "SKS-2025-TG-000001",
+    "incident_reported_date": "2025-05",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "convicted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "BNS 78",
+      "BNS 351(2)",
+      "POCSO 11",
+      "POCSO 12"
+    ],
+    "repeat_offence": true,
+    "sentence_years": 2,
+    "sources": [
+      {
+        "publisher": "The Hindu",
+        "retrieved": "2026-12-01",
+        "source_type": "news_article",
+        "url": "https://www.thehindu.com/news/national/telangana/man-sentenced-to-two-year-ri-in-pocso-case-in-hyderabad/article71760889.ece",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "TG",
+    "status": "CONVICTED",
+    "summary": "In May 2025, one person was arrested in Hyderabad, Telangana for the sexual assault of a child. The charges also include criminal intimidation and stalking. A weapon was used or a threat was made. The accused is recorded as a repeat offender. Police have filed a chargesheet. The accused was convicted and sentenced to 2 years in prison. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Sexual assault of a child — Hyderabad (2025) — convicted, 2 years",
+    "verified": true,
+    "weapon_or_threat": true
+  }
+]
