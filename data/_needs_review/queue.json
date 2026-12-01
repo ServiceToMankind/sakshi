@@ -333,5 +333,39 @@
       "title": "Rape of a minor — Ujjain (2026) — convicted, 20 years",
       "summary": "In October 2026, one person was accused of the rape of a minor in Ujjain, Madhya Pradesh. The charges also include causing hurt and criminal intimidation. A weapon was used or a threat was made. Police have filed a chargesheet. The accused was convicted and sentenced to 20 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "DL",
+      "district": "Delhi",
+      "incident_reported_date": "2026-12-01",
+      "offence_sections": [],
+      "category": "sexual_assault",
+      "minor_involved": false,
+      "status": "UNKNOWN",
+      "accused_count": 1,
+      "institutional_actions": [],
+      "court": {
+        "name": "Patiala House Courts",
+        "next_hearing": null
+      },
+      "title": "Delhi court reserves order on plea seeking FIR against police officer",
+      "summary": "A woman reported being touched inappropriately during a public protest. One police officer was accused of committing the act. The alleged incident occurred in Delhi. Police submitted an inquiry report finding no evidence to support the claim. A local court reserved its order on the request to register a case.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/news-updates/woman-journalist-wanted-to-become-famous-accused-acp-vivek-bhagat-of-sexual-assault-to-gain-public-sympathy-delhi-police-tells-court-560821",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-01",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "verification_note": "The source reports on court proceedings regarding a sexual assault complaint against a police officer at Patiala House Courts, Delhi."
+    }
   }
 ]

@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-30T00:00:00Z",
+  "generated_at": "2026-12-01T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 0,
       "district": "Delhi",
       "longest_pending": {
-        "days": 332,
+        "days": 333,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 50,
+      "median_pending_days": 51,
       "pre_chargesheet": 9,
       "state": "DL",
       "total": 41,
@@ -18,13 +18,13 @@
     },
     {
       "acquittals": 0,
-      "convictions": 2,
+      "convictions": 3,
       "district": "Hyderabad",
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 12,
       "state": "TG",
-      "total": 21,
+      "total": 22,
       "under_trial": 3,
       "under_trial_pct": 14
     },
@@ -115,12 +115,24 @@
     {
       "acquittals": 0,
       "convictions": 2,
+      "district": "Khammam",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 2,
+      "state": "TG",
+      "total": 6,
+      "under_trial": 1,
+      "under_trial_pct": 17
+    },
+    {
+      "acquittals": 0,
+      "convictions": 2,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 426,
+        "days": 427,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 426,
+      "median_pending_days": 427,
       "state": "TN",
       "total": 6,
       "under_trial": 1,
@@ -143,10 +155,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 556,
+        "days": 557,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 333,
+      "median_pending_days": 334,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -227,18 +239,6 @@
     },
     {
       "acquittals": 0,
-      "convictions": 1,
-      "district": "Khammam",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
-      "state": "TG",
-      "total": 5,
-      "under_trial": 1,
-      "under_trial_pct": 20
-    },
-    {
-      "acquittals": 0,
       "convictions": 0,
       "district": "Medchal-Malkajgiri",
       "longest_pending": null,
@@ -302,10 +302,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1527,
+        "days": 1528,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 814,
+      "median_pending_days": 815,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -517,6 +517,18 @@
       "total": 3,
       "under_trial": 2,
       "under_trial_pct": 67
+    },
+    {
+      "acquittals": 0,
+      "convictions": 1,
+      "district": "Tiruchirappalli",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
+      "state": "TN",
+      "total": 3,
+      "under_trial": 0,
+      "under_trial_pct": 0
     },
     {
       "acquittals": 0,
@@ -982,11 +994,10 @@
     },
     {
       "acquittals": 0,
-      "convictions": 0,
-      "district": "Tiruchirappalli",
+      "convictions": 1,
+      "district": "Tiruppur",
       "longest_pending": null,
       "median_pending_days": null,
-      "pre_chargesheet": 1,
       "state": "TN",
       "total": 2,
       "under_trial": 0,
@@ -995,9 +1006,10 @@
     {
       "acquittals": 0,
       "convictions": 1,
-      "district": "Tiruppur",
+      "district": "Villupuram",
       "longest_pending": null,
       "median_pending_days": null,
+      "pre_chargesheet": 1,
       "state": "TN",
       "total": 2,
       "under_trial": 0,
@@ -2168,18 +2180,6 @@
       "district": "Tiruvarur",
       "longest_pending": null,
       "median_pending_days": null,
-      "state": "TN",
-      "total": 1,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
-      "district": "Villupuram",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 1,
       "state": "TN",
       "total": 1,
       "under_trial": 0,
