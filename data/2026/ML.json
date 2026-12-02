@@ -1,0 +1,37 @@
+[
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Shillong Sessions Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 1,
+    "district": "East Khasi Hills",
+    "first_published": "2026-12-02",
+    "id": "SKS-2026-ML-000001",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "bail_denied"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-02",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/meghalaya-minister-sanbor-shullai-booked-for-rape-wrongful-confinement-offences-under-pocso-act-101796188487993.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "ML",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, one person was accused of the child sexual offence in East Khasi Hills, Meghalaya. Bail was denied. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — East Khasi Hills (2026) — FIR filed",
+    "verified": true
+  }
+]
