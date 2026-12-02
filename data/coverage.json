@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "trackability": {
-    "total": 493,
+    "total": 497,
     "court_anchored": 124,
-    "rate": 0.2515
+    "rate": 0.2495
   },
   "states_covered": 25,
   "states_total": 36,
@@ -46,7 +46,7 @@
     },
     "DL": {
       "active_sources": 3,
-      "records": 109,
+      "records": 110,
       "declared_gap": false
     },
     "DN": {
@@ -111,7 +111,7 @@
     },
     "ML": {
       "active_sources": 1,
-      "records": 1,
+      "records": 2,
       "declared_gap": false
     },
     "MN": {
@@ -161,7 +161,7 @@
     },
     "TG": {
       "active_sources": 4,
-      "records": 66,
+      "records": 68,
       "declared_gap": false
     },
     "TN": {

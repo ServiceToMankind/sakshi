@@ -367,5 +367,85 @@
       "verified": true,
       "verification_note": "The source reports on court proceedings regarding a sexual assault complaint against a police officer at Patiala House Courts, Delhi."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "BR",
+      "district": "Unspecified",
+      "incident_reported_date": "2026-12-02",
+      "offence_sections": [
+        "IPC 376(1)",
+        "IPC 511"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "CONVICTED",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "convicted",
+        "acquitted"
+      ],
+      "sentence_years": 5,
+      "court": {
+        "name": "Supreme Court of India",
+        "next_hearing": null
+      },
+      "title": "Supreme Court alters man's rape conviction to attempted rape",
+      "summary": "A man was accused of sexually assaulting a woman after forcibly dragging her to a secluded place. The trial court initially convicted one man of rape, which the high court upheld. The Supreme Court found no medical or DNA evidence linking him to the assault and reduced the charge to attempted rape. The court sentenced him to five years of imprisonment and released him for time served. The case is now closed.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/supreme-court/medical-examination-dna-profiling-of-accused-significant-in-sexual-assault-cases-supreme-court-alters-rape-conviction-to-rape-attempt-560949",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-02"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved as the source describes a genuine Supreme Court judgment modifying a rape conviction to attempted rape."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "UP",
+      "district": "Ghaziabad",
+      "incident_reported_date": "1982-09",
+      "offence_sections": [
+        "IPC 302",
+        "IPC 376"
+      ],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "ACQUITTED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "convicted",
+        "acquitted"
+      ],
+      "court": {
+        "name": "Allahabad High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-man-1982-rape-murder-case-semen-sample-560909",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-02",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Rape involving a minor — Ghaziabad (1982) — acquitted",
+      "summary": "In September 1982, one person was accused of the rape involving a minor in Ghaziabad, Uttar Pradesh. The charges also include murder. The accused was convicted, and later acquitted. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]
