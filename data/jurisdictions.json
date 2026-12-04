@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T00:00:00Z",
+  "generated_at": "2026-12-04T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 0,
       "district": "Delhi",
       "longest_pending": {
-        "days": 334,
+        "days": 336,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 52,
+      "median_pending_days": 54,
       "pre_chargesheet": 9,
       "state": "DL",
       "total": 41,
@@ -54,13 +54,13 @@
     },
     {
       "acquittals": 1,
-      "convictions": 2,
+      "convictions": 3,
       "district": "New Delhi",
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 2,
       "state": "DL",
-      "total": 12,
+      "total": 13,
       "under_trial": 1,
       "under_trial_pct": 8
     },
@@ -129,10 +129,10 @@
       "convictions": 2,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 428,
+        "days": 430,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 428,
+      "median_pending_days": 430,
       "state": "TN",
       "total": 6,
       "under_trial": 1,
@@ -155,10 +155,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 558,
+        "days": 560,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 335,
+      "median_pending_days": 337,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -313,10 +313,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1529,
+        "days": 1531,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 816,
+      "median_pending_days": 818,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -355,6 +355,18 @@
       "total": 4,
       "under_trial": 3,
       "under_trial_pct": 75
+    },
+    {
+      "acquittals": 0,
+      "convictions": 2,
+      "district": "Tiruchirappalli",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
+      "state": "TN",
+      "total": 4,
+      "under_trial": 0,
+      "under_trial_pct": 0
     },
     {
       "acquittals": 1,
@@ -496,6 +508,17 @@
       "under_trial_pct": 0
     },
     {
+      "acquittals": 1,
+      "convictions": 2,
+      "district": "Cuddalore",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "TN",
+      "total": 3,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
       "acquittals": 0,
       "convictions": 1,
       "district": "Kanyakumari",
@@ -517,18 +540,6 @@
       "total": 3,
       "under_trial": 2,
       "under_trial_pct": 67
-    },
-    {
-      "acquittals": 0,
-      "convictions": 1,
-      "district": "Tiruchirappalli",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 1,
-      "state": "TN",
-      "total": 3,
-      "under_trial": 0,
-      "under_trial_pct": 0
     },
     {
       "acquittals": 0,
@@ -932,17 +943,6 @@
       "total": 2,
       "under_trial": 2,
       "under_trial_pct": 100
-    },
-    {
-      "acquittals": 1,
-      "convictions": 1,
-      "district": "Cuddalore",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "state": "TN",
-      "total": 2,
-      "under_trial": 0,
-      "under_trial_pct": 0
     },
     {
       "acquittals": 0,
@@ -1861,6 +1861,17 @@
     {
       "acquittals": 0,
       "convictions": 0,
+      "district": "Satna",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "MP",
+      "total": 1,
+      "under_trial": 1,
+      "under_trial_pct": 100
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
       "district": "Seoni",
       "longest_pending": null,
       "median_pending_days": null,
@@ -2259,6 +2270,18 @@
       "acquittals": 0,
       "convictions": 0,
       "district": "Amroha",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
+      "state": "UP",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Ayodhya",
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 1,
