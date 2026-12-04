@@ -1,6 +1,6 @@
 {
-  "aggravated_total": 111,
-  "generated_at": "2026-12-02T00:00:00Z",
+  "aggravated_total": 115,
+  "generated_at": "2026-12-04T00:00:00Z",
   "monthly_trend": [
     {
       "count": 0,
@@ -95,21 +95,13 @@
       "month": "2026-11"
     },
     {
-      "count": 6,
+      "count": 9,
       "month": "2026-12"
     }
   ],
   "scale": {
-    "cumulative_total": 497,
+    "cumulative_total": 502,
     "daily": [
-      {
-        "count": 0,
-        "date": "2026-08-05"
-      },
-      {
-        "count": 1,
-        "date": "2026-08-06"
-      },
       {
         "count": 0,
         "date": "2026-08-07"
@@ -581,28 +573,36 @@
       {
         "count": 4,
         "date": "2026-12-02"
+      },
+      {
+        "count": 0,
+        "date": "2026-12-03"
+      },
+      {
+        "count": 5,
+        "date": "2026-12-04"
       }
     ],
-    "this_week": 33
+    "this_week": 25
   },
   "severity_counts": {
-    "Aggravated penetrative assault on a child": 76,
+    "Aggravated penetrative assault on a child": 78,
     "Assault to outrage modesty": 9,
     "Child sexual offence": 106,
     "Gang rape": 9,
     "Gang rape of a minor": 5,
     "Penetrative assault on a child": 14,
     "Rape": 19,
-    "Rape of a minor": 6,
+    "Rape of a minor": 8,
     "Rape resulting in death or persistent vegetative state": 1,
-    "Sexual assault of a child": 13
+    "Sexual assault of a child": 14
   },
   "state_counts": {
     "AP": 3,
     "AS": 5,
     "BR": 14,
     "CT": 4,
-    "DL": 110,
+    "DL": 111,
     "GA": 7,
     "GJ": 10,
     "HR": 19,
@@ -613,14 +613,14 @@
     "MH": 15,
     "ML": 2,
     "MN": 2,
-    "MP": 47,
+    "MP": 48,
     "OD": 4,
     "PB": 6,
     "RJ": 6,
     "TG": 68,
-    "TN": 84,
+    "TN": 86,
     "TR": 3,
-    "UP": 23,
+    "UP": 24,
     "UT": 1,
     "WB": 10
   },
@@ -629,73 +629,73 @@
     "APPEAL_PENDING": 31,
     "CHARGESHEETED": 6,
     "CLOSED": 7,
-    "CONVICTED": 83,
-    "FIR_FILED": 183,
+    "CONVICTED": 86,
+    "FIR_FILED": 184,
     "QUASHED": 9,
-    "UNDER_TRIAL": 91,
+    "UNDER_TRIAL": 92,
     "UNKNOWN": 75
   },
   "top_longest_pending": [
     {
-      "days_since_reported": 1529,
+      "days_since_reported": 1531,
       "district": "South West",
       "id": "SKS-2022-DL-000001",
       "incident_reported_date": "2022-09-25"
     },
     {
-      "days_since_reported": 558,
+      "days_since_reported": 560,
       "district": "East",
       "id": "SKS-2025-DL-000002",
       "incident_reported_date": "2025-05-23"
     },
     {
-      "days_since_reported": 428,
+      "days_since_reported": 430,
       "district": "Tiruvannamalai",
       "id": "SKS-2025-TN-000001",
       "incident_reported_date": "2025-09-30"
     },
     {
-      "days_since_reported": 334,
+      "days_since_reported": 336,
       "district": "Delhi",
       "id": "SKS-2026-DL-000066",
       "incident_reported_date": "2026-01-02"
     },
     {
-      "days_since_reported": 231,
+      "days_since_reported": 233,
       "district": "Delhi",
       "id": "SKS-2026-DL-000085",
       "incident_reported_date": "2026-04-15"
     },
     {
-      "days_since_reported": 113,
+      "days_since_reported": 115,
       "district": "East",
       "id": "SKS-2026-DL-000071",
       "incident_reported_date": "2026-08-11"
     },
     {
-      "days_since_reported": 104,
+      "days_since_reported": 106,
       "district": "South West",
       "id": "SKS-2026-DL-000014",
       "incident_reported_date": "2026-08-20"
     },
     {
-      "days_since_reported": 56,
+      "days_since_reported": 58,
       "district": "Delhi",
       "id": "SKS-2026-DL-000044",
       "incident_reported_date": "2026-10-07"
     },
     {
-      "days_since_reported": 48,
+      "days_since_reported": 50,
       "district": "Delhi",
       "id": "SKS-2026-DL-000064",
       "incident_reported_date": "2026-10-15"
     },
     {
-      "days_since_reported": 39,
+      "days_since_reported": 41,
       "district": "Delhi",
       "id": "SKS-2026-DL-000062",
       "incident_reported_date": "2026-10-24"
     }
   ],
-  "total": 497
+  "total": 502
 }

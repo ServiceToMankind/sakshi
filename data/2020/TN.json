@@ -8,7 +8,7 @@
       "name": "Madras High Court",
       "next_hearing": null
     },
-    "days_since_reported": 2314,
+    "days_since_reported": 2316,
     "district": "Tiruchirappalli",
     "fir_ref": {
       "number": "18/2020",
@@ -39,6 +39,56 @@
         "retrieved": "2026-12-01",
         "source_type": "court",
         "url": "https://indiankanoon.org/doc/177706094/",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "TN",
+    "status": "CONVICTED",
+    "summary": "In August 2020, three people were arrested in Tiruchirappalli, Tamil Nadu for the aggravated penetrative assault on a child. The charges also include house trespass and criminal intimidation. A weapon was used or a threat was made. Police have filed a chargesheet. The accused were convicted and sentenced each to 20 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — Tiruchirappalli (2020) — convicted, 20 years",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
+    "accused_count": 3,
+    "category": "pocso",
+    "cnr": "HCMD010335022025",
+    "confidence": 0.95,
+    "court": {
+      "name": "Madras High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 2316,
+    "district": "Tiruchirappalli",
+    "fir_ref": {
+      "number": "18/2020",
+      "station": "All Women Police Station, Srirangam"
+    },
+    "first_published": "2026-12-04",
+    "id": "SKS-2020-TN-000002",
+    "incident_reported_date": "2020-08",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "convicted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 450",
+      "IPC 376DA",
+      "IPC 376AB",
+      "IPC 506(I)",
+      "POCSO 5(G)",
+      "POCSO 6"
+    ],
+    "sentence_years": 20,
+    "sources": [
+      {
+        "publisher": "Madras High Court",
+        "retrieved": "2026-12-04",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/115332026/",
         "url_carries_identifying_slug": true
       }
     ],

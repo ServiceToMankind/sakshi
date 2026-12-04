@@ -1,0 +1,48 @@
+[
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "HCMA010284332020",
+    "confidence": 0.95,
+    "court": {
+      "name": "Madras High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 3078,
+    "district": "Cuddalore",
+    "fir_ref": {
+      "number": "20/2018",
+      "station": "Viruthachalam All Women Police Station"
+    },
+    "first_published": "2026-12-04",
+    "id": "SKS-2018-TN-000001",
+    "incident_reported_date": "2018-07",
+    "institutional_actions": [
+      "chargesheet_filed",
+      "convicted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 6",
+      "POCSO 9(M)",
+      "POCSO 10",
+      "IPC 376AB"
+    ],
+    "sentence_years": 7,
+    "sources": [
+      {
+        "publisher": "Madras High Court",
+        "retrieved": "2026-12-04",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/142282927/",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "TN",
+    "status": "CONVICTED",
+    "summary": "In July 2018, one person was accused of the aggravated penetrative assault on a child in Cuddalore, Tamil Nadu. Police have filed a chargesheet. The accused was convicted and sentenced to 7 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — Cuddalore (2018) — convicted, 7 years",
+    "verified": true
+  }
+]
