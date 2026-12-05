@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "trackability": {
-    "total": 502,
+    "total": 504,
     "court_anchored": 128,
-    "rate": 0.255
+    "rate": 0.254
   },
   "states_covered": 25,
   "states_total": 36,
@@ -161,7 +161,7 @@
     },
     "TG": {
       "active_sources": 4,
-      "records": 68,
+      "records": 70,
       "declared_gap": false
     },
     "TN": {

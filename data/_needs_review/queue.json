@@ -447,5 +447,43 @@
       "title": "Rape involving a minor — Ghaziabad (1982) — acquitted",
       "summary": "In September 1982, one person was accused of the rape involving a minor in Ghaziabad, Uttar Pradesh. The charges also include murder. The accused was convicted, and later acquitted. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KA",
+      "district": "Unknown",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "POCSO 11",
+        "POCSO 11(IV)"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CHARGESHEETED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "chargesheet_filed"
+      ],
+      "court": {
+        "name": "Karnataka High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-mere-expression-love-desire-marry-sexual-harassment-pocso-act-561193",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-05",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Child sexual offence — Karnataka (2026) — chargesheet filed",
+      "summary": "In December 2026, one person was accused of the child sexual offence in Karnataka. Police have filed a chargesheet. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]
