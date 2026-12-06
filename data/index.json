@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:00:00Z",
+  "generated_at": "2026-12-06T00:00:00Z",
   "shards": [
     {
       "bytes": 1750,
@@ -422,9 +422,9 @@
       "year": "2025"
     },
     {
-      "bytes": 3400,
+      "bytes": 4424,
       "path": "2026/AP.json",
-      "records": 3,
+      "records": 4,
       "state": "AP",
       "year": "2026"
     },
@@ -450,7 +450,7 @@
       "year": "2026"
     },
     {
-      "bytes": 105015,
+      "bytes": 105016,
       "path": "2026/DL.json",
       "records": 81,
       "state": "DL",
@@ -492,9 +492,9 @@
       "year": "2026"
     },
     {
-      "bytes": 12618,
+      "bytes": 14368,
       "path": "2026/KA.json",
-      "records": 10,
+      "records": 11,
       "state": "KA",
       "year": "2026"
     },
@@ -562,9 +562,9 @@
       "year": "2026"
     },
     {
-      "bytes": 81900,
+      "bytes": 84458,
       "path": "2026/TN.json",
-      "records": 68,
+      "records": 70,
       "state": "TN",
       "year": "2026"
     },
@@ -576,9 +576,9 @@
       "year": "2026"
     },
     {
-      "bytes": 23472,
+      "bytes": 24855,
       "path": "2026/UP.json",
-      "records": 20,
+      "records": 21,
       "state": "UP",
       "year": "2026"
     },
