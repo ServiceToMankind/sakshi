@@ -485,5 +485,40 @@
       "title": "Child sexual offence — Karnataka (2026) — chargesheet filed",
       "summary": "In December 2026, one person was accused of the child sexual offence in Karnataka. Police have filed a chargesheet. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "state": "ML",
+      "district": "Not stated",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "sexual_assault",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "bail_granted"
+      ],
+      "court": {
+        "name": "Meghalaya High Court",
+        "next_hearing": null
+      },
+      "title": "Sexual assault involving a minor — Not stated (2026) — FIR filed",
+      "summary": "In December 2026, one person was accused of the sexual assault involving a minor in Not stated, Meghalaya. Bail was granted. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/meghalaya-high-court/meghalaya-high-court-interim-bail-to-state-minister-sanbor-shullai-booked-sexual-assault-case-561349",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-06",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
   }
 ]
