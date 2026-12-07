@@ -333,5 +333,164 @@
       "title": "Rape of a minor — Ujjain (2026) — convicted, 20 years",
       "summary": "In October 2026, one person was accused of the rape of a minor in Ujjain, Madhya Pradesh. The charges also include causing hurt and criminal intimidation. A weapon was used or a threat was made. Police have filed a chargesheet. The accused was convicted and sentenced to 20 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "state": "GJ",
+      "district": "Not stated",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "APPEAL_PENDING",
+      "accused_count": 11,
+      "institutional_actions": [
+        "convicted",
+        "bail_granted",
+        "appeal_filed"
+      ],
+      "court": {
+        "name": "Supreme Court of India",
+        "next_hearing": null
+      },
+      "title": "Rape involving a minor — Not stated (2026) — appeal pending",
+      "summary": "In December 2026, 11 people were accused of the rape involving a minor in Not stated, Gujarat. Bail was granted. The accused were convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/india/sc-makes-bilkis-bano-party-in-appeals-filed-by-gujarat-riots-gangrape-convicts/articleshow/136517383.cms",
+          "publisher": "The Times of India",
+          "source_type": "news_article",
+          "retrieved": "2026-12-07",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "state": "GJ",
+      "district": "Unknown",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "APPEAL_PENDING",
+      "accused_count": 11,
+      "institutional_actions": [
+        "convicted",
+        "bail_granted",
+        "appeal_filed"
+      ],
+      "court": {
+        "name": "Supreme Court of India",
+        "next_hearing": null
+      },
+      "title": "Rape involving a minor — Gujarat (2026) — appeal pending",
+      "summary": "In December 2026, 11 people were accused of the rape involving a minor in Gujarat. Bail was granted. The accused were convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/india-news/bilkis-bano-gets-sc-nod-to-intervene-in-appeals-by-2-men-convicted-of-gangrape-101796623307416.html",
+          "publisher": "Hindustan Times",
+          "source_type": "news_article",
+          "retrieved": "2026-12-07",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KA",
+      "district": "Bengaluru",
+      "incident_reported_date": "2024-08",
+      "offence_sections": [
+        "BNS 137(2)",
+        "BNS 64",
+        "BNS 54",
+        "POCSO 4",
+        "POCSO 6",
+        "POCSO 17"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CHARGESHEETED",
+      "accused_count": 2,
+      "repeat_offence": true,
+      "institutional_actions": [
+        "chargesheet_filed"
+      ],
+      "court": {
+        "name": "Karnataka High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-refuses-quash-pocso-case-married-victim-561444",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-07",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Aggravated penetrative assault on a child — Bengaluru (2024) — chargesheet filed",
+      "summary": "In August 2024, two people were accused of the aggravated penetrative assault on a child in Bengaluru, Karnataka. The charges also include kidnapping and abetment. The accused is recorded as a repeat offender. Police have filed a chargesheet. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Thrikkakara Police Station"
+      },
+      "state": "KL",
+      "district": "Ernakulam",
+      "incident_reported_date": "2026-12-07",
+      "offence_sections": [
+        "IPC 376(2)(N)",
+        "IPC 377"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "ACQUITTED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "arrest_made",
+        "acquitted"
+      ],
+      "court": {
+        "name": "Additional District & Sessions Court, Ernakulam",
+        "next_hearing": null
+      },
+      "title": "Kerala court acquits film director in rape case",
+      "summary": "A court in Ernakulam acquitted a film director of rape and unnatural sex charges. Police had registered an FIR and arrested one man at a movie shooting location. The court noted significant omissions and contradictions in the prosecution's evidence. It found the prosecution failed to prove the case beyond a reasonable doubt. The court acquitted the accused man of all charges.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/news-updates/kerala-court-director-liju-krishna-acquitted-rape-case-561434",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-07"
+        }
+      ],
+      "verified": true,
+      "verification_note": "The candidate record accurately reflects the reported acquittal in a rape case by the Ernakulam court."
+    }
   }
 ]

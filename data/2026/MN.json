@@ -1,12 +1,45 @@
 [
   {
+    "category": "rape",
+    "confidence": 0.95,
+    "court": {
+      "name": "Supreme Court of India",
+      "next_hearing": "2026-12-16"
+    },
+    "days_since_reported": 0,
+    "district": "Thoubal",
+    "first_published": "2026-12-07",
+    "id": "SKS-2026-MN-000003",
+    "incident_reported_date": "2026-12-07",
+    "institutional_actions": [
+      "bail_granted"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-07",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/manipur-sexual-violence-sc-asks-cbi-to-arrange-interpreter-for-recording-of-third-survivor-s-testimony-101796627070429.html"
+      }
+    ],
+    "state": "MN",
+    "status": "UNDER_TRIAL",
+    "summary": "A mob committed gang rape during ethnic violence in May 2023. Multiple accused persons face trial for the assault. The incident occurred in Thoubal district. Federal investigators filed charges, and the Supreme Court directed authorities to provide an interpreter for witness testimony. The trial is currently under way before a special court.",
+    "title": "Supreme Court orders interpreter for witness testimony in Manipur case",
+    "verification_note": "Approved as the record accurately reflects an ongoing judicial proceeding in a reported sexual violence case.",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "category": "sexual_assault",
     "confidence": 0.9,
     "court": {
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 61,
+    "days_since_reported": 62,
     "district": "Unknown",
     "first_published": "2026-10-06",
     "id": "SKS-2026-MN-000001",
@@ -39,7 +72,7 @@
     "accused_count": 13,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 66,
+    "days_since_reported": 67,
     "district": "Bishnupur",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MN-000002",
