@@ -1,0 +1,48 @@
+[
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Madhya Pradesh High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 2716,
+    "district": "West Nimar",
+    "first_published": "2026-12-07",
+    "id": "SKS-2019-MP-000001",
+    "incident_reported_date": "2019-07",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "convicted",
+      "acquitted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 363",
+      "IPC 366",
+      "IPC 376(3)",
+      "IPC 376(2)(N)",
+      "POCSO 6",
+      "POCSO 5(L)",
+      "3(1)(W)(I)",
+      "3(2)(V)",
+      "3(2)(VA)"
+    ],
+    "sources": [
+      {
+        "publisher": "Madhya Pradesh High Court",
+        "retrieved": "2026-12-07",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/198602263/",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "MP",
+    "status": "CONVICTED",
+    "summary": "In July 2019, one person was arrested in West Nimar, Madhya Pradesh for the aggravated penetrative assault on a child. The charges also include kidnapping and abduction. Police have filed a chargesheet. The accused was first acquitted, and later convicted. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — West Nimar (2019) — convicted",
+    "verified": true
+  }
+]
