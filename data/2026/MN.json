@@ -6,7 +6,7 @@
       "name": "Supreme Court of India",
       "next_hearing": "2026-12-16"
     },
-    "days_since_reported": 0,
+    "days_since_reported": 1,
     "district": "Thoubal",
     "first_published": "2026-12-07",
     "id": "SKS-2026-MN-000003",
@@ -39,7 +39,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 62,
+    "days_since_reported": 63,
     "district": "Unknown",
     "first_published": "2026-10-06",
     "id": "SKS-2026-MN-000001",
@@ -72,7 +72,7 @@
     "accused_count": 13,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 67,
+    "days_since_reported": 68,
     "district": "Bishnupur",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MN-000002",
