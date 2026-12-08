@@ -1,12 +1,51 @@
 [
   {
+    "accused_count": 1,
+    "category": "rape",
+    "confidence": 0.95,
+    "court": {
+      "name": "Supreme Court of India",
+      "next_hearing": null
+    },
+    "days_since_reported": 0,
+    "district": "Wayanad",
+    "first_published": "2026-12-08",
+    "id": "SKS-2026-KL-000010",
+    "incident_reported_date": "2026-12-08",
+    "institutional_actions": [
+      "convicted"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "LiveLaw",
+        "retrieved": "2026-12-08",
+        "source_type": "legal_press",
+        "url": "https://www.livelaw.in/supreme-court/child-born-out-of-rape-offence-is-also-victim-supreme-court-directs-compensation-561591"
+      },
+      {
+        "publisher": "Amar Ujala",
+        "retrieved": "2026-12-08",
+        "source_type": "news_article",
+        "url": "https://www.amarujala.com/india-news/supreme-court-says-child-born-out-of-assault-also-entitled-to-compensation-directs-kerala-authority-to-pay-2026-12-08"
+      }
+    ],
+    "state": "KL",
+    "status": "CONVICTED",
+    "summary": "A man committed rape in Wayanad district, resulting in the birth of a child. The perpetrator was convicted and sent to prison. The Supreme Court ruled that the child born out of the crime is also a victim. The court directed legal authorities to pay compensation to both survivors. The court also ordered the convict to contribute five lakh rupees towards the child's welfare.",
+    "title": "Supreme Court orders compensation for rape survivor and child",
+    "verification_note": "The source details a Supreme Court order regarding victim compensation in a specific rape case from Kerala.",
+    "verified": true
+  },
+  {
     "category": "sexual_assault",
     "confidence": 0.95,
     "court": {
       "name": "Kerala High Court",
       "next_hearing": null
     },
-    "days_since_reported": 36,
+    "days_since_reported": 37,
     "district": "Ernakulam",
     "first_published": "2026-11-17",
     "id": "SKS-2026-KL-000006",
@@ -37,7 +76,7 @@
       "name": "Fast Track Special Court, Thrissur",
       "next_hearing": null
     },
-    "days_since_reported": 36,
+    "days_since_reported": 37,
     "district": "Thrissur",
     "first_published": "2026-11-24",
     "id": "SKS-2026-KL-000007",
@@ -73,7 +112,7 @@
       "name": "Kerala High Court",
       "next_hearing": null
     },
-    "days_since_reported": 36,
+    "days_since_reported": 37,
     "district": "Ernakulam",
     "first_published": "2026-11-26",
     "id": "SKS-2026-KL-000008",
@@ -104,7 +143,7 @@
       "name": "Nadapuram Fast Track POCSO Court",
       "next_hearing": null
     },
-    "days_since_reported": 36,
+    "days_since_reported": 37,
     "district": "Kozhikode",
     "first_published": "2026-11-29",
     "id": "SKS-2026-KL-000009",
@@ -139,7 +178,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 38,
+    "days_since_reported": 39,
     "district": "Not specified",
     "first_published": "2026-10-31",
     "id": "SKS-2026-KL-000004",
@@ -171,7 +210,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 48,
+    "days_since_reported": 49,
     "district": "Thiruvananthapuram",
     "first_published": "2026-10-20",
     "id": "SKS-2026-KL-000002",
@@ -200,7 +239,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 97,
+    "days_since_reported": 98,
     "district": "Thiruvananthapuram",
     "first_published": "2026-10-20",
     "id": "SKS-2026-KL-000003",

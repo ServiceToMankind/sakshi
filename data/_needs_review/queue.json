@@ -492,5 +492,45 @@
       "verified": true,
       "verification_note": "The candidate record accurately reflects the reported acquittal in a rape case by the Ernakulam court."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Ranhola Police Station",
+        "number": "Zero FIR"
+      },
+      "state": "DL",
+      "district": "Delhi",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "BNS 64(1)",
+        "POCSO 4"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "institutional_actions": [],
+      "court": {
+        "name": "Delhi High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/she-did-no-wrong-doesnt-deserve-punishment-delhi-high-court-allows-minor-rape-survivor-to-terminate-29-week-pregnancy-561602",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-08",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Penetrative assault on a child — Delhi (2026) — FIR filed",
+      "summary": "In December 2026, one person was accused of the penetrative assault on a child in Delhi. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]

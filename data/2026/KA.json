@@ -3,7 +3,11 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 1,
+    "court": {
+      "name": "Sessions Court, Bengaluru",
+      "next_hearing": "2026-12-09"
+    },
+    "days_since_reported": 2,
     "district": "Bengaluru",
     "fir_ref": {
       "station": "South Women Police Station"
@@ -12,6 +16,7 @@
     "id": "SKS-2026-KA-000011",
     "incident_reported_date": "2026-12-06",
     "institutional_actions": [],
+    "last_status_change": "2026-12-08",
     "minor_involved": false,
     "offence_sections": [
       "BNS 74",
@@ -29,6 +34,12 @@
         "retrieved": "2026-12-06",
         "source_type": "news_article",
         "url": "https://www.amarujala.com/india-news/karnataka-female-doctor-register-fir-against-bjp-mla-ck-rammurti-2026-12-06"
+      },
+      {
+        "publisher": "LiveLaw",
+        "retrieved": "2026-12-08",
+        "source_type": "legal_press",
+        "url": "https://www.livelaw.in/news-updates/bengaluru-court-grants-interim-anticipatory-bail-bjp-legislator-ramamurthy-accused-561584"
       }
     ],
     "state": "KA",
@@ -43,7 +54,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.92,
-    "days_since_reported": 16,
+    "days_since_reported": 17,
     "district": "Haveri",
     "first_published": "2026-11-22",
     "id": "SKS-2026-KA-000010",
@@ -71,7 +82,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 36,
+    "days_since_reported": 37,
     "district": "Dakshina Kannada",
     "fir_ref": {
       "number": "50/2026",
@@ -111,7 +122,7 @@
     "accused_count": 2,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 39,
+    "days_since_reported": 40,
     "district": "Bengaluru",
     "first_published": "2026-10-30",
     "id": "SKS-2026-KA-000008",
@@ -145,7 +156,7 @@
       "name": "Additional Chief Metropolitan Magistrate Court",
       "next_hearing": null
     },
-    "days_since_reported": 56,
+    "days_since_reported": 57,
     "district": "Bengaluru",
     "first_published": "2026-10-13",
     "id": "SKS-2026-KA-000006",
@@ -183,7 +194,7 @@
       "name": "Fast Track Special Court-1",
       "next_hearing": null
     },
-    "days_since_reported": 67,
+    "days_since_reported": 68,
     "district": "Mysuru",
     "first_published": "2026-10-18",
     "id": "SKS-2026-KA-000007",
@@ -219,7 +230,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 88,
+    "days_since_reported": 89,
     "district": "Unknown",
     "first_published": "2026-09-10",
     "id": "SKS-2026-KA-000004",
@@ -245,7 +256,7 @@
   {
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 92,
+    "days_since_reported": 93,
     "district": "Bengaluru",
     "first_published": "2026-09-06",
     "id": "SKS-2026-KA-000003",
@@ -274,7 +285,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 97,
+    "days_since_reported": 98,
     "district": "Bengaluru",
     "first_published": "2026-09-21",
     "id": "SKS-2026-KA-000005",
@@ -303,7 +314,7 @@
     "accused_count": 7,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 112,
+    "days_since_reported": 113,
     "district": "Unknown",
     "first_published": "2026-08-17",
     "id": "SKS-2026-KA-000002",
@@ -332,7 +343,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Bengaluru",
     "first_published": "2026-08-14",
     "id": "SKS-2026-KA-000001",

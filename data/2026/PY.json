@@ -1,0 +1,32 @@
+[
+  {
+    "accused_count": 1,
+    "category": "harassment",
+    "confidence": 0.95,
+    "days_since_reported": 0,
+    "district": "Puducherry",
+    "first_published": "2026-12-08",
+    "id": "SKS-2026-PY-000001",
+    "incident_reported_date": "2026-12-08",
+    "institutional_actions": [
+      "suspension_ordered"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Hindu Tamil Thisai",
+        "retrieved": "2026-12-08",
+        "source_type": "news_article",
+        "url": "https://www.hindutamil.in/news/tamilnadu/professor-suspended-for-sexually-harassing-a-student-at-puducherry-university",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "PY",
+    "status": "UNKNOWN",
+    "summary": "[occupation withheld] allegedly sexually harassed [occupation withheld]. The university administration suspended one [occupation withheld] following [occupation withheld] protests. The incident took place in Puducherry district. An internal complaints committee is inquiring into the matter under UGC rules. The investigation remains under way.",
+    "title": "A university suspends [occupation withheld] over sexual harassment allegations",
+    "verification_note": "The source supports the reported sexual harassment case involving a university professor in Puducherry.",
+    "verified": true
+  }
+]
