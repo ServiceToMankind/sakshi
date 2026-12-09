@@ -8,7 +8,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 7,
+    "days_since_reported": 8,
     "district": "Palamu",
     "fir_ref": {
       "number": "206/2025",
@@ -47,10 +47,40 @@
     "verified": true
   },
   {
+    "accused_count": 6,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 8,
+    "district": "Khunti",
+    "first_published": "2026-12-09",
+    "id": "SKS-2026-JH-000026",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [],
+    "minor_involved": true,
+    "offence_sections": [
+      "BNS",
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-09",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/2-minor-girls-woman-allegedly-gang-raped-by-6-men-in-jharkhands-khunti-search-on-for-accused-101796797675299.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "JH",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, six people were accused of the child sexual offence in Khunti, Jharkhand. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Khunti (2026) — FIR filed",
+    "verified": true
+  },
+  {
     "accused_count": 19,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Ranchi",
     "first_published": "2026-11-15",
     "id": "SKS-2026-JH-000024",
@@ -78,7 +108,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 37,
+    "days_since_reported": 38,
     "district": "Seraikela Kharsawan",
     "fir_ref": {
       "station": "Gamharia"
@@ -116,7 +146,7 @@
       "name": "High Court of Jharkhand",
       "next_hearing": null
     },
-    "days_since_reported": 37,
+    "days_since_reported": 38,
     "district": "Latehar",
     "fir_ref": {
       "number": "22/2026",
@@ -157,7 +187,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 37,
+    "days_since_reported": 38,
     "district": "Simdega",
     "first_published": "2026-11-14",
     "id": "SKS-2026-JH-000022",
@@ -187,7 +217,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 37,
+    "days_since_reported": 38,
     "district": "Ranchi",
     "first_published": "2026-11-15",
     "id": "SKS-2026-JH-000023",
@@ -217,7 +247,7 @@
     "accused_count": 6,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 60,
+    "days_since_reported": 61,
     "district": "Latehar",
     "first_published": "2026-10-11",
     "id": "SKS-2026-JH-000009",
@@ -252,7 +282,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Latehar",
     "fir_ref": {
       "number": "08/2017",
@@ -301,7 +331,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Garhwa",
     "fir_ref": {
       "number": "07/2023",
@@ -345,7 +375,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Chatra",
     "fir_ref": {
       "number": "10/2026",
@@ -394,7 +424,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Godda",
     "fir_ref": {
       "number": "17/2026",
@@ -441,7 +471,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Garhwa",
     "fir_ref": {
       "number": "07/2023",
@@ -481,7 +511,7 @@
     "accused_count": 5,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Chatra",
     "first_published": "2026-10-19",
     "id": "SKS-2026-JH-000019",
@@ -517,7 +547,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 98,
+    "days_since_reported": 99,
     "district": "West Singhbhum",
     "fir_ref": {
       "number": "19/2018",
@@ -560,7 +590,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 98,
+    "days_since_reported": 99,
     "district": "Godda",
     "fir_ref": {
       "number": "17/2026",
@@ -607,7 +637,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 98,
+    "days_since_reported": 99,
     "district": "Ranchi",
     "first_published": "2026-10-12",
     "id": "SKS-2026-JH-000015",
@@ -648,7 +678,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 129,
+    "days_since_reported": 130,
     "district": "Dumka",
     "fir_ref": {
       "number": "198/2025",
@@ -689,7 +719,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 160,
+    "days_since_reported": 161,
     "district": "Ranchi",
     "first_published": "2026-10-12",
     "id": "SKS-2026-JH-000016",
@@ -724,7 +754,7 @@
     "court": {
       "name": "High Court of Jharkhand"
     },
-    "days_since_reported": 282,
+    "days_since_reported": 283,
     "district": "Giridih",
     "fir_ref": {
       "number": "91/2025",
@@ -768,7 +798,7 @@
     "court": {
       "name": "High Court of Jharkhand"
     },
-    "days_since_reported": 282,
+    "days_since_reported": 283,
     "district": "Garhwa",
     "fir_ref": {
       "number": "53/2025",
@@ -812,7 +842,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 282,
+    "days_since_reported": 283,
     "district": "Ranchi",
     "first_published": "2026-08-12",
     "id": "SKS-2026-JH-000005",
@@ -851,7 +881,7 @@
       "name": "Jharkhand High Court",
       "next_hearing": null
     },
-    "days_since_reported": 282,
+    "days_since_reported": 283,
     "district": "Garhwa",
     "fir_ref": {
       "number": "103/2025",
@@ -897,7 +927,7 @@
     "court": {
       "name": "High Court of Jharkhand at Ranchi"
     },
-    "days_since_reported": 282,
+    "days_since_reported": 283,
     "district": "Ranchi",
     "first_published": "2026-08-14",
     "id": "SKS-2026-JH-000008",
@@ -935,7 +965,7 @@
     "court": {
       "name": "High Court of Jharkhand"
     },
-    "days_since_reported": 310,
+    "days_since_reported": 311,
     "district": "Simdega",
     "fir_ref": {
       "number": "18 of 2025",
@@ -979,7 +1009,7 @@
       "name": "High Court of Jharkhand at Ranchi",
       "next_hearing": null
     },
-    "days_since_reported": 310,
+    "days_since_reported": 311,
     "district": "Seraikela Kharsawan",
     "fir_ref": {
       "number": "79 of 2024",

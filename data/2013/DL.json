@@ -1,5 +1,113 @@
 [
   {
+    "accused_count": 2,
+    "category": "pocso",
+    "cnr": "DLHC010165452020",
+    "confidence": 0.98,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 4847,
+    "district": "South East",
+    "fir_ref": {
+      "number": "283/2013",
+      "station": "Hazrat Nizamuddin"
+    },
+    "first_published": "2026-12-09",
+    "id": "SKS-2013-DL-000003",
+    "incident_reported_date": "2013-09",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "bail_granted",
+      "convicted",
+      "acquitted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 376",
+      "IPC 342",
+      "IPC 328",
+      "IPC 506",
+      "POCSO 4",
+      "POCSO 6"
+    ],
+    "repeat_offence": false,
+    "sentence_years": 7,
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-09",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75508122026CRLA2962020_195510.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "CONVICTED",
+    "summary": "In September 2013, two people were arrested in South East, Delhi for the aggravated penetrative assault on a child. The charges also include wrongful confinement, drugging and criminal intimidation. A weapon was used or a threat was made. Police have filed a chargesheet. Bail was granted. The accused were first acquitted, and later convicted on appeal and sentenced each to 7 years in prison. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — South East (2013) — convicted, 7 years",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010099542020",
+    "confidence": 0.95,
+    "court": {
+      "name": "Delhi High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 5000,
+    "district": "South East",
+    "fir_ref": {
+      "number": "105/2013",
+      "station": "Kotla Mubarakpur"
+    },
+    "first_published": "2026-12-09",
+    "id": "SKS-2013-DL-000002",
+    "incident_reported_date": "2013-04",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "convicted",
+      "bail_granted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 6",
+      "POCSO 10"
+    ],
+    "repeat_offence": false,
+    "sentence_years": 20,
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-09",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/54676000/",
+        "url_carries_identifying_slug": true
+      },
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-09",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75508122026CRLA1062020_195320.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "CONVICTED",
+    "summary": "In April 2013, one person was arrested in South East, Delhi for the aggravated penetrative assault on a child. A weapon was used or a threat was made. Police have filed a chargesheet. Bail was granted. The accused was convicted and sentenced to 20 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — South East (2013) — convicted, 20 years",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "accused_count": 1,
     "category": "pocso",
     "cnr": "DLHC013279202017",
@@ -8,7 +116,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 5089,
+    "days_since_reported": 5090,
     "district": "North Delhi",
     "fir_ref": {
       "number": "08/2013",
