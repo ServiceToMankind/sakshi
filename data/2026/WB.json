@@ -1,9 +1,70 @@
 [
   {
+    "accused_count": 6,
+    "category": "rape",
+    "confidence": 0.95,
+    "days_since_reported": 0,
+    "district": "Kolkata",
+    "first_published": "2026-12-09",
+    "id": "SKS-2026-WB-000011",
+    "incident_reported_date": "2026-12-09",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Namasthe Telangana",
+        "retrieved": "2026-12-09",
+        "source_type": "news_article",
+        "url": "https://www.ntnews.com/national/two-women-assault-in-kolkata-by-individuals-they-met-via-facebook-2580327",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "WB",
+    "status": "FIR_FILED",
+    "summary": "Six men allegedly gang-raped two individuals after contacting them through a social media platform. The incident took place in Kolkata district. Police registered a case after one of the individuals lodged a formal complaint. Investigating officers used digital transaction records to trace and arrest all six accused. The accused remain in police custody while further investigation is under way.",
+    "title": "Kolkata police arrest six men for alleged gang rape",
+    "verification_note": "The core facts regarding a sexual assault case reported in Kolkata, West Bengal align with the provided news report.",
+    "verified": true
+  },
+  {
+    "accused_count": 6,
+    "category": "rape",
+    "confidence": 0.95,
+    "days_since_reported": 2,
+    "district": "South 24 Parganas",
+    "first_published": "2026-12-09",
+    "id": "SKS-2026-WB-000010",
+    "incident_reported_date": "2026-12-07",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-09",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/night-raid-gang-rape-accused-bengal-bhangar-police-find-them-sexually-assaulting-another-woman-6-held-101796788628355.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "WB",
+    "status": "FIR_FILED",
+    "summary": "Six men committed gang rape in two separate incidents. The perpetrators lured targets using social media. Police launched a night raid following a complaint filed at the local police station. Officers caught the group during a second assault and arrested all six men. The six accused remain in police custody.",
+    "title": "Police arrest six men for gang rape in West Bengal",
+    "verification_note": "The case details regarding a gang rape in Bhangar, West Bengal, and subsequent arrests by police match the source report.",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 37,
+    "days_since_reported": 38,
     "district": "Uttar Dinajpur",
     "first_published": "2026-11-09",
     "id": "SKS-2026-WB-000008",
@@ -31,7 +92,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 37,
+    "days_since_reported": 38,
     "district": "North Dinajpur",
     "first_published": "2026-11-10",
     "id": "SKS-2026-WB-000009",
@@ -65,7 +126,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 45,
+    "days_since_reported": 46,
     "district": "Kolkata",
     "first_published": "2026-10-25",
     "id": "SKS-2026-WB-000005",
@@ -96,7 +157,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.9,
-    "days_since_reported": 64,
+    "days_since_reported": 65,
     "district": "Kolkata",
     "first_published": "2026-10-05",
     "id": "SKS-2026-WB-000003",
@@ -124,7 +185,7 @@
   {
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Darjeeling",
     "first_published": "2026-10-05",
     "id": "SKS-2026-WB-000004",
@@ -154,7 +215,7 @@
     "accused_count": 3,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Kolkata",
     "first_published": "2026-10-27",
     "id": "SKS-2026-WB-000006",
@@ -184,7 +245,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "North 24 Parganas",
     "first_published": "2026-10-28",
     "id": "SKS-2026-WB-000007",
@@ -214,7 +275,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 95,
+    "days_since_reported": 96,
     "district": "Kolkata",
     "first_published": "2026-09-04",
     "id": "SKS-2026-WB-000002",
@@ -246,7 +307,7 @@
       "name": "Chinsurah Court",
       "next_hearing": null
     },
-    "days_since_reported": 116,
+    "days_since_reported": 117,
     "district": "Hooghly",
     "first_published": "2026-08-14",
     "id": "SKS-2026-WB-000001",
