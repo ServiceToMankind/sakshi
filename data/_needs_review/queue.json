@@ -573,5 +573,90 @@
       "verified": true,
       "verification_note": "The Calcutta High Court quashed a sexual harassment case under IPC 354 finding the allegations stemmed from a tenancy dispute."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Info Park"
+      },
+      "state": "KL",
+      "district": "Ernakulam",
+      "incident_reported_date": "2026-12-10",
+      "offence_sections": [
+        "BNS 64",
+        "BNS 123"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "arrest_made",
+        "bail_granted"
+      ],
+      "court": {
+        "name": "Kerala High Court",
+        "next_hearing": "2026-12-18"
+      },
+      "title": "Kerala High Court grants interim bail to doctor arrested in rape case",
+      "summary": "Police registered a rape case against [occupation withheld] in Ernakulam district. The police arrested [occupation withheld] while his pre-arrest bail plea was pending before the court. The Kerala High Court expressed displeasure over the arrest and granted him ten days of interim bail. The court will hear the regular bail plea on December 18.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-dr-johnson-rape-case-562035",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved genuine sexual offence case involving rape charges registered at Info Park police station under BNS sections 64 and 123."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "UP",
+      "district": "Barabanki",
+      "incident_reported_date": "2026-12-10",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 511",
+        "IPC 452",
+        "IPC 504",
+        "IPC 506"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "ACQUITTED",
+      "accused_count": 2,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "chargesheet_filed",
+        "acquitted"
+      ],
+      "court": {
+        "name": "Additional Sessions Court, Barabanki",
+        "next_hearing": null
+      },
+      "title": "Barabanki court acquits two men in 2017 attempted rape case",
+      "summary": "Two men were accused of house-trespass and attempted rape in 2017. The case was tried in Barabanki district. The complainant testified that she was dreaming and denied any attack occurred. The court acquitted both men of all charges. It also ordered legal proceedings against the complainant for giving false evidence.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/news-updates/barabanki-court-acquits-two-men-attempted-rape-i-was-dreaming-561958",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-10"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved: The record accurately reflects an acquittal in an attempted rape case in Barabanki, Uttar Pradesh."
+    }
   }
 ]

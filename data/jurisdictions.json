@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-09T00:00:00Z",
+  "generated_at": "2026-12-10T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 0,
       "district": "Delhi",
       "longest_pending": {
-        "days": 341,
+        "days": 342,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 59,
+      "median_pending_days": 56,
       "pre_chargesheet": 10,
       "state": "DL",
-      "total": 42,
-      "under_trial": 15,
-      "under_trial_pct": 36
+      "total": 44,
+      "under_trial": 17,
+      "under_trial_pct": 39
     },
     {
       "acquittals": 0,
@@ -24,9 +24,9 @@
       "median_pending_days": null,
       "pre_chargesheet": 12,
       "state": "TG",
-      "total": 23,
-      "under_trial": 3,
-      "under_trial_pct": 13
+      "total": 24,
+      "under_trial": 4,
+      "under_trial_pct": 17
     },
     {
       "acquittals": 0,
@@ -34,11 +34,11 @@
       "district": "Indore",
       "longest_pending": null,
       "median_pending_days": null,
-      "pre_chargesheet": 10,
+      "pre_chargesheet": 11,
       "state": "MP",
-      "total": 18,
+      "total": 19,
       "under_trial": 4,
-      "under_trial_pct": 22
+      "under_trial_pct": 21
     },
     {
       "acquittals": 0,
@@ -46,11 +46,11 @@
       "district": "Chennai",
       "longest_pending": null,
       "median_pending_days": null,
-      "pre_chargesheet": 12,
+      "pre_chargesheet": 13,
       "state": "TN",
-      "total": 16,
+      "total": 17,
       "under_trial": 3,
-      "under_trial_pct": 19
+      "under_trial_pct": 18
     },
     {
       "acquittals": 1,
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1379,
+        "days": 1380,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1379,
+      "median_pending_days": 1380,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 9,
@@ -120,10 +120,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 435,
+        "days": 436,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 435,
+      "median_pending_days": 436,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -229,10 +229,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 565,
+        "days": 566,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 342,
+      "median_pending_days": 343,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -316,10 +316,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1536,
+        "days": 1537,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 823,
+      "median_pending_days": 824,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -854,6 +854,17 @@
       "total": 2,
       "under_trial": 2,
       "under_trial_pct": 100
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Seoni",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "MP",
+      "total": 2,
+      "under_trial": 1,
+      "under_trial_pct": 50
     },
     {
       "acquittals": 0,
@@ -1410,6 +1421,17 @@
       "under_trial_pct": 0
     },
     {
+      "acquittals": 1,
+      "convictions": 0,
+      "district": "South-West",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "DL",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
       "acquittals": 0,
       "convictions": 1,
       "district": "Goa",
@@ -1954,17 +1976,6 @@
     {
       "acquittals": 0,
       "convictions": 0,
-      "district": "Seoni",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "state": "MP",
-      "total": 1,
-      "under_trial": 1,
-      "under_trial_pct": 100
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
       "district": "Shivpuri",
       "longest_pending": null,
       "median_pending_days": null,
@@ -2409,6 +2420,17 @@
       "acquittals": 0,
       "convictions": 1,
       "district": "Ballia",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "UP",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 1,
+      "convictions": 0,
+      "district": "Barabanki",
       "longest_pending": null,
       "median_pending_days": null,
       "state": "UP",

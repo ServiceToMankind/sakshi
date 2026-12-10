@@ -1,0 +1,42 @@
+[
+  {
+    "accused_count": 2,
+    "category": "rape",
+    "confidence": 0.95,
+    "court": {
+      "name": "Fast Track Court, Barabanki",
+      "next_hearing": null
+    },
+    "days_since_reported": 3519,
+    "district": "Barabanki",
+    "first_published": "2026-12-10",
+    "id": "SKS-2017-UP-000001",
+    "incident_reported_date": "2017-04-22",
+    "institutional_actions": [
+      "chargesheet_filed",
+      "acquitted"
+    ],
+    "minor_involved": false,
+    "offence_sections": [
+      "IPC 376",
+      "IPC 511",
+      "IPC 452",
+      "IPC 344"
+    ],
+    "sources": [
+      {
+        "publisher": "The Times of India",
+        "retrieved": "2026-12-10",
+        "source_type": "news_article",
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/9-years-after-two-up-men-were-charged-with-attempted-rape-complainant-tells-court-no-incident-occurred-and-she-had-only-screamed-after-a-bad-dream-both-men-acquitted-proceedings-ordered-against-her-and-mother/articleshow/136609074.cms"
+      }
+    ],
+    "state": "UP",
+    "status": "ACQUITTED",
+    "summary": "Two men were accused of house trespassing and attempted sexual assault in Barabanki district in 2017. Police registered an FIR and filed a chargesheet following initial complaints. During the trial, the complainant recanted her testimony and stated that she had dreamed the incident. The court acquitted both men due to a lack of evidence. It also ordered separate legal proceedings against the complainant for misusing the legal process.",
+    "title": "UP court acquits two men of 2017 attempted rape charges",
+    "verification_note": "The source confirms the acquittal in an attempted rape case from Barabanki, Uttar Pradesh.",
+    "verified": true,
+    "weapon_or_threat": true
+  }
+]

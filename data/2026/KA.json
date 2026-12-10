@@ -7,7 +7,7 @@
       "name": "Sessions Court, Bengaluru",
       "next_hearing": "2026-12-09"
     },
-    "days_since_reported": 3,
+    "days_since_reported": 4,
     "district": "Bengaluru",
     "fir_ref": {
       "station": "South Women Police Station"
@@ -54,7 +54,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.92,
-    "days_since_reported": 18,
+    "days_since_reported": 19,
     "district": "Haveri",
     "first_published": "2026-11-22",
     "id": "SKS-2026-KA-000010",
@@ -82,7 +82,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 38,
+    "days_since_reported": 39,
     "district": "Dakshina Kannada",
     "fir_ref": {
       "number": "50/2026",
@@ -122,7 +122,7 @@
     "accused_count": 2,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 41,
+    "days_since_reported": 42,
     "district": "Bengaluru",
     "first_published": "2026-10-30",
     "id": "SKS-2026-KA-000008",
@@ -156,7 +156,7 @@
       "name": "Additional Chief Metropolitan Magistrate Court",
       "next_hearing": null
     },
-    "days_since_reported": 58,
+    "days_since_reported": 59,
     "district": "Bengaluru",
     "first_published": "2026-10-13",
     "id": "SKS-2026-KA-000006",
@@ -194,7 +194,7 @@
       "name": "Fast Track Special Court-1",
       "next_hearing": null
     },
-    "days_since_reported": 69,
+    "days_since_reported": 70,
     "district": "Mysuru",
     "first_published": "2026-10-18",
     "id": "SKS-2026-KA-000007",
@@ -230,7 +230,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 90,
+    "days_since_reported": 91,
     "district": "Unknown",
     "first_published": "2026-09-10",
     "id": "SKS-2026-KA-000004",
@@ -256,7 +256,7 @@
   {
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 94,
+    "days_since_reported": 95,
     "district": "Bengaluru",
     "first_published": "2026-09-06",
     "id": "SKS-2026-KA-000003",
@@ -285,7 +285,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 99,
+    "days_since_reported": 100,
     "district": "Bengaluru",
     "first_published": "2026-09-21",
     "id": "SKS-2026-KA-000005",
@@ -314,7 +314,7 @@
     "accused_count": 7,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Unknown",
     "first_published": "2026-08-17",
     "id": "SKS-2026-KA-000002",
@@ -343,7 +343,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 117,
+    "days_since_reported": 118,
     "district": "Bengaluru",
     "first_published": "2026-08-14",
     "id": "SKS-2026-KA-000001",
