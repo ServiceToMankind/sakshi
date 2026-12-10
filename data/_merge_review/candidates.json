@@ -1,4 +1,28 @@
 {
-  "generated": "2026-12-09",
-  "candidates": []
+  "generated": "2026-12-10",
+  "candidates": [
+    {
+      "ids": [
+        "SKS-2026-DL-000096",
+        "SKS-2026-DL-000097"
+      ],
+      "state": "DL",
+      "district": "Delhi",
+      "category": "rape",
+      "signals": [
+        {
+          "ids": [
+            "SKS-2026-DL-000096",
+            "SKS-2026-DL-000097"
+          ],
+          "shared_accused": [],
+          "shared_sections": [
+            "ipc 306",
+            "ipc 376"
+          ],
+          "days_apart": 1
+        }
+      ]
+    }
+  ]
 }
