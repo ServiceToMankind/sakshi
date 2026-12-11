@@ -658,5 +658,82 @@
       "verified": true,
       "verification_note": "Approved: The record accurately reflects an acquittal in an attempted rape case in Barabanki, Uttar Pradesh."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "JK",
+      "district": "Unknown",
+      "offence_sections": [
+        "BNS 351(2)",
+        "BNS 65(1)",
+        "POCSO 3",
+        "POCSO 4"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "institutional_actions": [
+        "arrest_made",
+        "bail_denied"
+      ],
+      "court": {
+        "name": "High Court of Jammu & Kashmir and Ladakh",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/school-date-of-birth-certificate-enjoys-first-preference-under-section-942-jj-act-for-determining-pocso-victims-age-jkl-high-court-562162",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-11",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "incident_reported_date": "2026-12",
+      "verified": true,
+      "title": "Rape of a minor — Jammu & Kashmir (2026) — on trial",
+      "summary": "In December 2026, one person was arrested in Jammu & Kashmir for the rape of a minor. The charges also include criminal intimidation. Bail was denied. The case is under trial. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "MP",
+      "district": "Indore",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "arrest_made",
+        "suspension_ordered"
+      ],
+      "court": {
+        "name": "Madhya Pradesh High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-pil-over-police-inaction-in-murder-of-8-year-old-562141",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-11",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Child sexual offence — Indore (2026) — FIR filed",
+      "summary": "In December 2026, one person was arrested in Indore, Madhya Pradesh for the child sexual offence. An official was suspended over the case. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]
