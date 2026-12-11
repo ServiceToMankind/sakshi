@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:00:00Z",
+  "generated_at": "2026-12-11T00:00:00Z",
   "shards": [
     {
       "bytes": 1750,
@@ -135,9 +135,9 @@
       "year": "2017"
     },
     {
-      "bytes": 3550,
+      "bytes": 5150,
       "path": "2018/DL.json",
-      "records": 3,
+      "records": 4,
       "state": "DL",
       "year": "2018"
     },
@@ -189,6 +189,13 @@
       "records": 2,
       "state": "TN",
       "year": "2019"
+    },
+    {
+      "bytes": 1651,
+      "path": "2020/DL.json",
+      "records": 1,
+      "state": "DL",
+      "year": "2020"
     },
     {
       "bytes": 1505,
@@ -443,7 +450,7 @@
       "year": "2025"
     },
     {
-      "bytes": 4424,
+      "bytes": 4425,
       "path": "2026/AP.json",
       "records": 4,
       "state": "AP",
@@ -471,21 +478,21 @@
       "year": "2026"
     },
     {
-      "bytes": 110309,
+      "bytes": 111369,
       "path": "2026/DL.json",
-      "records": 85,
+      "records": 86,
       "state": "DL",
       "year": "2026"
     },
     {
-      "bytes": 9011,
+      "bytes": 9013,
       "path": "2026/GA.json",
       "records": 8,
       "state": "GA",
       "year": "2026"
     },
     {
-      "bytes": 9323,
+      "bytes": 9324,
       "path": "2026/GJ.json",
       "records": 8,
       "state": "GJ",
@@ -499,7 +506,7 @@
       "year": "2026"
     },
     {
-      "bytes": 34408,
+      "bytes": 34410,
       "path": "2026/JH.json",
       "records": 26,
       "state": "JH",
@@ -534,7 +541,7 @@
       "year": "2026"
     },
     {
-      "bytes": 1218,
+      "bytes": 1219,
       "path": "2026/ML.json",
       "records": 1,
       "state": "ML",
@@ -548,7 +555,7 @@
       "year": "2026"
     },
     {
-      "bytes": 55086,
+      "bytes": 55090,
       "path": "2026/MP.json",
       "records": 45,
       "state": "MP",
@@ -583,16 +590,16 @@
       "year": "2026"
     },
     {
-      "bytes": 82385,
+      "bytes": 82389,
       "path": "2026/TG.json",
       "records": 69,
       "state": "TG",
       "year": "2026"
     },
     {
-      "bytes": 85693,
+      "bytes": 87971,
       "path": "2026/TN.json",
-      "records": 71,
+      "records": 73,
       "state": "TN",
       "year": "2026"
     },
@@ -604,7 +611,7 @@
       "year": "2026"
     },
     {
-      "bytes": 24860,
+      "bytes": 24863,
       "path": "2026/UP.json",
       "records": 21,
       "state": "UP",

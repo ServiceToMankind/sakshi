@@ -1,5 +1,52 @@
 [
   {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010000982023",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 3054,
+    "district": "North West",
+    "fir_ref": {
+      "number": "360/2018",
+      "station": "Jahangir Puri"
+    },
+    "first_published": "2026-12-11",
+    "id": "SKS-2018-DL-000004",
+    "incident_reported_date": "2018-08",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "convicted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 376",
+      "IPC 342",
+      "IPC 506",
+      "POCSO 6"
+    ],
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-11",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/NAC11122026CRLA132023_193046.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "CONVICTED",
+    "summary": "In August 2018, one person was arrested in North West, Delhi for the aggravated penetrative assault on a child. The charges also include wrongful confinement and criminal intimidation. A weapon was used or a threat was made. Police have filed a chargesheet. The accused was convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — North West (2018) — convicted",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "accused_count": 2,
     "category": "harassment",
     "cnr": "DLHC010503192026",
@@ -8,7 +55,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 3249,
+    "days_since_reported": 3250,
     "district": "Dwarka",
     "fir_ref": {
       "number": "11/2018",
