@@ -7,7 +7,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 3,
+    "days_since_reported": 4,
     "district": "Wayanad",
     "first_published": "2026-12-08",
     "id": "SKS-2026-KL-000010",
@@ -45,13 +45,75 @@
     "verified": true
   },
   {
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 11,
+    "district": "Kozhikode",
+    "first_published": "2026-12-12",
+    "id": "SKS-2026-KL-000011",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-12",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/17yearold-girl-sexually-assaulted-by-multiple-persons-in-kozhikode-10-arrested-101797078461573.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "KL",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, police made an arrest in Kozhikode, Kerala over the child sexual offence. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Kozhikode (2026) — FIR filed",
+    "verified": true
+  },
+  {
+    "accused_count": 10,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 11,
+    "district": "Kozhikode",
+    "first_published": "2026-12-12",
+    "id": "SKS-2026-KL-000012",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made",
+      "sit_formed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-12",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/10-arrested-after-minor-girl-sexually-assaulted-in-kerala-s-kozhikode-101797054121345.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "KL",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, ten people were arrested in Kozhikode, Kerala for the child sexual offence. A special investigation team was formed. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Kozhikode (2026) — FIR filed",
+    "verified": true
+  },
+  {
     "category": "sexual_assault",
     "confidence": 0.95,
     "court": {
       "name": "Kerala High Court",
       "next_hearing": null
     },
-    "days_since_reported": 40,
+    "days_since_reported": 41,
     "district": "Ernakulam",
     "first_published": "2026-11-17",
     "id": "SKS-2026-KL-000006",
@@ -82,7 +144,7 @@
       "name": "Fast Track Special Court, Thrissur",
       "next_hearing": null
     },
-    "days_since_reported": 40,
+    "days_since_reported": 41,
     "district": "Thrissur",
     "first_published": "2026-11-24",
     "id": "SKS-2026-KL-000007",
@@ -118,7 +180,7 @@
       "name": "Kerala High Court",
       "next_hearing": null
     },
-    "days_since_reported": 40,
+    "days_since_reported": 41,
     "district": "Ernakulam",
     "first_published": "2026-11-26",
     "id": "SKS-2026-KL-000008",
@@ -149,7 +211,7 @@
       "name": "Nadapuram Fast Track POCSO Court",
       "next_hearing": null
     },
-    "days_since_reported": 40,
+    "days_since_reported": 41,
     "district": "Kozhikode",
     "first_published": "2026-11-29",
     "id": "SKS-2026-KL-000009",
@@ -184,7 +246,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 42,
+    "days_since_reported": 43,
     "district": "Not specified",
     "first_published": "2026-10-31",
     "id": "SKS-2026-KL-000004",
@@ -216,7 +278,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 52,
+    "days_since_reported": 53,
     "district": "Thiruvananthapuram",
     "first_published": "2026-10-20",
     "id": "SKS-2026-KL-000002",
@@ -245,7 +307,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 101,
+    "days_since_reported": 102,
     "district": "Thiruvananthapuram",
     "first_published": "2026-10-20",
     "id": "SKS-2026-KL-000003",

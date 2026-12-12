@@ -735,5 +735,109 @@
       "title": "Child sexual offence — Indore (2026) — FIR filed",
       "summary": "In December 2026, one person was arrested in Indore, Madhya Pradesh for the child sexual offence. An official was suspended over the case. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Jharia"
+      },
+      "state": "JH",
+      "district": "Dhanbad",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 6,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "arrest_made",
+        "sit_formed"
+      ],
+      "title": "Rape involving a minor — Dhanbad (2026) — FIR filed",
+      "summary": "In December 2026, six people were arrested in Dhanbad, Jharkhand for the rape involving a minor. A weapon was used or a threat was made. A special investigation team was formed. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/ranchi/on-way-to-relatives-wedding-6-men-surround-couples-motorcycle-near-pond-in-jharkhands-dhanbad-assault-husband-and-gang-rape-his-wife/articleshow/136681940.cms",
+          "publisher": "The Times of India",
+          "source_type": "news_article",
+          "retrieved": "2026-12-12",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Khadki"
+      },
+      "state": "MH",
+      "district": "Pune",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "BNS 70",
+        "BNS 123"
+      ],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 3,
+      "repeat_offence": true,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "arrest_made"
+      ],
+      "title": "Gang rape involving a minor — Pune (2026) — FIR filed",
+      "summary": "In December 2026, three people were arrested in Pune, Maharashtra for the gang rape involving a minor. The charges also include drugging. A weapon was used or a threat was made. The accused is recorded as a repeat offender. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/city/pune/19-year-old-pune-woman-drugged-gang-raped-by-partner-and-his-friend-in-khadki-3-arrested-as-police-promise-chargesheet-in-15-days/articleshow/136666161.cms",
+          "publisher": "The Times of India",
+          "source_type": "news_article",
+          "retrieved": "2026-12-12",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "state": "KL",
+      "district": "Idukki",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "sexual_assault",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "institutional_actions": [],
+      "title": "Sexual assault involving a minor — Idukki (2026) — FIR filed",
+      "summary": "In December 2026, one person was accused of the sexual assault involving a minor in Idukki, Kerala. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/india-news/catholic-priest-booked-over-alleged-sexual-assault-of-former-student-on-marriage-promise-101797061125795.html",
+          "publisher": "Hindustan Times",
+          "source_type": "news_article",
+          "retrieved": "2026-12-12",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
   }
 ]
