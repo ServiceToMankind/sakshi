@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:00:00Z",
+  "generated_at": "2026-12-13T00:00:00Z",
   "shards": [
     {
       "bytes": 1750,
@@ -135,7 +135,7 @@
       "year": "2017"
     },
     {
-      "bytes": 5150,
+      "bytes": 5378,
       "path": "2018/DL.json",
       "records": 4,
       "state": "DL",
@@ -464,7 +464,7 @@
       "year": "2026"
     },
     {
-      "bytes": 15907,
+      "bytes": 15908,
       "path": "2026/BR.json",
       "records": 14,
       "state": "BR",
@@ -590,9 +590,9 @@
       "year": "2026"
     },
     {
-      "bytes": 82389,
+      "bytes": 84771,
       "path": "2026/TG.json",
-      "records": 69,
+      "records": 71,
       "state": "TG",
       "year": "2026"
     },
@@ -625,7 +625,7 @@
       "year": "2026"
     },
     {
-      "bytes": 13500,
+      "bytes": 13501,
       "path": "2026/WB.json",
       "records": 11,
       "state": "WB",

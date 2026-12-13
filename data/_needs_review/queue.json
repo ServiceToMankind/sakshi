@@ -839,5 +839,79 @@
       ],
       "verified": true
     }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "state": "JH",
+      "district": "Dhanbad",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 6,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "arrest_made",
+        "sit_formed"
+      ],
+      "title": "Rape involving a minor — Dhanbad (2026) — FIR filed",
+      "summary": "In December 2026, six people were arrested in Dhanbad, Jharkhand for the rape involving a minor. A weapon was used or a threat was made. A special investigation team was formed. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/india-news/on-way-to-wedding-woman-gang-raped-husband-assaulted-in-jharkhand-s-dhanbad-101797082409231.html",
+          "publisher": "Hindustan Times",
+          "source_type": "news_article",
+          "retrieved": "2026-12-13",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "CT",
+      "district": "Unspecified",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "IPC 376AB",
+        "BNS 65(2)",
+        "POCSO 10"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CONVICTED",
+      "accused_count": 1,
+      "institutional_actions": [
+        "convicted",
+        "appeal_filed"
+      ],
+      "sentence_years": 25,
+      "court": {
+        "name": "Supreme Court of India",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/supreme-court/supreme-court-reduces-pocso-convict-sentence-life-imprisonment-562349",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-13",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Rape of a minor — Unspecified (2026) — convicted, 25 years",
+      "summary": "In December 2026, one person was accused of the rape of a minor in Unspecified, Chhattisgarh. The accused was convicted and sentenced to 25 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]
