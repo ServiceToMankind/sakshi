@@ -352,7 +352,7 @@
       "attempts": 0,
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "outcome": "staged_pending"
+      "outcome": "published"
     },
     "057934558fae762ec047bb132c767a4b3925960d8dabe3ec1fe0747d1151ca78": {
       "attempts": 0,
@@ -7354,7 +7354,7 @@
       "attempts": 0,
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "outcome": "staged_pending"
+      "outcome": "published"
     },
     "696117a11aea62c0eb2c8933f7da3a8c6c2e9fc16a5e2bd24072fddae15ff65b": {
       "attempts": 0,
@@ -11200,7 +11200,7 @@
       "attempts": 0,
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-13",
-      "outcome": "staged_pending"
+      "outcome": "published"
     },
     "a2e0f96570606a9c96681e5864f63bb5019ae83f5374df081d5e767b4fcfd150": {
       "attempts": 0,
