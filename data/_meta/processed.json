@@ -144,6 +144,12 @@
       "last_seen": "2026-11-02",
       "outcome": "out_of_scope"
     },
+    "023d51a968af982a9c994933c11a520cdff996d1dfff8fce231778dda59a45e1": {
+      "attempts": 0,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "outcome": "staged_pending"
+    },
     "0247ba8d9f26a180f6e5ea6ff4cff54e546d988c153f42fa2a2934d30deeb51f": {
       "attempts": 0,
       "first_seen": "2026-07-20",
@@ -1386,6 +1392,12 @@
       "last_seen": "2026-10-22",
       "outcome": "not_a_case"
     },
+    "13d186064b4c7c5a47a576546ea030f4c0aab024e273e6c653bb679c29fc714c": {
+      "attempts": 0,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "outcome": "staged_pending"
+    },
     "13e6195cb8632cca85f96f5363a97527f0d652e0b4c64c935c2f64bf6d2070fa": {
       "attempts": 0,
       "first_seen": "2026-07-15",
@@ -2183,6 +2195,12 @@
       "first_seen": "2026-09-27",
       "last_seen": "2026-09-27",
       "outcome": "published"
+    },
+    "1ecc6a893f07b2f5f36cf7abe4994515f3d03b21a5dd93c0d4ae0598b4df00f2": {
+      "attempts": 0,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "outcome": "staged_pending"
     },
     "1ee43cb103d9ff610cbd0b2477869270fc59183f22fc7bb351163284b09c0e91": {
       "attempts": 0,
@@ -8968,6 +8986,12 @@
       "attempts": 0,
       "first_seen": "2026-07-15",
       "last_seen": "2026-07-15",
+      "outcome": "not_a_case"
+    },
+    "7fe0861415032d3328c91f6cc9f29272458a6b09a92ff4f5c0d98b9ea452af50": {
+      "attempts": 0,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "outcome": "not_a_case"
     },
     "7fe1fe94249e3f672af5fb792fc2955ab5ee41290810e24bd600990248c63225": {
@@ -17087,6 +17111,12 @@
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-07",
       "outcome": "published"
+    },
+    "fad49dce214cbbefabf4a6bf6aeea0f92af8c4cad310983590d2c998d3dde20d": {
+      "attempts": 0,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "outcome": "not_a_case"
     },
     "fade6fc8c900075caebde511e6a67486841aca41572fa141ca2b13dc243523f9": {
       "attempts": 0,
