@@ -1,9 +1,89 @@
 [
   {
     "accused_count": 1,
+    "category": "rape",
+    "confidence": 0.95,
+    "court": {
+      "name": "Punjab and Haryana High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 0,
+    "district": "Sirsa",
+    "first_published": "2026-12-15",
+    "id": "SKS-2026-HR-000009",
+    "incident_reported_date": "2026-12-15",
+    "institutional_actions": [
+      "convicted",
+      "bail_denied"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sentence_years": 20,
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-15",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/betrayal-of-trust-is-of-gravest-kind-court-denies-ram-rahim-relief-in-rape-case-101797358563900.html"
+      }
+    ],
+    "state": "HR",
+    "status": "CONVICTED",
+    "summary": "A court convicted a man for sexually assaulting two women inside a religious compound. The accused was a prominent religious sect leader who misused his position of trust. The offences took place in Sirsa district. The High Court rejected his plea to pause his 20-year prison sentence. The convict remains in jail while his appeal proceeds.",
+    "title": "Punjab and Haryana HC denies sentence relief to convicted Dera chief in rape case",
+    "verification_note": "The record accurately reflects the High Court's dismissal of a sentence suspension plea regarding a genuine rape conviction case.",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
+    "category": "rape",
+    "confidence": 0.95,
+    "court": {
+      "name": "Punjab and Haryana High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 0,
+    "district": "Panchkula",
+    "first_published": "2026-12-15",
+    "id": "SKS-2026-HR-000010",
+    "incident_reported_date": "2026-12-15",
+    "institutional_actions": [
+      "convicted",
+      "bail_denied",
+      "appeal_filed"
+    ],
+    "minor_involved": false,
+    "offence_sections": [
+      "IPC 376",
+      "IPC 506"
+    ],
+    "sentence_years": 10,
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-15",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/court-junks-gurmeet-ram-rahim-s-plea-to-suspend-sentences-in-2-rape-cases-101797321326040.html"
+      },
+      {
+        "publisher": "Namasthe Telangana",
+        "retrieved": "2026-12-15",
+        "source_type": "news_article",
+        "url": "https://www.ntnews.com/national/punjab-haryana-hc-refuses-to-suspend-gurmeet-ram-rahims-20-year-sentence-in-sadhvis-rape-case-2584989"
+      }
+    ],
+    "state": "HR",
+    "status": "APPEAL_PENDING",
+    "summary": "A self-styled spiritual leader committed rape against two followers. A special court in Panchkula district convicted the one accused person and sentenced him to ten years in prison. The convict requested a pause on his prison sentence while his appeal is decided. The high court rejected his bail petition. The appeal against the conviction remains pending before the court.",
+    "title": "Punjab and Haryana HC rejects bail plea of convicted cult leader in rape cases",
+    "verification_note": "Approved genuine reported rape case regarding sentence suspension plea dismissal in Punjab and Haryana High Court.",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 43,
+    "days_since_reported": 44,
     "district": "Faridabad",
     "first_published": "2026-11-28",
     "id": "SKS-2026-HR-000008",
@@ -32,7 +112,7 @@
     "accused_count": 6,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 74,
+    "days_since_reported": 75,
     "district": "Faridabad",
     "first_published": "2026-10-03",
     "id": "SKS-2026-HR-000006",
@@ -61,7 +141,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 74,
+    "days_since_reported": 75,
     "district": "Gurugram",
     "first_published": "2026-10-18",
     "id": "SKS-2026-HR-000007",
@@ -90,7 +170,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 1.0,
-    "days_since_reported": 82,
+    "days_since_reported": 83,
     "district": "Sirsa",
     "first_published": "2026-09-23",
     "id": "SKS-2026-HR-000004",
@@ -120,7 +200,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 88,
+    "days_since_reported": 89,
     "district": "Rohtak",
     "first_published": "2026-09-17",
     "id": "SKS-2026-HR-000003",
@@ -148,7 +228,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 104,
+    "days_since_reported": 105,
     "district": "Faridabad",
     "first_published": "2026-09-23",
     "id": "SKS-2026-HR-000005",
@@ -175,7 +255,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 135,
+    "days_since_reported": 136,
     "district": "Palwal",
     "first_published": "2026-08-30",
     "id": "SKS-2026-HR-000002",
@@ -202,7 +282,7 @@
   {
     "category": "sexual_assault",
     "confidence": 0.9,
-    "days_since_reported": 166,
+    "days_since_reported": 167,
     "district": "Gurugram",
     "first_published": "2026-07-14",
     "id": "SKS-2026-HR-000001",

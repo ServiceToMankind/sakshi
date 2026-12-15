@@ -8,7 +8,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 896,
+    "days_since_reported": 897,
     "district": "North",
     "fir_ref": {
       "number": "0520/2024",
@@ -54,7 +54,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 926,
+    "days_since_reported": 927,
     "district": "Delhi",
     "first_published": "2026-09-06",
     "id": "SKS-2024-DL-000001",
@@ -79,6 +79,54 @@
     "status": "FIR_FILED",
     "summary": "In June 2024, police made an arrest in Delhi over the child sexual offence. A weapon was used or a threat was made. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
     "title": "Child sexual offence — Delhi (2024) — FIR filed",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010320262026",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 1079,
+    "district": "Delhi",
+    "fir_ref": {
+      "number": "89/2024",
+      "station": "Sarai Rohilla"
+    },
+    "first_published": "2026-12-15",
+    "id": "SKS-2024-DL-000003",
+    "incident_reported_date": "2024-01",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "bail_denied"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 341",
+      "IPC 342",
+      "IPC 366",
+      "IPC 376",
+      "IPC 506",
+      "POCSO 4"
+    ],
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-15",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/60815122026BA28422026_175204.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "UNDER_TRIAL",
+    "summary": "In January 2024, one person was arrested in Delhi for the penetrative assault on a child. The charges also include abduction, wrongful confinement, wrongful restraint and criminal intimidation. A weapon was used or a threat was made. Police have filed a chargesheet. Bail was denied. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Penetrative assault on a child — Delhi (2024) — on trial",
     "verified": true,
     "weapon_or_threat": true
   }
