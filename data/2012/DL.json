@@ -1,0 +1,47 @@
+[
+  {
+    "accused_count": 1,
+    "category": "rape",
+    "cnr": "DLHC010342732023",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 5310,
+    "district": "North-West",
+    "fir_ref": {
+      "number": "178/2012",
+      "station": "Aman Vihar"
+    },
+    "first_published": "2026-12-15",
+    "id": "SKS-2012-DL-000001",
+    "incident_reported_date": "2012-06",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "acquitted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 376",
+      "IPC 328"
+    ],
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-15",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/75515122026CRLA7092023_160516.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "ACQUITTED",
+    "summary": "In June 2012, one person was arrested in North-West, Delhi for the rape involving a minor. The charges also include drugging. A weapon was used or a threat was made. Police have filed a chargesheet. The accused was acquitted. An appeal against the acquittal has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Rape involving a minor — North-West (2012) — acquitted",
+    "verified": true,
+    "weapon_or_threat": true
+  }
+]

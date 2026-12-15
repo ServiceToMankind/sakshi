@@ -373,5 +373,92 @@
       "title": "Penetrative assault on a child — Delhi (2026) — FIR filed",
       "summary": "In December 2026, one person was accused of the penetrative assault on a child in Delhi. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "WB",
+      "district": "Howrah",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 417",
+        "IPC 506"
+      ],
+      "category": "rape",
+      "minor_involved": true,
+      "status": "ACQUITTED",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "convicted",
+        "acquitted",
+        "appeal_filed"
+      ],
+      "sentence_years": 10,
+      "court": {
+        "name": "Calcutta High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-acquits-man-convicted-of-rape-orders-state-govt-to-pay-7-lakh-compensation-for-malicious-prosecution-562648",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-15",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Rape involving a minor — Howrah (2026) — acquitted on appeal",
+      "summary": "In December 2026, one person was accused of the rape involving a minor in Howrah, West Bengal. The charges also include criminal intimidation. A weapon was used or a threat was made. The accused was convicted and sentenced to 10 years in prison, and later acquitted on appeal. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "TG",
+      "district": "Unknown",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "IPC 376(2)(N)",
+        "IPC 417",
+        "IPC 420",
+        "POCSO 5",
+        "POCSO 6",
+        "3(2)(V)"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "APPEAL_PENDING",
+      "accused_count": 1,
+      "institutional_actions": [
+        "convicted",
+        "appeal_filed",
+        "bail_granted"
+      ],
+      "court": {
+        "name": "Telangana High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-suspends-life-sentence-pocso-convict-562640",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-15",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Aggravated penetrative assault on a child — Telangana (2026) — appeal pending",
+      "summary": "In December 2026, one person was accused of the aggravated penetrative assault on a child in Telangana. The charges also include cheating. Bail was granted. The accused was convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]
