@@ -460,5 +460,85 @@
       "title": "Aggravated penetrative assault on a child — Telangana (2026) — appeal pending",
       "summary": "In December 2026, one person was accused of the aggravated penetrative assault on a child in Telangana. The charges also include cheating. Bail was granted. The accused was convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Barabanki Police Station"
+      },
+      "state": "UP",
+      "district": "Barabanki",
+      "incident_reported_date": "2026-12-16",
+      "offence_sections": [
+        "BNS 123",
+        "BNS 64(2)",
+        "67"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "FIR_FILED",
+      "accused_count": 2,
+      "repeat_offence": true,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "bail_denied"
+      ],
+      "court": {
+        "name": "Allahabad High Court",
+        "next_hearing": null
+      },
+      "title": "Allahabad HC denies pre-arrest bail to political leader in rape FIR",
+      "summary": "A political leader allegedly drugged and sexually assaulted a woman and shared recorded videos online. Two men were accused in the police complaint in Barabanki district. Police registered an FIR under rape and IT Act sections. The High Court rejected the main accused person's pre-arrest bail application.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-karni-sena-leader-law-student-rape-case-562826",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-16"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved as the source details a genuine rape case where the Allahabad High Court rejected an anticipatory bail application, matching the candidate record."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KA",
+      "district": "Unknown",
+      "offence_sections": [
+        "IPC 354B"
+      ],
+      "category": "other",
+      "minor_involved": false,
+      "status": "QUASHED",
+      "accused_count": 2,
+      "institutional_actions": [],
+      "court": {
+        "name": "Karnataka High Court",
+        "next_hearing": null
+      },
+      "title": "Karnataka HC drops disrobing charge against two women",
+      "summary": "Two women faced allegations of assault and disrobing in a dispute. The incident occurred in Karnataka. The High Court reviewed the complaint and ruled that women cannot be charged with intent to disrobe another woman under this law. The court removed the disrobing charge from the case. Police are continuing their investigation into the remaining allegations.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-criminal-proceedings-assault-disrobe-woman-initiated-against-women-562803",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-16",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "incident_reported_date": "2026-12-16",
+      "verified": true,
+      "verification_note": "The source confirms the Karnataka High Court quashed Section 354B IPC proceedings against female petitioners."
+    }
   }
 ]
