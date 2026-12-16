@@ -8,7 +8,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 897,
+    "days_since_reported": 898,
     "district": "North",
     "fir_ref": {
       "number": "0520/2024",
@@ -54,7 +54,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 927,
+    "days_since_reported": 928,
     "district": "Delhi",
     "first_published": "2026-09-06",
     "id": "SKS-2024-DL-000001",
@@ -91,7 +91,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 1079,
+    "days_since_reported": 1080,
     "district": "Delhi",
     "fir_ref": {
       "number": "89/2024",
@@ -120,6 +120,13 @@
         "retrieved": "2026-12-15",
         "source_type": "court",
         "url": "https://delhihighcourt.nic.in/app/showFileJudgment/60815122026BA28422026_175204.pdf",
+        "url_carries_identifying_slug": true
+      },
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-16",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/161102204/",
         "url_carries_identifying_slug": true
       }
     ],

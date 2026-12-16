@@ -3,7 +3,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 0,
+    "days_since_reported": 1,
     "district": "Varanasi",
     "first_published": "2026-12-15",
     "id": "SKS-2026-UP-000022",
@@ -37,7 +37,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 14,
+    "days_since_reported": 15,
     "district": "Ayodhya",
     "first_published": "2026-12-04",
     "id": "SKS-2026-UP-000020",
@@ -73,7 +73,7 @@
       "name": "Juvenile Justice Board, Gautam Buddh Nagar",
       "next_hearing": null
     },
-    "days_since_reported": 14,
+    "days_since_reported": 15,
     "district": "Gautam Buddh Nagar",
     "first_published": "2026-12-06",
     "id": "SKS-2026-UP-000021",
@@ -105,7 +105,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 20,
+    "days_since_reported": 21,
     "district": "Meerut",
     "fir_ref": {
       "station": "Sadar Bazar"
@@ -139,7 +139,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 44,
+    "days_since_reported": 45,
     "district": "Bhadohi",
     "fir_ref": {
       "station": "Gopiganj"
@@ -174,7 +174,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 44,
+    "days_since_reported": 45,
     "district": "Mirzapur",
     "fir_ref": {
       "station": "Suriyawan"
@@ -214,7 +214,7 @@
       "name": "Allahabad High Court",
       "next_hearing": null
     },
-    "days_since_reported": 58,
+    "days_since_reported": 59,
     "district": "Bareilly",
     "fir_ref": {
       "station": "Izzatnagar"
@@ -249,7 +249,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 75,
+    "days_since_reported": 76,
     "district": "Kanpur",
     "first_published": "2026-10-25",
     "id": "SKS-2026-UP-000016",
@@ -279,7 +279,7 @@
   {
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 76,
+    "days_since_reported": 77,
     "district": "Gautam Buddha Nagar",
     "first_published": "2026-09-30",
     "id": "SKS-2026-UP-000013",
@@ -307,7 +307,7 @@
   {
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 79,
+    "days_since_reported": 80,
     "district": "Meerut",
     "first_published": "2026-09-27",
     "id": "SKS-2026-UP-000012",
@@ -334,7 +334,7 @@
     "accused_count": 2,
     "category": "rape",
     "confidence": 1.0,
-    "days_since_reported": 80,
+    "days_since_reported": 81,
     "district": "Lucknow",
     "fir_ref": {
       "station": "Mohanlalganj"
@@ -367,7 +367,7 @@
     "accused_count": 4,
     "category": "rape",
     "confidence": 1.0,
-    "days_since_reported": 82,
+    "days_since_reported": 83,
     "district": "Amroha",
     "first_published": "2026-09-24",
     "id": "SKS-2026-UP-000010",
@@ -395,7 +395,7 @@
   {
     "category": "rape",
     "confidence": 0.9,
-    "days_since_reported": 104,
+    "days_since_reported": 105,
     "district": "Gautam Buddh Nagar",
     "first_published": "2026-09-02",
     "id": "SKS-2026-UP-000009",
@@ -422,7 +422,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 105,
+    "days_since_reported": 106,
     "district": "Gautam Buddha Nagar",
     "first_published": "2026-09-01",
     "id": "SKS-2026-UP-000007",
@@ -448,7 +448,7 @@
   {
     "category": "rape",
     "confidence": 0.9,
-    "days_since_reported": 105,
+    "days_since_reported": 106,
     "district": "Noida",
     "first_published": "2026-09-02",
     "id": "SKS-2026-UP-000008",
@@ -474,7 +474,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 105,
+    "days_since_reported": 106,
     "district": "Bulandshahr",
     "first_published": "2026-10-11",
     "id": "SKS-2026-UP-000014",
@@ -506,7 +506,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 107,
+    "days_since_reported": 108,
     "district": "Gautam Buddha Nagar",
     "first_published": "2026-08-30",
     "id": "SKS-2026-UP-000006",
@@ -535,7 +535,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 108,
+    "days_since_reported": 109,
     "district": "Firozabad",
     "first_published": "2026-08-29",
     "id": "SKS-2026-UP-000005",
@@ -561,7 +561,7 @@
   {
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 110,
+    "days_since_reported": 111,
     "district": "Hathras",
     "first_published": "2026-08-27",
     "id": "SKS-2026-UP-000004",
@@ -588,7 +588,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 136,
+    "days_since_reported": 137,
     "district": "Prayagraj",
     "first_published": "2026-08-16",
     "id": "SKS-2026-UP-000003",
@@ -613,7 +613,7 @@
   {
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 167,
+    "days_since_reported": 168,
     "district": "Ghaziabad",
     "first_published": "2026-07-15",
     "id": "SKS-2026-UP-000001",
@@ -642,7 +642,7 @@
   {
     "category": "pocso",
     "confidence": 1.0,
-    "days_since_reported": 167,
+    "days_since_reported": 168,
     "district": "Ghaziabad",
     "first_published": "2026-07-15",
     "id": "SKS-2026-UP-000002",
