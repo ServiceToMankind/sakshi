@@ -540,5 +540,82 @@
       "verified": true,
       "verification_note": "The source confirms the Karnataka High Court quashed Section 354B IPC proceedings against female petitioners."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "RJ",
+      "district": "Unspecified",
+      "incident_reported_date": "2026-12-17",
+      "offence_sections": [],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "institutional_actions": [],
+      "court": {
+        "name": "Rajasthan High Court",
+        "next_hearing": null
+      },
+      "title": "Rajasthan HC refuses to compound rape case of complainant residing in US",
+      "summary": "A man sought to quash a rape FIR registered against him in Rajasthan. The High Court used an international treaty to secure the complainant's appearance from abroad. She expressed unwillingness to prosecute the case. However, the court refused to close the case because rape is a non-compoundable offence. The court directed police to submit their investigation report while protecting the accused from coercive action.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-rejects-plea-compound-rape-offence-562941",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-17"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved genuine reported rape case legal proceedings before the Rajasthan High Court."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KL",
+      "district": "Kollam",
+      "incident_reported_date": "2026-12-17",
+      "offence_sections": [
+        "BNS 64(1)",
+        "BNS 64(2)(A)(I)",
+        "BNS 74",
+        "BNS 75(1)(I)",
+        "BNS 115(2)",
+        "BNS 351(2)"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "bail_denied"
+      ],
+      "court": {
+        "name": "Kerala High Court",
+        "next_hearing": null
+      },
+      "title": "Kerala HC denies pre-arrest bail to cop accused of rape",
+      "summary": "One police officer allegedly sexually assaulted and raped a person in Kollam. The police registered a criminal case against the officer. The accused officer applied for anticipatory bail in the High Court. The Kerala High Court rejected the officer's pre-arrest bail plea. The investigation into the incident is currently ongoing.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-transgender-woman-cisgender-man-rape-bns-562902",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-17",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved genuine reported sexual offence case in Kollam where the Kerala High Court denied anticipatory bail to the accused."
+    }
   }
 ]
