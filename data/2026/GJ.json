@@ -2,8 +2,39 @@
   {
     "accused_count": 1,
     "category": "harassment",
+    "confidence": 0.95,
+    "days_since_reported": 3,
+    "district": "Surat",
+    "first_published": "2026-12-18",
+    "id": "SKS-2026-GJ-000010",
+    "incident_reported_date": "2026-12-15",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Namasthe Telangana",
+        "retrieved": "2026-12-18",
+        "source_type": "news_article",
+        "url": "https://www.ntnews.com/national/man-arrested-after-cctv-footage-captures-him-molesting-woman-inside-lift-in-surat-video-goes-viral-2586534",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "GJ",
+    "status": "FIR_FILED",
+    "summary": "A man grabbed and molested a woman inside an elevator. One factory worker was accused of committing the offence. The incident occurred in Surat district. Police identified the suspect using video footage and arrested him. Police registered a case and the investigation is currently under way.",
+    "title": "Surat police arrest man for molesting woman inside elevator",
+    "verification_note": "Approved as the source describes a genuine sexual harassment case in Surat, Gujarat, with police registering an FIR and arresting the accused.",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
+    "accused_count": 1,
+    "category": "harassment",
     "confidence": 0.92,
-    "days_since_reported": 17,
+    "days_since_reported": 18,
     "district": "Vadodara",
     "first_published": "2026-11-30",
     "id": "SKS-2026-GJ-000009",
@@ -35,7 +66,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 46,
+    "days_since_reported": 47,
     "district": "Dahod",
     "first_published": "2026-11-17",
     "id": "SKS-2026-GJ-000008",
@@ -67,7 +98,7 @@
     "accused_count": 9,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 71,
+    "days_since_reported": 72,
     "district": "Surendranagar",
     "first_published": "2026-10-11",
     "id": "SKS-2026-GJ-000005",
@@ -96,7 +127,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 77,
+    "days_since_reported": 78,
     "district": "Amreli",
     "fir_ref": {
       "station": "Jafrabad Police Station"
@@ -130,7 +161,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 106,
+    "days_since_reported": 107,
     "district": "Surat",
     "first_published": "2026-09-02",
     "id": "SKS-2026-GJ-000003",
@@ -159,7 +190,7 @@
     "accused_count": 5,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 107,
+    "days_since_reported": 108,
     "district": "UNKNOWN",
     "first_published": "2026-09-01",
     "id": "SKS-2026-GJ-000002",
@@ -187,7 +218,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 107,
+    "days_since_reported": 108,
     "district": "Unknown",
     "first_published": "2026-09-27",
     "id": "SKS-2026-GJ-000004",
@@ -214,7 +245,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 138,
+    "days_since_reported": 139,
     "district": "Surat",
     "first_published": "2026-08-29",
     "id": "SKS-2026-GJ-000001",

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T00:00:00Z",
+  "generated_at": "2026-12-18T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
-      "convictions": 0,
+      "convictions": 1,
       "district": "Delhi",
       "longest_pending": {
-        "days": 349,
+        "days": 350,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 63,
-      "pre_chargesheet": 11,
+      "median_pending_days": 59,
+      "pre_chargesheet": 12,
       "state": "DL",
-      "total": 46,
-      "under_trial": 18,
+      "total": 49,
+      "under_trial": 19,
       "under_trial_pct": 39
     },
     {
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1387,
+        "days": 1388,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1387,
+      "median_pending_days": 1388,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 10,
@@ -120,10 +120,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 443,
+        "days": 444,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 443,
+      "median_pending_days": 444,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -241,10 +241,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 573,
+        "days": 574,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 350,
+      "median_pending_days": 351,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -340,10 +340,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1544,
+        "days": 1545,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 831,
+      "median_pending_days": 832,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -371,6 +371,17 @@
       "total": 4,
       "under_trial": 2,
       "under_trial_pct": 50
+    },
+    {
+      "acquittals": 0,
+      "convictions": 1,
+      "district": "Latehar",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "JH",
+      "total": 4,
+      "under_trial": 1,
+      "under_trial_pct": 25
     },
     {
       "acquittals": 0,
@@ -480,6 +491,18 @@
     {
       "acquittals": 0,
       "convictions": 0,
+      "district": "Surat",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 3,
+      "state": "GJ",
+      "total": 3,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
       "district": "Faridabad",
       "longest_pending": null,
       "median_pending_days": null,
@@ -511,17 +534,6 @@
       "total": 3,
       "under_trial": 0,
       "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
-      "district": "Latehar",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "state": "JH",
-      "total": 3,
-      "under_trial": 1,
-      "under_trial_pct": 33
     },
     {
       "acquittals": 0,
@@ -720,6 +732,17 @@
     },
     {
       "acquittals": 1,
+      "convictions": 0,
+      "district": "South-West",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "DL",
+      "total": 2,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 1,
       "convictions": 1,
       "district": "West",
       "longest_pending": null,
@@ -737,18 +760,6 @@
       "median_pending_days": null,
       "pre_chargesheet": 2,
       "state": "GA",
-      "total": 2,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
-      "district": "Surat",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
-      "state": "GJ",
       "total": 2,
       "under_trial": 0,
       "under_trial_pct": 0
@@ -1455,17 +1466,6 @@
       "under_trial_pct": 0
     },
     {
-      "acquittals": 1,
-      "convictions": 0,
-      "district": "South-West",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "state": "DL",
-      "total": 1,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
       "acquittals": 0,
       "convictions": 1,
       "district": "Goa",
@@ -1951,6 +1951,17 @@
       "total": 1,
       "under_trial": 0,
       "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Niwari",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "MP",
+      "total": 1,
+      "under_trial": 1,
+      "under_trial_pct": 100
     },
     {
       "acquittals": 0,
