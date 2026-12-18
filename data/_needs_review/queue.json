@@ -617,5 +617,44 @@
       "verified": true,
       "verification_note": "Approved genuine reported sexual offence case in Kollam where the Kerala High Court denied anticipatory bail to the accused."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "MP",
+      "district": "Unknown",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "IPC 376(2)(F)"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CONVICTED",
+      "accused_count": 1,
+      "repeat_offence": false,
+      "institutional_actions": [
+        "convicted"
+      ],
+      "sentence_years": 20,
+      "court": {
+        "name": "Supreme Court of India",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/supreme-court/over-18-years-in-jail-good-conduct-supreme-court-reduces-life-sentence-to-20-years-in-aggravated-rape-case-563098",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-18",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Rape involving a minor — Madhya Pradesh (2026) — convicted, 20 years",
+      "summary": "In December 2026, one person was accused of the rape involving a minor in Madhya Pradesh. The accused was convicted and sentenced to 20 years in prison. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]

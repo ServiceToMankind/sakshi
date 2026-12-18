@@ -1,5 +1,53 @@
 [
   {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010317512026",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 838,
+    "district": "South-West",
+    "fir_ref": {
+      "number": "611/2024",
+      "station": "Dabri"
+    },
+    "first_published": "2026-12-18",
+    "id": "SKS-2024-DL-000005",
+    "incident_reported_date": "2024-09",
+    "institutional_actions": [
+      "convicted",
+      "appeal_filed",
+      "bail_granted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 4",
+      "POCSO 6",
+      "POCSO 5(H)",
+      "IPC 377",
+      "IPC 506"
+    ],
+    "sentence_years": 10,
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-18",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/58716122026CRLA6732026_121940.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "APPEAL_PENDING",
+    "summary": "In September 2024, one person was accused of the aggravated penetrative assault on a child in South-West, Delhi. The charges also include criminal intimidation. A weapon was used or a threat was made. Bail was granted. The accused was convicted and sentenced to 10 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — South-West (2024) — appeal pending",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "accused_count": 2,
     "category": "pocso",
     "cnr": "DLHC010036132025",
@@ -8,7 +56,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 899,
+    "days_since_reported": 900,
     "district": "North",
     "fir_ref": {
       "number": "0520/2024",
@@ -54,7 +102,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 929,
+    "days_since_reported": 930,
     "district": "Delhi",
     "first_published": "2026-09-06",
     "id": "SKS-2024-DL-000001",
@@ -85,13 +133,57 @@
   {
     "accused_count": 1,
     "category": "pocso",
+    "cnr": "DLHC010607622026",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 930,
+    "district": "Delhi",
+    "fir_ref": {
+      "number": "352/2024",
+      "station": "Prem Nagar"
+    },
+    "first_published": "2026-12-18",
+    "id": "SKS-2024-DL-000004",
+    "incident_reported_date": "2024-06",
+    "institutional_actions": [
+      "chargesheet_filed",
+      "bail_denied"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 363",
+      "IPC 376",
+      "POCSO 6"
+    ],
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-18",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/60817122026BA54582026_175205.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "UNDER_TRIAL",
+    "summary": "In June 2024, one person was accused of the aggravated penetrative assault on a child in Delhi. The charges also include kidnapping. A weapon was used or a threat was made. Police have filed a chargesheet. Bail was denied. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — Delhi (2024) — on trial",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
+    "accused_count": 1,
+    "category": "pocso",
     "cnr": "DLHC010320262026",
     "confidence": 0.95,
     "court": {
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 1081,
+    "days_since_reported": 1082,
     "district": "Delhi",
     "fir_ref": {
       "number": "89/2024",
