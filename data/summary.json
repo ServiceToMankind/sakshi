@@ -1,6 +1,6 @@
 {
-  "aggravated_total": 131,
-  "generated_at": "2026-12-18T00:00:00Z",
+  "aggravated_total": 132,
+  "generated_at": "2026-12-19T00:00:00Z",
   "monthly_trend": [
     {
       "count": 0,
@@ -31,11 +31,11 @@
       "month": "2025-07"
     },
     {
-      "count": 0,
+      "count": 1,
       "month": "2025-08"
     },
     {
-      "count": 4,
+      "count": 5,
       "month": "2025-09"
     },
     {
@@ -91,21 +91,17 @@
       "month": "2026-10"
     },
     {
-      "count": 89,
+      "count": 90,
       "month": "2026-11"
     },
     {
-      "count": 58,
+      "count": 61,
       "month": "2026-12"
     }
   ],
   "scale": {
-    "cumulative_total": 568,
+    "cumulative_total": 574,
     "daily": [
-      {
-        "count": 6,
-        "date": "2026-08-21"
-      },
       {
         "count": 2,
         "date": "2026-08-22"
@@ -581,14 +577,18 @@
       {
         "count": 7,
         "date": "2026-12-18"
+      },
+      {
+        "count": 6,
+        "date": "2026-12-19"
       }
     ],
-    "this_week": 26
+    "this_week": 27
   },
   "severity_counts": {
-    "Aggravated penetrative assault on a child": 88,
+    "Aggravated penetrative assault on a child": 89,
     "Assault to outrage modesty": 11,
-    "Child sexual offence": 117,
+    "Child sexual offence": 118,
     "Gang rape": 11,
     "Gang rape of a minor": 6,
     "Penetrative assault on a child": 16,
@@ -599,11 +599,11 @@
     "Sexual harassment": 1
   },
   "state_counts": {
-    "AP": 4,
+    "AP": 5,
     "AS": 5,
     "BR": 14,
     "CT": 4,
-    "DL": 133,
+    "DL": 136,
     "GA": 9,
     "GJ": 11,
     "HR": 21,
@@ -612,7 +612,7 @@
     "KA": 12,
     "KL": 10,
     "MH": 19,
-    "ML": 2,
+    "ML": 3,
     "MN": 3,
     "MP": 54,
     "OD": 4,
@@ -620,7 +620,7 @@
     "PY": 1,
     "RJ": 6,
     "TG": 75,
-    "TN": 92,
+    "TN": 93,
     "TR": 3,
     "UP": 27,
     "UT": 1,
@@ -631,73 +631,73 @@
     "APPEAL_PENDING": 34,
     "CHARGESHEETED": 6,
     "CLOSED": 7,
-    "CONVICTED": 99,
-    "FIR_FILED": 213,
+    "CONVICTED": 101,
+    "FIR_FILED": 215,
     "QUASHED": 10,
-    "UNDER_TRIAL": 104,
+    "UNDER_TRIAL": 106,
     "UNKNOWN": 78
   },
   "top_longest_pending": [
     {
-      "days_since_reported": 1545,
+      "days_since_reported": 1546,
       "district": "South West",
       "id": "SKS-2022-DL-000001",
       "incident_reported_date": "2022-09-25"
     },
     {
-      "days_since_reported": 1388,
+      "days_since_reported": 1389,
       "district": "South Delhi",
       "id": "SKS-2023-DL-000007",
       "incident_reported_date": "2023-03-01"
     },
     {
-      "days_since_reported": 574,
+      "days_since_reported": 575,
       "district": "East",
       "id": "SKS-2025-DL-000002",
       "incident_reported_date": "2025-05-23"
     },
     {
-      "days_since_reported": 444,
+      "days_since_reported": 445,
       "district": "Tiruvannamalai",
       "id": "SKS-2025-TN-000001",
       "incident_reported_date": "2025-09-30"
     },
     {
-      "days_since_reported": 350,
+      "days_since_reported": 351,
       "district": "Delhi",
       "id": "SKS-2026-DL-000066",
       "incident_reported_date": "2026-01-02"
     },
     {
-      "days_since_reported": 247,
+      "days_since_reported": 248,
       "district": "Delhi",
       "id": "SKS-2026-DL-000085",
       "incident_reported_date": "2026-04-15"
     },
     {
-      "days_since_reported": 129,
+      "days_since_reported": 130,
       "district": "East",
       "id": "SKS-2026-DL-000071",
       "incident_reported_date": "2026-08-11"
     },
     {
-      "days_since_reported": 120,
+      "days_since_reported": 121,
       "district": "South West",
       "id": "SKS-2026-DL-000014",
       "incident_reported_date": "2026-08-20"
     },
     {
-      "days_since_reported": 72,
+      "days_since_reported": 73,
       "district": "Delhi",
       "id": "SKS-2026-DL-000044",
       "incident_reported_date": "2026-10-07"
     },
     {
-      "days_since_reported": 64,
+      "days_since_reported": 65,
       "district": "Delhi",
       "id": "SKS-2026-DL-000064",
       "incident_reported_date": "2026-10-15"
     }
   ],
-  "total": 568
+  "total": 574
 }

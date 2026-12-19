@@ -656,5 +656,46 @@
       "title": "Rape involving a minor — Madhya Pradesh (2026) — convicted, 20 years",
       "summary": "In December 2026, one person was accused of the rape involving a minor in Madhya Pradesh. The accused was convicted and sentenced to 20 years in prison. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "AN",
+      "district": "Port Blair",
+      "offence_sections": [
+        "POCSO 4",
+        "IPC 377"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CONVICTED",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "convicted",
+        "appeal_filed"
+      ],
+      "sentence_years": 18,
+      "court": {
+        "name": "Calcutta High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-upholds-18-year-pocso-sentence-for-man-convicted-of-sexually-assaulting-minor-boy-says-victims-testimony-sufficient-563229",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-19",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "incident_reported_date": "2026-12",
+      "verified": true,
+      "title": "Penetrative assault on a child — Port Blair (2026) — convicted, 18 years",
+      "summary": "In December 2026, one person was accused of the penetrative assault on a child in Port Blair, Andaman & Nicobar. A weapon was used or a threat was made. The accused was convicted and sentenced to 18 years in prison. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]

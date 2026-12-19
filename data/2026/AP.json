@@ -3,7 +3,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 17,
+    "days_since_reported": 18,
     "district": "Prakasam",
     "first_published": "2026-12-06",
     "id": "SKS-2026-AP-000004",
@@ -32,7 +32,49 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 47,
+    "court": {
+      "name": "XV Additional District and Sessions Court, Visakhapatnam",
+      "next_hearing": null
+    },
+    "days_since_reported": 18,
+    "district": "Visakhapatnam",
+    "first_published": "2026-12-19",
+    "id": "SKS-2026-AP-000005",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made",
+      "bail_granted",
+      "convicted",
+      "acquitted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 377",
+      "IPC 292(2)"
+    ],
+    "repeat_offence": true,
+    "sentence_years": 2,
+    "sources": [
+      {
+        "publisher": "The Times of India",
+        "retrieved": "2026-12-19",
+        "source_type": "news_article",
+        "url": "https://timesofindia.indiatimes.com/city/vijayawada/australian-man-disappears-hours-before-vizag-court-upholds-conviction-for-paedophile/articleshow/136859170.cms",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "AP",
+    "status": "CONVICTED",
+    "summary": "In December 2026, one person was arrested in Visakhapatnam, Andhra Pradesh for the child sexual offence. The accused is recorded as a repeat offender. Bail was granted. The accused was first acquitted, and later convicted on appeal and sentenced to 2 years in prison. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Visakhapatnam (2026) — convicted, 2 years",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 48,
     "district": "YSR Kadapa",
     "first_published": "2026-11-23",
     "id": "SKS-2026-AP-000003",
@@ -63,7 +105,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 78,
+    "days_since_reported": 79,
     "district": "Prakasam",
     "first_published": "2026-10-27",
     "id": "SKS-2026-AP-000002",
@@ -95,7 +137,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 139,
+    "days_since_reported": 140,
     "district": "Unknown",
     "first_published": "2026-08-20",
     "id": "SKS-2026-AP-000001",
