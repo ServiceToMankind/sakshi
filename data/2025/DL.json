@@ -8,7 +8,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 412,
+    "days_since_reported": 413,
     "district": "North",
     "fir_ref": {
       "number": "944/2025",
@@ -54,7 +54,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 473,
+    "days_since_reported": 474,
     "district": "North East",
     "fir_ref": {
       "number": "461/2025",
@@ -93,6 +93,88 @@
   },
   {
     "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010585432026",
+    "confidence": 0.95,
+    "court": {
+      "name": "Delhi High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 474,
+    "district": "North West",
+    "fir_ref": {
+      "number": "564/2025",
+      "station": "Subhash Palace"
+    },
+    "first_published": "2026-12-19",
+    "id": "SKS-2025-DL-000004",
+    "incident_reported_date": "2025-09",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "bail_denied"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "BNS 137(2)",
+      "BNS 65(2)",
+      "POCSO 6"
+    ],
+    "repeat_offence": false,
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-19",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/165032465/",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "UNDER_TRIAL",
+    "summary": "In September 2025, one person was arrested in North West, Delhi for the aggravated penetrative assault on a child. The charges also include kidnapping. Police have filed a chargesheet. Bail was denied. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — North West (2025) — on trial",
+    "verified": true
+  },
+  {
+    "accused_count": 5,
+    "category": "harassment",
+    "confidence": 0.95,
+    "court": {
+      "name": "Delhi Special Fast-Track Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 501,
+    "district": "Delhi",
+    "first_published": "2026-12-19",
+    "id": "SKS-2025-DL-000005",
+    "incident_reported_date": "2025-08-05",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "bail_granted"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "repeat_offence": true,
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-19",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/delhi-court-grants-chaitanyananda-bail-in-sexual-harassment-case-bars-him-from-campus-101797648758650.html"
+      }
+    ],
+    "state": "DL",
+    "status": "UNDER_TRIAL",
+    "summary": "A former institute head allegedly sexually harassed female postgraduate students by sending obscene messages and forcing unwanted physical contact. Police charged five people for harassing students and destroying evidence. The alleged incidents took place at an educational institution in Delhi. Authorities arrested the main accused in September 2025 and later filed a comprehensive chargesheet. A local court recently granted him bail while the trial remains under way.",
+    "title": "Delhi court grants bail to institute head in sexual harassment case",
+    "verification_note": "The source confirms a sexual harassment case against an accused in Delhi handled by a special fast-track court.",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
+    "accused_count": 1,
     "category": "rape",
     "cnr": "DLHC010351762026",
     "confidence": 0.95,
@@ -100,7 +182,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 574,
+    "days_since_reported": 575,
     "district": "East",
     "fir_ref": {
       "number": "234/2025",
