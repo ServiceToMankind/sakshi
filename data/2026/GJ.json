@@ -3,7 +3,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 4,
+    "days_since_reported": 5,
     "district": "Surat",
     "first_published": "2026-12-18",
     "id": "SKS-2026-GJ-000010",
@@ -32,9 +32,41 @@
   },
   {
     "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 19,
+    "district": "Mehsana",
+    "first_published": "2026-12-20",
+    "id": "SKS-2026-GJ-000011",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "BNS",
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Namasthe Telangana",
+        "retrieved": "2026-12-20",
+        "source_type": "news_article",
+        "url": "https://www.ntnews.com/news/horrific-incident-in-gujarat-stepfather-sexually-assaults-13-year-old-girl-2588293",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "GJ",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, one person was arrested in Mehsana, Gujarat for the child sexual offence. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Mehsana (2026) — FIR filed",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
     "category": "harassment",
     "confidence": 0.92,
-    "days_since_reported": 19,
+    "days_since_reported": 20,
     "district": "Vadodara",
     "first_published": "2026-11-30",
     "id": "SKS-2026-GJ-000009",
@@ -66,7 +98,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 48,
+    "days_since_reported": 49,
     "district": "Dahod",
     "first_published": "2026-11-17",
     "id": "SKS-2026-GJ-000008",
@@ -98,7 +130,7 @@
     "accused_count": 9,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 73,
+    "days_since_reported": 74,
     "district": "Surendranagar",
     "first_published": "2026-10-11",
     "id": "SKS-2026-GJ-000005",
@@ -127,7 +159,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 79,
+    "days_since_reported": 80,
     "district": "Amreli",
     "fir_ref": {
       "station": "Jafrabad Police Station"
@@ -161,7 +193,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 108,
+    "days_since_reported": 109,
     "district": "Surat",
     "first_published": "2026-09-02",
     "id": "SKS-2026-GJ-000003",
@@ -190,7 +222,7 @@
     "accused_count": 5,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 109,
+    "days_since_reported": 110,
     "district": "UNKNOWN",
     "first_published": "2026-09-01",
     "id": "SKS-2026-GJ-000002",
@@ -218,7 +250,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 109,
+    "days_since_reported": 110,
     "district": "Unknown",
     "first_published": "2026-09-27",
     "id": "SKS-2026-GJ-000004",
@@ -245,7 +277,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 140,
+    "days_since_reported": 141,
     "district": "Surat",
     "first_published": "2026-08-29",
     "id": "SKS-2026-GJ-000001",
