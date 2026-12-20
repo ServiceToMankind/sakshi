@@ -228,6 +228,12 @@
       "last_seen": "2026-07-23",
       "outcome": "out_of_scope"
     },
+    "03a781e433f2b5bad4777ac18da9c5e3ac05cfc622a44fdf4b51b0f32041b383": {
+      "attempts": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "outcome": "staged_pending"
+    },
     "03cd4d31daefc2764670566cd263d2792e5b68956ff41b638bb9ad564c3eea6a": {
       "attempts": 0,
       "first_seen": "2026-09-25",
@@ -4113,8 +4119,8 @@
     "3c90eb6b45ce9491b3163bd39837f638bbd84e224cf352100f5be740a95f6835": {
       "attempts": 0,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-20",
+      "outcome": "published"
     },
     "3cb2876d90e3354e2159100ae1cac9cb01aae239f0192d345e6f6cfcadf69519": {
       "attempts": 0,
@@ -4822,6 +4828,12 @@
       "attempts": 0,
       "first_seen": "2026-07-31",
       "last_seen": "2026-07-31",
+      "outcome": "not_a_case"
+    },
+    "444d58c1bae14382e58bea70cbddff2f1187ad328ba73084207b253a0c5107c5": {
+      "attempts": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "outcome": "not_a_case"
     },
     "4451757169f0ea83ef175630efd4e372bcd9180a2e3283f120052ba0357b1446": {
@@ -7397,6 +7409,12 @@
       "first_seen": "2026-07-26",
       "last_seen": "2026-07-26",
       "outcome": "not_a_case"
+    },
+    "68837616b8d9c7b4e3ca0b8cc81156a30838e5b4b02776c6dc0551654a07107e": {
+      "attempts": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "outcome": "staged_pending"
     },
     "689630a4b5337509f5a3e93d73f0ee8c191ccb02db1eb1260c66b3da7f242300": {
       "attempts": 0,
@@ -10563,8 +10581,8 @@
     "955539b41577b7ce37d50a03a6c691b24be74d59061b09d357ee1849f49f9622": {
       "attempts": 0,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-20",
+      "outcome": "published"
     },
     "95613c21dca2aecfc71bbfb3e9a11628197be8a18af595fc62abdc214016eaed": {
       "attempts": 0,
@@ -12255,8 +12273,8 @@
     "afa65b3731fbaf7827735e179fdb10bc2beb94fbd7db1315e2225f270faa9f01": {
       "attempts": 0,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-20",
+      "outcome": "published"
     },
     "afabc43f13ddef989fd71d58143e573c9f835cb67256cbb40e52aa54bf07c570": {
       "attempts": 0,
@@ -14526,6 +14544,12 @@
       "last_seen": "2026-08-11",
       "outcome": "not_a_case"
     },
+    "d24d9cd21c6d0eb15897bc2614c3f5d07e7b8cab0f0fba90610322753db20f49": {
+      "attempts": 0,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "outcome": "staged_pending"
+    },
     "d2539699915a00c8e11016037ef69fae539cfe985db0415b9e6af3dc47eca549": {
       "attempts": 0,
       "first_seen": "2026-10-05",
@@ -16065,8 +16089,8 @@
     "e8d90133596a093cb3c91e0a7a9ffbd149f020b88a2a8b75ccb852397ee98128": {
       "attempts": 0,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-20",
+      "outcome": "published"
     },
     "e8df4b17e2c67acd06ff5237c7b053426420bc041f07d84450339b5d6b252384": {
       "attempts": 0,
@@ -16449,8 +16473,8 @@
     "f02085e4711dab98dd80faa36cc53726f6f13e8960883de69391192a00277b68": {
       "attempts": 0,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-20",
+      "outcome": "published"
     },
     "f0420885c9d8bbcdf03097fa3acf54eafba4eecf2a791c6ac86bcc2d27355d24": {
       "attempts": 0,
@@ -16545,8 +16569,8 @@
     "f12def45f1d1f5cf1be1eb6cf5da35b4fc5a5071c87881aaa9dd213070537147": {
       "attempts": 0,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-20",
+      "outcome": "published"
     },
     "f15bfce3136693d1f678b1da8e4d2353305a1c9c5b599febffa0ba68557f5310": {
       "attempts": 0,
