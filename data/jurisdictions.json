@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T00:00:00Z",
+  "generated_at": "2026-12-21T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 1,
       "district": "Delhi",
       "longest_pending": {
-        "days": 352,
+        "days": 353,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 61,
+      "median_pending_days": 62,
       "pre_chargesheet": 12,
       "state": "DL",
       "total": 50,
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1390,
+        "days": 1391,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1390,
+      "median_pending_days": 1391,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 10,
@@ -120,10 +120,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 446,
+        "days": 447,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 446,
+      "median_pending_days": 447,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -253,10 +253,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 576,
+        "days": 577,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 353,
+      "median_pending_days": 354,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -340,10 +340,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1547,
+        "days": 1548,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 834,
+      "median_pending_days": 835,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -565,6 +565,18 @@
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 2,
+      "state": "KL",
+      "total": 3,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Thiruvananthapuram",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 3,
       "state": "KL",
       "total": 3,
       "under_trial": 0,
@@ -892,18 +904,6 @@
       "acquittals": 0,
       "convictions": 0,
       "district": "Ernakulam",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
-      "state": "KL",
-      "total": 2,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
-      "district": "Thiruvananthapuram",
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 2,
@@ -2315,6 +2315,18 @@
       "acquittals": 0,
       "convictions": 0,
       "district": "Kanniyakumari",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
+      "state": "TN",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Krishnagiri",
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 1,
