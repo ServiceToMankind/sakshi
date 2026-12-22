@@ -8,7 +8,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 20,
+    "days_since_reported": 21,
     "district": "Satna",
     "fir_ref": {
       "number": "216/2026",
@@ -49,7 +49,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 20,
+    "days_since_reported": 21,
     "district": "Indore",
     "first_published": "2026-12-09",
     "id": "SKS-2026-MP-000043",
@@ -84,7 +84,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 20,
+    "days_since_reported": 21,
     "district": "Seoni",
     "first_published": "2026-12-10",
     "id": "SKS-2026-MP-000044",
@@ -120,7 +120,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 20,
+    "days_since_reported": 21,
     "district": "Indore",
     "first_published": "2026-12-10",
     "id": "SKS-2026-MP-000045",
@@ -147,6 +147,45 @@
     "verified": true
   },
   {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "MPHC010556562021",
+    "confidence": 0.95,
+    "court": {
+      "name": "Madhya Pradesh High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 21,
+    "district": "Balaghat",
+    "first_published": "2026-12-22",
+    "id": "SKS-2026-MP-000047",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "convicted",
+      "bail_granted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "IPC 376(3)",
+      "IPC 376(2)(N)",
+      "POCSO 4"
+    ],
+    "sources": [
+      {
+        "publisher": "Madhya Pradesh High Court",
+        "retrieved": "2026-12-22",
+        "source_type": "court",
+        "url": "https://indiankanoon.org/doc/182791195/",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "MP",
+    "status": "APPEAL_PENDING",
+    "summary": "In December 2026, one person was accused of the rape of a minor in Balaghat, Madhya Pradesh. Bail was granted. The accused was convicted. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Rape of a minor — Balaghat (2026) — appeal pending",
+    "verified": true
+  },
+  {
     "category": "pocso",
     "cnr": "MPHC020440702026",
     "confidence": 0.95,
@@ -154,7 +193,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 50,
+    "days_since_reported": 51,
     "district": "Indore",
     "first_published": "2026-11-04",
     "id": "SKS-2026-MP-000035",
@@ -189,7 +228,7 @@
       "name": "High Court of Madhya Pradesh at Gwalior",
       "next_hearing": null
     },
-    "days_since_reported": 50,
+    "days_since_reported": 51,
     "district": "Datia",
     "fir_ref": {
       "number": "490/2026",
@@ -234,7 +273,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 50,
+    "days_since_reported": 51,
     "district": "Indore",
     "first_published": "2026-11-09",
     "id": "SKS-2026-MP-000037",
@@ -266,7 +305,7 @@
       "name": "Madhya Pradesh High Court at Gwalior",
       "next_hearing": null
     },
-    "days_since_reported": 50,
+    "days_since_reported": 51,
     "district": "Gwalior",
     "fir_ref": {
       "number": "213/2026",
@@ -312,7 +351,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 50,
+    "days_since_reported": 51,
     "district": "Guna",
     "first_published": "2026-11-25",
     "id": "SKS-2026-MP-000039",
@@ -349,7 +388,7 @@
       "name": "High Court of Madhya Pradesh at Jabalpur",
       "next_hearing": null
     },
-    "days_since_reported": 50,
+    "days_since_reported": 51,
     "district": "Bhopal",
     "fir_ref": {
       "number": "33/2026",
@@ -397,7 +436,7 @@
       "name": "High Court of Madhya Pradesh at Jabalpur",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Narsinghpur",
     "fir_ref": {
       "number": "154/2026",
@@ -442,7 +481,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Dewas",
     "first_published": "2026-10-12",
     "id": "SKS-2026-MP-000013",
@@ -489,7 +528,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Indore",
     "first_published": "2026-10-13",
     "id": "SKS-2026-MP-000017",
@@ -516,7 +555,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Indore",
     "first_published": "2026-10-18",
     "id": "SKS-2026-MP-000026",
@@ -550,7 +589,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Ratlam",
     "fir_ref": {
       "number": "407/2025",
@@ -596,7 +635,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Indore",
     "fir_ref": {
       "number": "147/2025",
@@ -641,7 +680,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Indore",
     "fir_ref": {
       "number": "283/2025",
@@ -688,7 +727,7 @@
       "name": "Bhopal POCSO Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Bhopal",
     "first_published": "2026-10-28",
     "id": "SKS-2026-MP-000031",
@@ -725,7 +764,7 @@
       "name": "POCSO Special Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Bhopal",
     "first_published": "2026-10-29",
     "id": "SKS-2026-MP-000032",
@@ -762,7 +801,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Narsinghpur",
     "fir_ref": {
       "number": "52/2026",
@@ -811,7 +850,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "Indore",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MP-000023",
@@ -842,7 +881,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 91,
+    "days_since_reported": 92,
     "district": "Alirajpur",
     "first_published": "2026-10-13",
     "id": "SKS-2026-MP-000019",
@@ -872,7 +911,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Indore",
     "first_published": "2026-10-12",
     "id": "SKS-2026-MP-000012",
@@ -906,7 +945,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Indore",
     "first_published": "2026-10-12",
     "id": "SKS-2026-MP-000014",
@@ -936,7 +975,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Ratlam",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MP-000015",
@@ -969,7 +1008,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Indore",
     "first_published": "2026-10-13",
     "id": "SKS-2026-MP-000018",
@@ -1003,7 +1042,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Ratlam",
     "first_published": "2026-10-13",
     "id": "SKS-2026-MP-000020",
@@ -1036,7 +1075,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Indore",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MP-000022",
@@ -1066,7 +1105,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Indore",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MP-000024",
@@ -1097,7 +1136,7 @@
       "name": "High Court of Madhya Pradesh at Gwalior",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Bhind",
     "fir_ref": {
       "number": "200/2024",
@@ -1142,7 +1181,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Bhind",
     "first_published": "2026-08-12",
     "id": "SKS-2026-MP-000004",
@@ -1169,7 +1208,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Narmadapuram",
     "first_published": "2026-08-25",
     "id": "SKS-2026-MP-000008",
@@ -1200,7 +1239,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Indore",
     "first_published": "2026-09-03",
     "id": "SKS-2026-MP-000009",
@@ -1232,7 +1271,7 @@
       "name": "High Court of Madhya Pradesh at Jabalpur",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Anuppur",
     "fir_ref": {
       "number": "210/2026",
@@ -1277,7 +1316,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Indore",
     "first_published": "2026-10-12",
     "id": "SKS-2026-MP-000016",
@@ -1309,7 +1348,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Indore",
     "first_published": "2026-10-13",
     "id": "SKS-2026-MP-000021",
@@ -1343,7 +1382,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Indore",
     "first_published": "2026-10-14",
     "id": "SKS-2026-MP-000025",
@@ -1375,7 +1414,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 142,
+    "days_since_reported": 143,
     "district": "Niwari",
     "fir_ref": {
       "number": "236/2026",
@@ -1417,7 +1456,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 173,
+    "days_since_reported": 174,
     "district": "Ratlam",
     "first_published": "2026-08-12",
     "id": "SKS-2026-MP-000003",
@@ -1453,7 +1492,7 @@
       "name": "High Court of Madhya Pradesh at Indore",
       "next_hearing": null
     },
-    "days_since_reported": 173,
+    "days_since_reported": 174,
     "district": "Indore",
     "first_published": "2026-08-13",
     "id": "SKS-2026-MP-000005",
@@ -1483,7 +1522,7 @@
       "name": "Madhya Pradesh High Court at Gwalior",
       "next_hearing": null
     },
-    "days_since_reported": 234,
+    "days_since_reported": 235,
     "district": "Shivpuri",
     "fir_ref": {
       "number": "184/2026",
@@ -1527,7 +1566,7 @@
       "name": "High Court of Madhya Pradesh at Jabalpur",
       "next_hearing": null
     },
-    "days_since_reported": 295,
+    "days_since_reported": 296,
     "district": "Bhopal",
     "fir_ref": {
       "number": "106/2026",
@@ -1570,7 +1609,7 @@
       "name": "High Court of Madhya Pradesh at Jabalpur",
       "next_hearing": null
     },
-    "days_since_reported": 295,
+    "days_since_reported": 296,
     "district": "Dindori",
     "fir_ref": {
       "number": "67/2026",
@@ -1623,7 +1662,7 @@
       "name": "High Court of Madhya Pradesh at Jabalpur",
       "next_hearing": null
     },
-    "days_since_reported": 323,
+    "days_since_reported": 324,
     "district": "Sagar",
     "fir_ref": {
       "number": "34 of 2026",
@@ -1668,7 +1707,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 354,
+    "days_since_reported": 355,
     "district": "Dhar",
     "fir_ref": {
       "number": "0009/2026",
@@ -1704,7 +1743,7 @@
       "name": "Madhya Pradesh High Court",
       "next_hearing": null
     },
-    "days_since_reported": 354,
+    "days_since_reported": 355,
     "district": "Seoni",
     "fir_ref": {
       "number": "16/2026",

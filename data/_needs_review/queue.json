@@ -373,5 +373,45 @@
       "title": "Penetrative assault on a child — Delhi (2026) — FIR filed",
       "summary": "In December 2026, one person was accused of the penetrative assault on a child in Delhi. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "MH",
+      "district": "Ahmednagar",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "POCSO"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CONVICTED",
+      "accused_count": 3,
+      "repeat_offence": false,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "convicted"
+      ],
+      "sentence_years": 30,
+      "court": {
+        "name": "Bombay High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-commutes-death-sends-convicts-jail-30years-without-remission-563612",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-22",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Child sexual offence — Ahmednagar (2026) — convicted, 30 years",
+      "summary": "In December 2026, three people were accused of the child sexual offence in Ahmednagar, Maharashtra. A weapon was used or a threat was made. The accused were convicted and sentenced each to 30 years in prison. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]
