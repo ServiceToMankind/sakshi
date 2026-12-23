@@ -4,6 +4,39 @@
       "possible_child_case"
     ],
     "record": {
+      "accused_count": 4,
+      "category": "rape",
+      "confidence": 0.95,
+      "days_since_reported": null,
+      "district": "Tirunelveli",
+      "first_published": "2026-12-19",
+      "id": "SKS-2026-TN-000076",
+      "incident_reported_date": "2026-12",
+      "institutional_actions": [],
+      "minor_involved": true,
+      "offence_sections": [],
+      "sources": [
+        {
+          "publisher": "Daily Thanthi",
+          "retrieved": "2026-12-19",
+          "source_type": "news_article",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/young-woman-gang-raped-in-nellai-police-on-the-hunt-for-4-suspects",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "state": "TN",
+      "status": "FIR_FILED",
+      "summary": "In December 2026, four people were accused of the rape involving a minor in Tirunelveli, Tamil Nadu. A weapon was used or a threat was made. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+      "title": "Rape involving a minor — Tirunelveli (2026) — FIR filed",
+      "verified": true,
+      "weapon_or_threat": true
+    }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
       "accused_count": 1,
       "category": "harassment",
       "confidence": 0.95,
@@ -412,6 +445,77 @@
       "verified": true,
       "title": "Child sexual offence — Ahmednagar (2026) — convicted, 30 years",
       "summary": "In December 2026, three people were accused of the child sexual offence in Ahmednagar, Maharashtra. A weapon was used or a threat was made. The accused were convicted and sentenced each to 30 years in prison. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "MH",
+      "district": "Ahmednagar",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "CONVICTED",
+      "accused_count": 2,
+      "repeat_offence": false,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "convicted"
+      ],
+      "sentence_years": 30,
+      "court": {
+        "name": "Bombay High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/brutality-of-crime-public-outrage-alone-cant-justify-death-penalty-bombay-high-court-in-kopardi-gang-rape-murder-case-563763",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-23",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Child sexual offence — Ahmednagar (2026) — convicted, 30 years",
+      "summary": "In December 2026, two people were accused of the child sexual offence in Ahmednagar, Maharashtra. A weapon was used or a threat was made. The accused were convicted and sentenced each to 30 years in prison. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KL",
+      "district": "Thiruvananthapuram",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "FIR_FILED",
+      "accused_count": 3,
+      "institutional_actions": [],
+      "court": {
+        "name": "Kerala High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-vehicle-modification-tinted-glass-mangalapuram-563719",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-23",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Child sexual offence — Thiruvananthapuram (2026) — FIR filed",
+      "summary": "In December 2026, three people were accused of the child sexual offence in Thiruvananthapuram, Kerala. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
   }
 ]

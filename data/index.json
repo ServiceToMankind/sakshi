@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:00:00Z",
+  "generated_at": "2026-12-23T00:00:00Z",
   "shards": [
     {
       "bytes": 1750,
@@ -121,9 +121,9 @@
       "year": "2016"
     },
     {
-      "bytes": 1689,
+      "bytes": 3486,
       "path": "2017/DL.json",
-      "records": 1,
+      "records": 2,
       "state": "DL",
       "year": "2017"
     },
@@ -338,9 +338,9 @@
       "year": "2023"
     },
     {
-      "bytes": 7667,
+      "bytes": 9076,
       "path": "2024/DL.json",
-      "records": 5,
+      "records": 6,
       "state": "DL",
       "year": "2024"
     },
@@ -471,7 +471,7 @@
       "year": "2026"
     },
     {
-      "bytes": 6102,
+      "bytes": 6103,
       "path": "2026/AS.json",
       "records": 5,
       "state": "AS",
@@ -492,9 +492,9 @@
       "year": "2026"
     },
     {
-      "bytes": 123162,
+      "bytes": 124617,
       "path": "2026/DL.json",
-      "records": 94,
+      "records": 95,
       "state": "DL",
       "year": "2026"
     },
@@ -548,9 +548,9 @@
       "year": "2026"
     },
     {
-      "bytes": 22266,
+      "bytes": 24679,
       "path": "2026/MH.json",
-      "records": 18,
+      "records": 20,
       "state": "MH",
       "year": "2026"
     },
@@ -604,16 +604,16 @@
       "year": "2026"
     },
     {
-      "bytes": 85825,
+      "bytes": 85826,
       "path": "2026/TG.json",
       "records": 72,
       "state": "TG",
       "year": "2026"
     },
     {
-      "bytes": 92507,
+      "bytes": 93432,
       "path": "2026/TN.json",
-      "records": 77,
+      "records": 78,
       "state": "TN",
       "year": "2026"
     },

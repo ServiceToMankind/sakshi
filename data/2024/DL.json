@@ -8,7 +8,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 842,
+    "days_since_reported": 843,
     "district": "South-West",
     "fir_ref": {
       "number": "611/2024",
@@ -56,7 +56,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 904,
+    "days_since_reported": 905,
     "district": "North",
     "fir_ref": {
       "number": "0520/2024",
@@ -102,7 +102,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 934,
+    "days_since_reported": 935,
     "district": "Delhi",
     "first_published": "2026-09-06",
     "id": "SKS-2024-DL-000001",
@@ -139,7 +139,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 934,
+    "days_since_reported": 935,
     "district": "Delhi",
     "fir_ref": {
       "number": "352/2024",
@@ -176,6 +176,40 @@
   },
   {
     "accused_count": 1,
+    "category": "harassment",
+    "confidence": 0.95,
+    "court": {
+      "name": "Delhi High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 996,
+    "district": "Delhi",
+    "first_published": "2026-12-23",
+    "id": "SKS-2024-DL-000006",
+    "incident_reported_date": "2024-04-01",
+    "institutional_actions": [
+      "arrest_made",
+      "bail_granted"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "The Hindu",
+        "retrieved": "2026-12-23",
+        "source_type": "news_article",
+        "url": "https://www.thehindu.com/news/cities/Delhi/sexual-harassment-of-female-commuters-on-metro-endemic-says-delhi-high-court/article71845043.ece"
+      }
+    ],
+    "state": "DL",
+    "status": "UNDER_TRIAL",
+    "summary": "A man inappropriately touched a female commuter while she was boarding a metro train. One man was accused in the case. The incident took place in Delhi. Police arrested the accused on the same day and he was later granted bail. The Delhi High Court refused to close the case despite an out-of-court settlement.",
+    "title": "Delhi High Court refuses to quash metro sexual harassment FIR",
+    "verification_note": "The report details a specific sexual harassment case in Delhi where the Delhi High Court refused to quash the proceedings.",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
     "category": "pocso",
     "cnr": "DLHC010320262026",
     "confidence": 0.95,
@@ -183,7 +217,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 1086,
+    "days_since_reported": 1087,
     "district": "Delhi",
     "fir_ref": {
       "number": "89/2024",
