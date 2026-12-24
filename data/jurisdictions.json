@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T00:00:00Z",
+  "generated_at": "2026-12-24T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 2,
       "district": "Delhi",
       "longest_pending": {
-        "days": 355,
+        "days": 356,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 64,
+      "median_pending_days": 65,
       "pre_chargesheet": 12,
       "state": "DL",
       "total": 53,
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1393,
+        "days": 1394,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1393,
+      "median_pending_days": 1394,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 10,
@@ -105,6 +105,30 @@
     },
     {
       "acquittals": 0,
+      "convictions": 3,
+      "district": "Thoothukudi",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 2,
+      "state": "TN",
+      "total": 7,
+      "under_trial": 1,
+      "under_trial_pct": 14
+    },
+    {
+      "acquittals": 0,
+      "convictions": 2,
+      "district": "Tirunelveli",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 3,
+      "state": "TN",
+      "total": 7,
+      "under_trial": 1,
+      "under_trial_pct": 14
+    },
+    {
+      "acquittals": 0,
       "convictions": 2,
       "district": "Tiruvallur",
       "longest_pending": null,
@@ -120,10 +144,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 449,
+        "days": 450,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 449,
+      "median_pending_days": 450,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -190,30 +214,6 @@
     },
     {
       "acquittals": 0,
-      "convictions": 2,
-      "district": "Thoothukudi",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
-      "state": "TN",
-      "total": 6,
-      "under_trial": 1,
-      "under_trial_pct": 17
-    },
-    {
-      "acquittals": 0,
-      "convictions": 2,
-      "district": "Tirunelveli",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
-      "state": "TN",
-      "total": 6,
-      "under_trial": 1,
-      "under_trial_pct": 17
-    },
-    {
-      "acquittals": 0,
       "convictions": 1,
       "district": "Unknown",
       "longest_pending": null,
@@ -253,10 +253,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 579,
+        "days": 580,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 356,
+      "median_pending_days": 357,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -352,10 +352,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1550,
+        "days": 1551,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 837,
+      "median_pending_days": 838,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -1157,18 +1157,6 @@
     {
       "acquittals": 0,
       "convictions": 1,
-      "district": "Thanjavur",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 1,
-      "state": "TN",
-      "total": 2,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 1,
       "district": "Tiruppur",
       "longest_pending": null,
       "median_pending_days": null,
@@ -1309,6 +1297,17 @@
       "acquittals": 0,
       "convictions": 0,
       "district": "Kamrup Metropolitan",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "state": "AS",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 1,
+      "district": "Lakhimpur",
       "longest_pending": null,
       "median_pending_days": null,
       "state": "AS",
@@ -2417,6 +2416,18 @@
     },
     {
       "acquittals": 0,
+      "convictions": 0,
+      "district": "Thanjavur",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
+      "state": "TN",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
       "convictions": 1,
       "district": "Theni",
       "longest_pending": null,
@@ -2583,6 +2594,18 @@
       "district": "Firozabad",
       "longest_pending": null,
       "median_pending_days": null,
+      "state": "UP",
+      "total": 1,
+      "under_trial": 0,
+      "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Hamirpur",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
       "state": "UP",
       "total": 1,
       "under_trial": 0,

@@ -1,9 +1,45 @@
 [
   {
     "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Special POCSO Court, Lakhimpur",
+      "next_hearing": null
+    },
+    "days_since_reported": 23,
+    "district": "Lakhimpur",
+    "first_published": "2026-12-24",
+    "id": "SKS-2026-AS-000006",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "convicted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 6"
+    ],
+    "sentence_years": 10,
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-24",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/assam-court-sentences-76-year-old-man-to-10-years-in-jail-for-sexually-assaulting-minor-in-2019-101798025510872.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "AS",
+    "status": "CONVICTED",
+    "summary": "In December 2026, one person was accused of the aggravated penetrative assault on a child in Lakhimpur, Assam. The accused was convicted and sentenced to 10 years in prison. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Aggravated penetrative assault on a child — Lakhimpur (2026) — convicted, 10 years",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 69,
+    "days_since_reported": 70,
     "district": "Cachar",
     "first_published": "2026-10-16",
     "id": "SKS-2026-AS-000005",
@@ -31,7 +67,7 @@
   {
     "category": "sexual_assault",
     "confidence": 0.9,
-    "days_since_reported": 80,
+    "days_since_reported": 81,
     "district": "Kamrup Metropolitan",
     "first_published": "2026-10-04",
     "id": "SKS-2026-AS-000003",
@@ -60,7 +96,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 100,
+    "days_since_reported": 101,
     "district": "Dibrugarh",
     "first_published": "2026-09-14",
     "id": "SKS-2026-AS-000002",
@@ -89,7 +125,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 113,
+    "days_since_reported": 114,
     "district": "Sivasagar",
     "first_published": "2026-09-05",
     "id": "SKS-2026-AS-000001",
@@ -125,7 +161,7 @@
       "name": "Juvenile Justice Board, Hailakandi",
       "next_hearing": null
     },
-    "days_since_reported": 144,
+    "days_since_reported": 145,
     "district": "Hailakandi",
     "first_published": "2026-10-15",
     "id": "SKS-2026-AS-000004",

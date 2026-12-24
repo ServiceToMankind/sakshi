@@ -8,7 +8,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 843,
+    "days_since_reported": 844,
     "district": "South-West",
     "fir_ref": {
       "number": "611/2024",
@@ -56,7 +56,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 905,
+    "days_since_reported": 906,
     "district": "North",
     "fir_ref": {
       "number": "0520/2024",
@@ -102,7 +102,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 935,
+    "days_since_reported": 936,
     "district": "Delhi",
     "first_published": "2026-09-06",
     "id": "SKS-2024-DL-000001",
@@ -139,7 +139,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 935,
+    "days_since_reported": 936,
     "district": "Delhi",
     "fir_ref": {
       "number": "352/2024",
@@ -182,7 +182,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 996,
+    "days_since_reported": 997,
     "district": "Delhi",
     "first_published": "2026-12-23",
     "id": "SKS-2024-DL-000006",
@@ -217,7 +217,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 1087,
+    "days_since_reported": 1088,
     "district": "Delhi",
     "fir_ref": {
       "number": "89/2024",

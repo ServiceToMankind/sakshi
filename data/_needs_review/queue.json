@@ -4,6 +4,47 @@
       "possible_child_case"
     ],
     "record": {
+      "accused_count": 3,
+      "category": "rape",
+      "confidence": 0.95,
+      "court": {
+        "name": "Thanjavur Mahila Special Court",
+        "next_hearing": null
+      },
+      "days_since_reported": null,
+      "district": "Thanjavur",
+      "first_published": "2026-11-22",
+      "id": "SKS-2026-TN-000062",
+      "incident_reported_date": "2026-11",
+      "institutional_actions": [
+        "arrest_made",
+        "convicted"
+      ],
+      "minor_involved": true,
+      "offence_sections": [],
+      "sentence_years": 20,
+      "sources": [
+        {
+          "publisher": "Daily Thanthi",
+          "retrieved": "2026-11-22",
+          "source_type": "news_article",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/gang-rape-of-young-woman-3-men-each-sentenced-to-20-years-in-prison",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "state": "TN",
+      "status": "CONVICTED",
+      "summary": "In November 2026, three people were arrested in Thanjavur, Tamil Nadu for the rape involving a minor. A weapon was used or a threat was made. The accused were convicted and sentenced each to 20 years in prison. Identifying details are withheld by law (POCSO s.23).",
+      "title": "Rape involving a minor — Thanjavur (2026) — convicted, 20 years",
+      "verified": true,
+      "weapon_or_threat": true
+    }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
       "accused_count": 4,
       "category": "rape",
       "confidence": 0.95,
@@ -516,6 +557,90 @@
       "verified": true,
       "title": "Child sexual offence — Thiruvananthapuram (2026) — FIR filed",
       "summary": "In December 2026, three people were accused of the child sexual offence in Thiruvananthapuram, Kerala. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "JK",
+      "district": "Unknown",
+      "incident_reported_date": "2026-12-23",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 420"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "chargesheet_filed"
+      ],
+      "court": {
+        "name": "High Court of Jammu & Kashmir and Ladakh",
+        "next_hearing": null
+      },
+      "title": "J&K High Court refuses to drop rape FIR over false promise of marriage",
+      "summary": "A man was accused of rape and cheating after allegedly entering a relationship on a false promise of marriage. Police investigated the case and filed a chargesheet. The accused asked the High Court to drop the charges. The High Court refused to drop the case and directed the trial to proceed.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/jammu-kashmir/both-parties-being-married-is-a-matter-for-trial-in-rape-case-over-promise-of-marriage-jkl-high-court-refuses-to-quash-fir-563779",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved as the source describes a genuine court proceeding refusing to quash a rape and cheating case under trial."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "UP",
+      "district": "Unnao",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 363",
+        "IPC 366",
+        "POCSO 5(C)",
+        "POCSO 6",
+        "IPC 376(2)(B)"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "APPEAL_PENDING",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "convicted",
+        "appeal_filed",
+        "bail_granted"
+      ],
+      "court": {
+        "name": "Delhi High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/unnao-rape-case-delhi-high-court-grants-7-days-custody-parole-to-kuldeep-singh-sengar-on-medical-grounds-563830",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-24",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "incident_reported_date": "2026-12",
+      "verified": true,
+      "title": "Aggravated penetrative assault on a child — Unnao (2026) — appeal pending",
+      "summary": "In December 2026, one person was accused of the aggravated penetrative assault on a child in Unnao, Uttar Pradesh. The charges also include kidnapping and abduction. A weapon was used or a threat was made. Bail was granted. The accused was convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
   }
 ]
