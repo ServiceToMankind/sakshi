@@ -1,9 +1,45 @@
 [
   {
+    "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Special POCSO Court, Patna",
+      "next_hearing": null
+    },
+    "days_since_reported": 24,
+    "district": "Patna",
+    "first_published": "2026-12-25",
+    "id": "SKS-2026-BR-000015",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "sit_formed",
+      "bail_granted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-25",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/court-rejects-cbi-closure-report-in-neet-aspirant-s-death-case-in-patna-101798171779142.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "BR",
+    "status": "UNDER_TRIAL",
+    "summary": "In December 2026, one person was accused of the child sexual offence in Patna, Bihar. A special investigation team was formed. Bail was granted. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Patna (2026) — on trial",
+    "verified": true
+  },
+  {
     "accused_count": 3,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 43,
+    "days_since_reported": 44,
     "district": "Rohtas",
     "first_published": "2026-11-11",
     "id": "SKS-2026-BR-000014",
@@ -39,7 +75,7 @@
       "name": "Patna High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Patna",
     "first_published": "2026-10-18",
     "id": "SKS-2026-BR-000013",
@@ -75,7 +111,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Begusarai",
     "first_published": "2026-09-30",
     "id": "SKS-2026-BR-000011",
@@ -104,7 +140,7 @@
     "accused_count": 3,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 88,
+    "days_since_reported": 89,
     "district": "Banka",
     "first_published": "2026-09-27",
     "id": "SKS-2026-BR-000010",
@@ -130,7 +166,7 @@
     "accused_count": 4,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 91,
+    "days_since_reported": 92,
     "district": "Samastipur",
     "first_published": "2026-09-24",
     "id": "SKS-2026-BR-000006",
@@ -159,7 +195,7 @@
     "accused_count": 2,
     "category": "harassment",
     "confidence": 1.0,
-    "days_since_reported": 111,
+    "days_since_reported": 112,
     "district": "Buxar",
     "first_published": "2026-09-04",
     "id": "SKS-2026-BR-000002",
@@ -187,7 +223,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Unknown",
     "first_published": "2026-09-02",
     "id": "SKS-2026-BR-000001",
@@ -215,7 +251,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Buxar",
     "first_published": "2026-09-04",
     "id": "SKS-2026-BR-000003",
@@ -242,7 +278,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Jamui",
     "first_published": "2026-09-22",
     "id": "SKS-2026-BR-000004",
@@ -271,7 +307,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Jamui",
     "first_published": "2026-09-23",
     "id": "SKS-2026-BR-000005",
@@ -297,7 +333,7 @@
     "accused_count": 6,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Banka",
     "first_published": "2026-09-25",
     "id": "SKS-2026-BR-000007",
@@ -322,7 +358,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Samastipur",
     "first_published": "2026-09-25",
     "id": "SKS-2026-BR-000008",
@@ -349,7 +385,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Patna",
     "first_published": "2026-09-26",
     "id": "SKS-2026-BR-000009",
@@ -377,7 +413,7 @@
   {
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Jamui",
     "first_published": "2026-10-11",
     "id": "SKS-2026-BR-000012",

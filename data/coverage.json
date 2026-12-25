@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "trackability": {
-    "total": 591,
+    "total": 593,
     "court_anchored": 155,
-    "rate": 0.2623
+    "rate": 0.2614
   },
   "states_covered": 26,
   "states_total": 36,
@@ -31,7 +31,7 @@
     },
     "BR": {
       "active_sources": 0,
-      "records": 14,
+      "records": 15,
       "declared_gap": false
     },
     "CH": {
@@ -71,7 +71,7 @@
     },
     "HR": {
       "active_sources": 0,
-      "records": 21,
+      "records": 22,
       "declared_gap": false
     },
     "JH": {

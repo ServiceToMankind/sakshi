@@ -1,6 +1,6 @@
 {
   "aggravated_total": 136,
-  "generated_at": "2026-12-24T00:00:00Z",
+  "generated_at": "2026-12-25T00:00:00Z",
   "monthly_trend": [
     {
       "count": 0,
@@ -95,17 +95,13 @@
       "month": "2026-11"
     },
     {
-      "count": 77,
+      "count": 79,
       "month": "2026-12"
     }
   ],
   "scale": {
-    "cumulative_total": 591,
+    "cumulative_total": 593,
     "daily": [
-      {
-        "count": 4,
-        "date": "2026-08-27"
-      },
       {
         "count": 1,
         "date": "2026-08-28"
@@ -581,14 +577,18 @@
       {
         "count": 4,
         "date": "2026-12-24"
+      },
+      {
+        "count": 2,
+        "date": "2026-12-25"
       }
     ],
-    "this_week": 32
+    "this_week": 27
   },
   "severity_counts": {
     "Aggravated penetrative assault on a child": 92,
     "Assault to outrage modesty": 11,
-    "Child sexual offence": 126,
+    "Child sexual offence": 128,
     "Gang rape": 11,
     "Gang rape of a minor": 6,
     "Penetrative assault on a child": 16,
@@ -601,12 +601,12 @@
   "state_counts": {
     "AP": 5,
     "AS": 6,
-    "BR": 14,
+    "BR": 15,
     "CT": 4,
     "DL": 141,
     "GA": 9,
     "GJ": 12,
-    "HR": 21,
+    "HR": 22,
     "JH": 38,
     "JK": 2,
     "KA": 12,
@@ -632,72 +632,72 @@
     "CHARGESHEETED": 6,
     "CLOSED": 7,
     "CONVICTED": 107,
-    "FIR_FILED": 221,
+    "FIR_FILED": 222,
     "QUASHED": 10,
-    "UNDER_TRIAL": 109,
+    "UNDER_TRIAL": 110,
     "UNKNOWN": 79
   },
   "top_longest_pending": [
     {
-      "days_since_reported": 1551,
+      "days_since_reported": 1552,
       "district": "South West",
       "id": "SKS-2022-DL-000001",
       "incident_reported_date": "2022-09-25"
     },
     {
-      "days_since_reported": 1394,
+      "days_since_reported": 1395,
       "district": "South Delhi",
       "id": "SKS-2023-DL-000007",
       "incident_reported_date": "2023-03-01"
     },
     {
-      "days_since_reported": 580,
+      "days_since_reported": 581,
       "district": "East",
       "id": "SKS-2025-DL-000002",
       "incident_reported_date": "2025-05-23"
     },
     {
-      "days_since_reported": 450,
+      "days_since_reported": 451,
       "district": "Tiruvannamalai",
       "id": "SKS-2025-TN-000001",
       "incident_reported_date": "2025-09-30"
     },
     {
-      "days_since_reported": 356,
+      "days_since_reported": 357,
       "district": "Delhi",
       "id": "SKS-2026-DL-000066",
       "incident_reported_date": "2026-01-02"
     },
     {
-      "days_since_reported": 253,
+      "days_since_reported": 254,
       "district": "Delhi",
       "id": "SKS-2026-DL-000085",
       "incident_reported_date": "2026-04-15"
     },
     {
-      "days_since_reported": 135,
+      "days_since_reported": 136,
       "district": "East",
       "id": "SKS-2026-DL-000071",
       "incident_reported_date": "2026-08-11"
     },
     {
-      "days_since_reported": 126,
+      "days_since_reported": 127,
       "district": "South West",
       "id": "SKS-2026-DL-000014",
       "incident_reported_date": "2026-08-20"
     },
     {
-      "days_since_reported": 78,
+      "days_since_reported": 79,
       "district": "Delhi",
       "id": "SKS-2026-DL-000044",
       "incident_reported_date": "2026-10-07"
     },
     {
-      "days_since_reported": 70,
+      "days_since_reported": 71,
       "district": "Delhi",
       "id": "SKS-2026-DL-000064",
       "incident_reported_date": "2026-10-15"
     }
   ],
-  "total": 591
+  "total": 593
 }

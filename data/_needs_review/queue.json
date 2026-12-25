@@ -642,5 +642,37 @@
       "title": "Aggravated penetrative assault on a child — Unnao (2026) — appeal pending",
       "summary": "In December 2026, one person was accused of the aggravated penetrative assault on a child in Unnao, Uttar Pradesh. The charges also include kidnapping and abduction. A weapon was used or a threat was made. Bail was granted. The accused was convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KL",
+      "district": "Thiruvananthapuram",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "UNKNOWN",
+      "institutional_actions": [],
+      "court": {
+        "name": "Kerala High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-mangalapuram-rape-case-car-sunblock-film-563962",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-25",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Child sexual offence — Thiruvananthapuram (2026)",
+      "summary": "In December 2026, a case of child sexual offence was registered in Thiruvananthapuram, Kerala. The case status is not yet known. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]

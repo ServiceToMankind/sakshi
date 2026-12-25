@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T00:00:00Z",
+  "generated_at": "2026-12-25T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 2,
       "district": "Delhi",
       "longest_pending": {
-        "days": 356,
+        "days": 357,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 65,
+      "median_pending_days": 66,
       "pre_chargesheet": 12,
       "state": "DL",
       "total": 53,
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1394,
+        "days": 1395,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1394,
+      "median_pending_days": 1395,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 10,
@@ -144,10 +144,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 450,
+        "days": 451,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 450,
+      "median_pending_days": 451,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -253,10 +253,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 580,
+        "days": 581,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 357,
+      "median_pending_days": 358,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -286,6 +286,18 @@
       "total": 5,
       "under_trial": 0,
       "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Gurugram",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 3,
+      "state": "HR",
+      "total": 5,
+      "under_trial": 2,
+      "under_trial_pct": 40
     },
     {
       "acquittals": 0,
@@ -352,26 +364,14 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1551,
+        "days": 1552,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 838,
+      "median_pending_days": 839,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
       "under_trial_pct": 75
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
-      "district": "Gurugram",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
-      "state": "HR",
-      "total": 4,
-      "under_trial": 2,
-      "under_trial_pct": 50
     },
     {
       "acquittals": 0,
@@ -453,6 +453,18 @@
       "total": 3,
       "under_trial": 0,
       "under_trial_pct": 0
+    },
+    {
+      "acquittals": 0,
+      "convictions": 1,
+      "district": "Patna",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 1,
+      "state": "BR",
+      "total": 3,
+      "under_trial": 1,
+      "under_trial_pct": 33
     },
     {
       "acquittals": 0,
@@ -679,18 +691,6 @@
       "district": "Buxar",
       "longest_pending": null,
       "median_pending_days": null,
-      "state": "BR",
-      "total": 2,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 1,
-      "district": "Patna",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 1,
       "state": "BR",
       "total": 2,
       "under_trial": 0,
