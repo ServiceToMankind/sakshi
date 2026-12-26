@@ -674,5 +674,47 @@
       "title": "Child sexual offence — Thiruvananthapuram (2026)",
       "summary": "In December 2026, a case of child sexual offence was registered in Thiruvananthapuram, Kerala. The case status is not yet known. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KA",
+      "district": "Not specified",
+      "incident_reported_date": "2026-12-26",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 376(2)(N)",
+        "IPC 506",
+        "IPC 354A(1)(II)",
+        "IPC 354B",
+        "IPC 354C",
+        "66E"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [],
+      "court": {
+        "name": "Karnataka High Court",
+        "next_hearing": null
+      },
+      "title": "Karnataka HC allows recall of witnesses for cross-examination in rape case",
+      "summary": "A former public representative faces trial over allegations of rape and sexual harassment. One person stands accused in the case filed by state investigators. The matter is being prosecuted in Karnataka. The High Court allowed the defense to recall two witnesses for further cross-examination under strict conditions. The trial remains under way.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-prajwal-revanna-permitted-recall-two-witness-cross-examination-564081",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "verified": true,
+      "verification_note": "The candidate record is consistent with the report on the Karnataka High Court order allowing witness recall in a rape trial."
+    }
   }
 ]

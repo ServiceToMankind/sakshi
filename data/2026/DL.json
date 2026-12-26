@@ -7,7 +7,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 2,
+    "days_since_reported": 3,
     "district": "Delhi",
     "first_published": "2026-12-23",
     "id": "SKS-2026-DL-000107",
@@ -41,7 +41,7 @@
       "name": "Additional Sessions Court, Delhi",
       "next_hearing": "2027-01-12"
     },
-    "days_since_reported": 6,
+    "days_since_reported": 7,
     "district": "South West Delhi",
     "first_published": "2026-12-20",
     "id": "SKS-2026-DL-000105",
@@ -78,7 +78,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 7,
+    "days_since_reported": 8,
     "district": "Delhi",
     "fir_ref": {
       "number": "569/2025",
@@ -118,7 +118,7 @@
       "name": "Delhi High Court",
       "next_hearing": "2026-12-23"
     },
-    "days_since_reported": 7,
+    "days_since_reported": 8,
     "district": "New Delhi",
     "first_published": "2026-12-19",
     "id": "SKS-2026-DL-000104",
@@ -151,7 +151,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 10,
+    "days_since_reported": 11,
     "district": "New Delhi",
     "fir_ref": {
       "number": "157/2017",
@@ -191,7 +191,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 15,
+    "days_since_reported": 16,
     "district": "Delhi",
     "first_published": "2026-12-10",
     "id": "SKS-2026-DL-000097",
@@ -229,7 +229,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 16,
+    "days_since_reported": 17,
     "district": "Delhi",
     "fir_ref": {
       "number": "890/2023",
@@ -271,7 +271,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "South East",
     "first_published": "2026-12-02",
     "id": "SKS-2026-DL-000092",
@@ -303,7 +303,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "New Delhi",
     "first_published": "2026-12-04",
     "id": "SKS-2026-DL-000093",
@@ -335,7 +335,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "East Delhi",
     "fir_ref": {
       "station": "Jagatpuri"
@@ -372,7 +372,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Delhi",
     "fir_ref": {
       "number": "0003/2026",
@@ -406,7 +406,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "East Delhi",
     "first_published": "2026-12-11",
     "id": "SKS-2026-DL-000098",
@@ -441,7 +441,7 @@
       "name": "Delhi Court",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "South Delhi",
     "first_published": "2026-12-12",
     "id": "SKS-2026-DL-000099",
@@ -484,7 +484,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Delhi",
     "first_published": "2026-12-16",
     "id": "SKS-2026-DL-000101",
@@ -526,7 +526,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Delhi",
     "fir_ref": {
       "number": "443/2020",
@@ -568,7 +568,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Delhi",
     "fir_ref": {
       "number": "857/2016",
@@ -611,7 +611,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "South Delhi",
     "first_published": "2026-11-27",
     "id": "SKS-2026-DL-000089",
@@ -650,7 +650,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Delhi",
     "fir_ref": {
       "number": "196/2026",
@@ -691,7 +691,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 29,
+    "days_since_reported": 30,
     "district": "New Delhi",
     "first_published": "2026-11-26",
     "id": "SKS-2026-DL-000086",
@@ -720,7 +720,7 @@
     "accused_count": 3,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 30,
+    "days_since_reported": 31,
     "district": "East Delhi",
     "first_published": "2026-11-25",
     "id": "SKS-2026-DL-000084",
@@ -749,7 +749,7 @@
     "accused_count": 6,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 31,
+    "days_since_reported": 32,
     "district": "East",
     "first_published": "2026-11-29",
     "id": "SKS-2026-DL-000091",
@@ -783,7 +783,7 @@
       "name": "Patiala House Courts",
       "next_hearing": "2026-12-01"
     },
-    "days_since_reported": 36,
+    "days_since_reported": 37,
     "district": "Delhi",
     "first_published": "2026-11-20",
     "id": "SKS-2026-DL-000078",
@@ -814,7 +814,7 @@
       "name": "Tis Hazari Courts",
       "next_hearing": null
     },
-    "days_since_reported": 38,
+    "days_since_reported": 39,
     "district": "Central Delhi",
     "first_published": "2026-11-18",
     "id": "SKS-2026-DL-000077",
@@ -845,7 +845,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 42,
+    "days_since_reported": 43,
     "district": "Delhi",
     "first_published": "2026-11-23",
     "id": "SKS-2026-DL-000081",
@@ -879,7 +879,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 53,
+    "days_since_reported": 54,
     "district": "Delhi",
     "first_published": "2026-11-02",
     "id": "SKS-2026-DL-000069",
@@ -915,7 +915,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "Central",
     "fir_ref": {
       "number": "17/2014",
@@ -958,7 +958,7 @@
   {
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "New Delhi",
     "first_published": "2026-11-05",
     "id": "SKS-2026-DL-000072",
@@ -989,7 +989,7 @@
       "name": "Patiala House Court",
       "next_hearing": null
     },
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "South West",
     "first_published": "2026-11-12",
     "id": "SKS-2026-DL-000073",
@@ -1027,7 +1027,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "South Delhi",
     "first_published": "2026-11-15",
     "id": "SKS-2026-DL-000074",
@@ -1065,7 +1065,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "Delhi",
     "fir_ref": {
       "number": "682/2019",
@@ -1114,7 +1114,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "North West Delhi",
     "fir_ref": {
       "number": "320/2024",
@@ -1164,7 +1164,7 @@
       "name": "Fast Track POCSO Court, Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "Delhi",
     "first_published": "2026-11-20",
     "id": "SKS-2026-DL-000079",
@@ -1197,7 +1197,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "North West Delhi",
     "first_published": "2026-11-27",
     "id": "SKS-2026-DL-000087",
@@ -1231,7 +1231,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "North West Delhi",
     "first_published": "2026-11-27",
     "id": "SKS-2026-DL-000088",
@@ -1268,7 +1268,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 62,
+    "days_since_reported": 63,
     "district": "Delhi",
     "fir_ref": {
       "number": "619/2026",
@@ -1309,7 +1309,7 @@
       "name": "Sessions Court, Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 65,
+    "days_since_reported": 66,
     "district": "Delhi",
     "first_published": "2026-10-22",
     "id": "SKS-2026-DL-000060",
@@ -1342,7 +1342,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 71,
+    "days_since_reported": 72,
     "district": "New Delhi",
     "first_published": "2026-10-15",
     "id": "SKS-2026-DL-000055",
@@ -1375,7 +1375,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 71,
+    "days_since_reported": 72,
     "district": "Delhi",
     "fir_ref": {
       "number": "71/2026",
@@ -1416,7 +1416,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 74,
+    "days_since_reported": 75,
     "district": "Delhi",
     "fir_ref": {
       "number": "278/2023",
@@ -1460,7 +1460,7 @@
       "name": "Delhi Court",
       "next_hearing": "2026-11-05"
     },
-    "days_since_reported": 74,
+    "days_since_reported": 75,
     "district": "Delhi",
     "first_published": "2026-11-03",
     "id": "SKS-2026-DL-000070",
@@ -1490,7 +1490,7 @@
     "category": "harassment",
     "confidence": 0.95,
     "corrected": true,
-    "days_since_reported": 76,
+    "days_since_reported": 77,
     "district": "New Delhi",
     "first_published": "2026-10-11",
     "id": "SKS-2026-DL-000049",
@@ -1522,7 +1522,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 79,
+    "days_since_reported": 80,
     "district": "Delhi",
     "fir_ref": {
       "number": "219/2023",
@@ -1561,7 +1561,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 81,
+    "days_since_reported": 82,
     "district": "Central Delhi",
     "first_published": "2026-10-05",
     "id": "SKS-2026-DL-000043",
@@ -1587,7 +1587,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 82,
+    "days_since_reported": 83,
     "district": "New Delhi",
     "first_published": "2026-10-04",
     "id": "SKS-2026-DL-000041",
@@ -1614,7 +1614,7 @@
     "accused_count": 3,
     "category": "rape",
     "confidence": 0.9,
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "South Delhi",
     "first_published": "2026-10-04",
     "id": "SKS-2026-DL-000040",
@@ -1639,7 +1639,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "first_published": "2026-10-05",
     "id": "SKS-2026-DL-000042",
@@ -1668,7 +1668,7 @@
     "court": {
       "name": "Delhi High Court"
     },
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "first_published": "2026-10-09",
     "id": "SKS-2026-DL-000045",
@@ -1703,7 +1703,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "fir_ref": {
       "number": "189/2026",
@@ -1744,7 +1744,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "first_published": "2026-10-16",
     "id": "SKS-2026-DL-000056",
@@ -1778,7 +1778,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "first_published": "2026-10-20",
     "id": "SKS-2026-DL-000058",
@@ -1804,7 +1804,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "first_published": "2026-10-23",
     "id": "SKS-2026-DL-000061",
@@ -1840,7 +1840,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Delhi",
     "fir_ref": {
       "number": "06/2026",
@@ -1878,7 +1878,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "South East",
     "first_published": "2026-10-25",
     "id": "SKS-2026-DL-000065",
@@ -1909,7 +1909,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "South Delhi",
     "fir_ref": {
       "number": "153/2022",
@@ -1959,7 +1959,7 @@
       "name": "Delhi court",
       "next_hearing": null
     },
-    "days_since_reported": 87,
+    "days_since_reported": 88,
     "district": "Delhi",
     "first_published": "2026-09-29",
     "id": "SKS-2026-DL-000037",
@@ -1998,7 +1998,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 87,
+    "days_since_reported": 88,
     "district": "Delhi",
     "first_published": "2026-09-29",
     "id": "SKS-2026-DL-000038",
@@ -2030,7 +2030,7 @@
   {
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "North Delhi",
     "first_published": "2026-09-27",
     "id": "SKS-2026-DL-000035",
@@ -2057,7 +2057,7 @@
   {
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 93,
+    "days_since_reported": 94,
     "district": "South Delhi",
     "first_published": "2026-09-23",
     "id": "SKS-2026-DL-000029",
@@ -2085,7 +2085,7 @@
     "category": "harassment",
     "confidence": 0.9,
     "corrected": true,
-    "days_since_reported": 109,
+    "days_since_reported": 110,
     "district": "South West Delhi",
     "first_published": "2026-09-07",
     "id": "SKS-2026-DL-000022",
@@ -2113,7 +2113,7 @@
     "category": "harassment",
     "confidence": 0.9,
     "corrected": true,
-    "days_since_reported": 109,
+    "days_since_reported": 110,
     "district": "New Delhi",
     "first_published": "2026-09-07",
     "id": "SKS-2026-DL-000023",
@@ -2140,7 +2140,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "North Delhi",
     "first_published": "2026-09-01",
     "id": "SKS-2026-DL-000019",
@@ -2169,7 +2169,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Delhi",
     "first_published": "2026-09-01",
     "id": "SKS-2026-DL-000020",
@@ -2210,7 +2210,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Delhi",
     "first_published": "2026-09-05",
     "id": "SKS-2026-DL-000021",
@@ -2239,7 +2239,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "North West Delhi",
     "first_published": "2026-09-19",
     "id": "SKS-2026-DL-000024",
@@ -2269,7 +2269,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "South Delhi",
     "first_published": "2026-09-22",
     "id": "SKS-2026-DL-000025",
@@ -2296,7 +2296,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "South East Delhi",
     "first_published": "2026-09-23",
     "id": "SKS-2026-DL-000026",
@@ -2336,7 +2336,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "New Delhi",
     "first_published": "2026-09-23",
     "id": "SKS-2026-DL-000027",
@@ -2370,7 +2370,7 @@
     "court": {
       "name": "Supreme Court of India"
     },
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "New Delhi",
     "first_published": "2026-09-25",
     "id": "SKS-2026-DL-000031",
@@ -2401,7 +2401,7 @@
     "court": {
       "name": "Delhi High Court"
     },
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "New Delhi",
     "first_published": "2026-09-27",
     "id": "SKS-2026-DL-000034",
@@ -2429,7 +2429,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Outer North",
     "first_published": "2026-10-11",
     "id": "SKS-2026-DL-000047",
@@ -2465,7 +2465,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Delhi",
     "first_published": "2026-10-11",
     "id": "SKS-2026-DL-000048",
@@ -2498,7 +2498,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "North Delhi",
     "first_published": "2026-10-11",
     "id": "SKS-2026-DL-000050",
@@ -2531,7 +2531,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Delhi",
     "first_published": "2026-10-11",
     "id": "SKS-2026-DL-000051",
@@ -2567,7 +2567,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "South East Delhi",
     "first_published": "2026-10-22",
     "id": "SKS-2026-DL-000059",
@@ -2593,13 +2593,57 @@
     "verified": true
   },
   {
+    "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010522972026",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 116,
+    "district": "North",
+    "fir_ref": {
+      "number": "354/2026",
+      "station": "Sarai Rohilla"
+    },
+    "first_published": "2026-12-26",
+    "id": "SKS-2026-DL-000109",
+    "incident_reported_date": "2026-09",
+    "institutional_actions": [
+      "bail_granted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "BNS 78",
+      "BNS 77",
+      "BNS 351(2)",
+      "POCSO 12"
+    ],
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-26",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59222122026BA46432026_102907.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "FIR_FILED",
+    "summary": "In September 2026, one person was accused of the sexual assault of a child in North, Delhi. The charges also include criminal intimidation, stalking and voyeurism. A weapon was used or a threat was made. Bail was granted. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Sexual assault of a child — North (2026) — FIR filed",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "category": "sexual_assault",
     "confidence": 0.95,
     "court": {
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 122,
+    "days_since_reported": 123,
     "district": "Delhi",
     "first_published": "2026-08-25",
     "id": "SKS-2026-DL-000016",
@@ -2631,7 +2675,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 127,
+    "days_since_reported": 128,
     "district": "South West",
     "fir_ref": {
       "number": "159/2026",
@@ -2675,7 +2719,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 127,
+    "days_since_reported": 128,
     "district": "East",
     "fir_ref": {
       "number": "450/2022",
@@ -2711,7 +2755,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.9,
-    "days_since_reported": 130,
+    "days_since_reported": 131,
     "district": "Delhi",
     "first_published": "2026-08-17",
     "id": "SKS-2026-DL-000013",
@@ -2744,7 +2788,7 @@
     "court": {
       "name": "High Court of Delhi"
     },
-    "days_since_reported": 133,
+    "days_since_reported": 134,
     "district": "New Delhi",
     "fir_ref": {
       "number": "28/2023",
@@ -2782,7 +2826,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 136,
+    "days_since_reported": 137,
     "district": "East",
     "fir_ref": {
       "number": "528/2026",
@@ -2823,7 +2867,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 146,
+    "days_since_reported": 147,
     "district": "Delhi",
     "first_published": "2026-08-06",
     "id": "SKS-2026-DL-000009",
@@ -2854,7 +2898,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 146,
+    "days_since_reported": 147,
     "district": "Delhi",
     "first_published": "2026-08-08",
     "id": "SKS-2026-DL-000010",
@@ -2886,7 +2930,7 @@
     "court": {
       "name": "Delhi High Court"
     },
-    "days_since_reported": 146,
+    "days_since_reported": 147,
     "district": "New Delhi",
     "first_published": "2026-08-14",
     "id": "SKS-2026-DL-000012",
@@ -2915,7 +2959,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 146,
+    "days_since_reported": 147,
     "district": "Delhi",
     "first_published": "2026-08-31",
     "id": "SKS-2026-DL-000017",
@@ -2944,7 +2988,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 146,
+    "days_since_reported": 147,
     "district": "Delhi",
     "first_published": "2026-08-31",
     "id": "SKS-2026-DL-000018",
@@ -2973,6 +3017,53 @@
   },
   {
     "accused_count": 1,
+    "category": "pocso",
+    "cnr": "DLHC010617132026",
+    "confidence": 0.95,
+    "court": {
+      "name": "High Court of Delhi",
+      "next_hearing": null
+    },
+    "days_since_reported": 147,
+    "district": "North West",
+    "fir_ref": {
+      "number": "603/2026",
+      "station": "Adarsh Nagar"
+    },
+    "first_published": "2026-12-26",
+    "id": "SKS-2026-DL-000108",
+    "incident_reported_date": "2026-08",
+    "institutional_actions": [
+      "arrest_made",
+      "chargesheet_filed",
+      "bail_denied"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 12",
+      "BNS 118(1)",
+      "BNS 318(4)",
+      "BNS 336(3)",
+      "BNS 340(2)",
+      "21"
+    ],
+    "sources": [
+      {
+        "publisher": "Delhi High Court",
+        "retrieved": "2026-12-26",
+        "source_type": "court",
+        "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59222122026BA55662026_154435.pdf",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "UNDER_TRIAL",
+    "summary": "In August 2026, one person was arrested in North West, Delhi for the sexual assault of a child. The charges also include causing hurt with a weapon and cheating. Police have filed a chargesheet. Bail was denied. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Sexual assault of a child — North West (2026) — on trial",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
     "category": "harassment",
     "cnr": "DLHC010553772026",
     "confidence": 0.95,
@@ -2980,7 +3071,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 149,
+    "days_since_reported": 150,
     "district": "South East",
     "fir_ref": {
       "number": "0357/2026",
@@ -3024,7 +3115,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 153,
+    "days_since_reported": 154,
     "district": "Delhi",
     "first_published": "2026-07-25",
     "id": "SKS-2026-DL-000008",
@@ -3055,7 +3146,7 @@
       "name": "High Court",
       "next_hearing": null
     },
-    "days_since_reported": 177,
+    "days_since_reported": 178,
     "district": "Delhi",
     "first_published": "2026-07-19",
     "id": "SKS-2026-DL-000004",
@@ -3092,7 +3183,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 177,
+    "days_since_reported": 178,
     "district": "South District",
     "first_published": "2026-07-19",
     "id": "SKS-2026-DL-000006",
@@ -3123,7 +3214,7 @@
     "court": {
       "name": "Delhi High Court"
     },
-    "days_since_reported": 177,
+    "days_since_reported": 178,
     "district": "Delhi",
     "first_published": "2026-07-24",
     "id": "SKS-2026-DL-000007",
@@ -3158,7 +3249,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 177,
+    "days_since_reported": 178,
     "district": "South",
     "fir_ref": {
       "number": "237/2026",
@@ -3199,7 +3290,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 254,
+    "days_since_reported": 255,
     "district": "Delhi",
     "fir_ref": {
       "number": "150/2026",
@@ -3240,7 +3331,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 299,
+    "days_since_reported": 300,
     "district": "South-East",
     "fir_ref": {
       "number": "149/2026",
@@ -3280,7 +3371,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 310,
+    "days_since_reported": 311,
     "district": "Central",
     "first_published": "2026-11-23",
     "id": "SKS-2026-DL-000082",
@@ -3315,7 +3406,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 357,
+    "days_since_reported": 358,
     "district": "Delhi",
     "fir_ref": {
       "number": "04/2026",
