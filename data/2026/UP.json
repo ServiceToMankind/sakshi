@@ -1,9 +1,72 @@
 [
   {
+    "accused_count": 1,
+    "category": "rape",
+    "confidence": 0.95,
+    "days_since_reported": 0,
+    "district": "Lucknow",
+    "first_published": "2026-12-26",
+    "id": "SKS-2026-UP-000024",
+    "incident_reported_date": "2026-12-26",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": false,
+    "offence_sections": [
+      "BNS 64(1)"
+    ],
+    "sources": [
+      {
+        "publisher": "The Times of India",
+        "retrieved": "2026-12-26",
+        "source_type": "news_article",
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/woman-raped-by-conductor-on-moving-delhi-hardoi-bus-accused-arrested/articleshow/137052074.cms",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "UP",
+    "status": "FIR_FILED",
+    "summary": "A bus conductor allegedly raped a passenger on a moving bus traveling from Delhi. The incident occurred within Lucknow district. One man was accused in the case. Police registered a rape case under the Bharatiya Nyaya Sanhita and arrested the conductor. The accused remains in custody while police investigate the case.",
+    "title": "Lucknow police arrest bus conductor for alleged rape on moving bus",
+    "verification_note": "The candidate record core facts match the source text describing a reported rape case in Lucknow, Uttar Pradesh.",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
+    "category": "rape",
+    "confidence": 0.95,
+    "days_since_reported": 0,
+    "district": "Hardoi",
+    "first_published": "2026-12-26",
+    "id": "SKS-2026-UP-000025",
+    "incident_reported_date": "2026-12-26",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": false,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-26",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-accused-arrested-101798260846319.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "UP",
+    "status": "FIR_FILED",
+    "summary": "A bus conductor allegedly sexually assaulted a passenger while traveling on a sleeper bus. One man was accused of committing the offence in Hardoi district. The suspect allegedly threatened the passenger before committing the assault. Police registered an FIR and arrested the accused conductor. The police investigation into the incident is currently under way.",
+    "title": "Hardoi police arrest bus conductor following rape allegation",
+    "verification_note": "The source details a specific reported rape case in Hardoi district, Uttar Pradesh, matching the candidate record.",
+    "verified": true,
+    "weapon_or_threat": true
+  },
+  {
     "accused_count": 4,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 1,
+    "days_since_reported": 2,
     "district": "Hamirpur",
     "first_published": "2026-12-24",
     "id": "SKS-2026-UP-000023",
@@ -34,7 +97,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 10,
+    "days_since_reported": 11,
     "district": "Varanasi",
     "first_published": "2026-12-15",
     "id": "SKS-2026-UP-000022",
@@ -68,7 +131,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Ayodhya",
     "first_published": "2026-12-04",
     "id": "SKS-2026-UP-000020",
@@ -104,7 +167,7 @@
       "name": "Juvenile Justice Board, Gautam Buddh Nagar",
       "next_hearing": null
     },
-    "days_since_reported": 24,
+    "days_since_reported": 25,
     "district": "Gautam Buddh Nagar",
     "first_published": "2026-12-06",
     "id": "SKS-2026-UP-000021",
@@ -136,7 +199,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 30,
+    "days_since_reported": 31,
     "district": "Meerut",
     "fir_ref": {
       "station": "Sadar Bazar"
@@ -170,7 +233,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "Bhadohi",
     "fir_ref": {
       "station": "Gopiganj"
@@ -205,7 +268,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 54,
+    "days_since_reported": 55,
     "district": "Mirzapur",
     "fir_ref": {
       "station": "Suriyawan"
@@ -245,7 +308,7 @@
       "name": "Allahabad High Court",
       "next_hearing": null
     },
-    "days_since_reported": 68,
+    "days_since_reported": 69,
     "district": "Bareilly",
     "fir_ref": {
       "station": "Izzatnagar"
@@ -280,7 +343,7 @@
     "accused_count": 3,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 85,
+    "days_since_reported": 86,
     "district": "Kanpur",
     "first_published": "2026-10-25",
     "id": "SKS-2026-UP-000016",
@@ -310,7 +373,7 @@
   {
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 86,
+    "days_since_reported": 87,
     "district": "Gautam Buddha Nagar",
     "first_published": "2026-09-30",
     "id": "SKS-2026-UP-000013",
@@ -338,7 +401,7 @@
   {
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "Meerut",
     "first_published": "2026-09-27",
     "id": "SKS-2026-UP-000012",
@@ -365,7 +428,7 @@
     "accused_count": 2,
     "category": "rape",
     "confidence": 1.0,
-    "days_since_reported": 90,
+    "days_since_reported": 91,
     "district": "Lucknow",
     "fir_ref": {
       "station": "Mohanlalganj"
@@ -398,7 +461,7 @@
     "accused_count": 4,
     "category": "rape",
     "confidence": 1.0,
-    "days_since_reported": 92,
+    "days_since_reported": 93,
     "district": "Amroha",
     "first_published": "2026-09-24",
     "id": "SKS-2026-UP-000010",
@@ -426,7 +489,7 @@
   {
     "category": "rape",
     "confidence": 0.9,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Gautam Buddh Nagar",
     "first_published": "2026-09-02",
     "id": "SKS-2026-UP-000009",
@@ -453,7 +516,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Gautam Buddha Nagar",
     "first_published": "2026-09-01",
     "id": "SKS-2026-UP-000007",
@@ -479,7 +542,7 @@
   {
     "category": "rape",
     "confidence": 0.9,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Noida",
     "first_published": "2026-09-02",
     "id": "SKS-2026-UP-000008",
@@ -505,7 +568,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Bulandshahr",
     "first_published": "2026-10-11",
     "id": "SKS-2026-UP-000014",
@@ -537,7 +600,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 117,
+    "days_since_reported": 118,
     "district": "Gautam Buddha Nagar",
     "first_published": "2026-08-30",
     "id": "SKS-2026-UP-000006",
@@ -566,7 +629,7 @@
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 118,
+    "days_since_reported": 119,
     "district": "Firozabad",
     "first_published": "2026-08-29",
     "id": "SKS-2026-UP-000005",
@@ -592,7 +655,7 @@
   {
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 120,
+    "days_since_reported": 121,
     "district": "Hathras",
     "first_published": "2026-08-27",
     "id": "SKS-2026-UP-000004",
@@ -619,7 +682,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 146,
+    "days_since_reported": 147,
     "district": "Prayagraj",
     "first_published": "2026-08-16",
     "id": "SKS-2026-UP-000003",
@@ -644,7 +707,7 @@
   {
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 177,
+    "days_since_reported": 178,
     "district": "Ghaziabad",
     "first_published": "2026-07-15",
     "id": "SKS-2026-UP-000001",
@@ -673,7 +736,7 @@
   {
     "category": "pocso",
     "confidence": 1.0,
-    "days_since_reported": 177,
+    "days_since_reported": 178,
     "district": "Ghaziabad",
     "first_published": "2026-07-15",
     "id": "SKS-2026-UP-000002",
