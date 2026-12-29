@@ -7,7 +7,7 @@
       "name": "Jaipur court",
       "next_hearing": null
     },
-    "days_since_reported": 27,
+    "days_since_reported": 28,
     "district": "Jaipur",
     "first_published": "2026-12-28",
     "id": "SKS-2026-RJ-000007",
@@ -35,9 +35,40 @@
     "verified": true
   },
   {
+    "accused_count": 2,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 28,
+    "district": "Jaipur",
+    "first_published": "2026-12-29",
+    "id": "SKS-2026-RJ-000008",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-29",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/450gb-of-explicit-material-emerges-in-jaipur-child-porn-horror-101798506183237.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "RJ",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, two people were arrested in Jaipur, Rajasthan for the child sexual offence. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Jaipur (2026) — FIR filed",
+    "verified": true
+  },
+  {
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 45,
+    "days_since_reported": 46,
     "district": "Banswara",
     "first_published": "2026-11-14",
     "id": "SKS-2026-RJ-000005",
@@ -70,7 +101,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 57,
+    "days_since_reported": 58,
     "district": "Jodhpur",
     "first_published": "2026-11-25",
     "id": "SKS-2026-RJ-000006",
@@ -104,7 +135,7 @@
     "accused_count": 4,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 77,
+    "days_since_reported": 78,
     "district": "Jaipur",
     "first_published": "2026-10-13",
     "id": "SKS-2026-RJ-000004",
@@ -134,7 +165,7 @@
   {
     "category": "other",
     "confidence": 0.95,
-    "days_since_reported": 114,
+    "days_since_reported": 115,
     "district": "Banswara",
     "first_published": "2026-09-05",
     "id": "SKS-2026-RJ-000002",
@@ -161,7 +192,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 118,
+    "days_since_reported": 119,
     "district": "Kota",
     "first_published": "2026-09-10",
     "id": "SKS-2026-RJ-000003",
@@ -188,7 +219,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 149,
+    "days_since_reported": 150,
     "district": "Unknown",
     "first_published": "2026-08-18",
     "id": "SKS-2026-RJ-000001",

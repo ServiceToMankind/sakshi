@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:00:00Z",
+  "generated_at": "2026-12-29T00:00:00Z",
   "shards": [
     {
       "bytes": 1750,
@@ -492,7 +492,7 @@
       "year": "2026"
     },
     {
-      "bytes": 127523,
+      "bytes": 127524,
       "path": "2026/DL.json",
       "records": 97,
       "state": "DL",
@@ -597,9 +597,9 @@
       "year": "2026"
     },
     {
-      "bytes": 8426,
+      "bytes": 9476,
       "path": "2026/RJ.json",
-      "records": 7,
+      "records": 8,
       "state": "RJ",
       "year": "2026"
     },

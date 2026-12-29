@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "by_publisher": {
     "Amar Ujala": {
       "documents": 11,
@@ -50,7 +50,7 @@
       "prefilter_pass_rate": null
     },
     "Delhi High Court": {
-      "documents": 1,
+      "documents": 0,
       "prefilter_skipped": 0,
       "extracted": 0,
       "out_of_scope": 0,
@@ -59,7 +59,7 @@
       "needs_review": 0,
       "quarantined": 0,
       "quarantine_reasons": {},
-      "prefilter_pass_rate": 1.0
+      "prefilter_pass_rate": null
     },
     "High Court of Jammu & Kashmir and Ladakh": {
       "documents": 1,
@@ -86,8 +86,8 @@
       "prefilter_pass_rate": 1.0
     },
     "Hindu Tamil Thisai": {
-      "documents": 32,
-      "prefilter_skipped": 32,
+      "documents": 30,
+      "prefilter_skipped": 30,
       "extracted": 0,
       "out_of_scope": 0,
       "failed": 0,
@@ -103,7 +103,7 @@
       "extracted": 1,
       "out_of_scope": 0,
       "failed": 0,
-      "published": 149,
+      "published": 150,
       "needs_review": 6,
       "quarantined": 0,
       "quarantine_reasons": {},
@@ -122,16 +122,16 @@
       "prefilter_pass_rate": null
     },
     "LiveLaw": {
-      "documents": 45,
-      "prefilter_skipped": 45,
-      "extracted": 0,
-      "out_of_scope": 0,
+      "documents": 60,
+      "prefilter_skipped": 57,
+      "extracted": 2,
+      "out_of_scope": 1,
       "failed": 0,
       "published": 4,
-      "needs_review": 1,
+      "needs_review": 3,
       "quarantined": 0,
       "quarantine_reasons": {},
-      "prefilter_pass_rate": 0.0
+      "prefilter_pass_rate": 0.05
     },
     "Lokmat": {
       "documents": 10,
@@ -146,16 +146,16 @@
       "prefilter_pass_rate": 0.1
     },
     "Madhya Pradesh High Court": {
-      "documents": 1,
+      "documents": 0,
       "prefilter_skipped": 0,
-      "extracted": 1,
+      "extracted": 0,
       "out_of_scope": 0,
       "failed": 0,
       "published": 47,
       "needs_review": 1,
       "quarantined": 0,
       "quarantine_reasons": {},
-      "prefilter_pass_rate": 1.0
+      "prefilter_pass_rate": null
     },
     "Madras High Court": {
       "documents": 0,
@@ -183,15 +183,15 @@
     },
     "Namasthe Telangana": {
       "documents": 200,
-      "prefilter_skipped": 200,
+      "prefilter_skipped": 199,
       "extracted": 0,
-      "out_of_scope": 0,
+      "out_of_scope": 1,
       "failed": 0,
       "published": 92,
       "needs_review": 0,
       "quarantined": 0,
       "quarantine_reasons": {},
-      "prefilter_pass_rate": 0.0
+      "prefilter_pass_rate": 0.005
     },
     "Punjab-Haryana High Court": {
       "documents": 0,
@@ -206,24 +206,12 @@
       "prefilter_pass_rate": null
     },
     "Sakal": {
-      "documents": 2,
-      "prefilter_skipped": 2,
+      "documents": 5,
+      "prefilter_skipped": 5,
       "extracted": 0,
       "out_of_scope": 0,
       "failed": 0,
       "published": 1,
-      "needs_review": 0,
-      "quarantined": 0,
-      "quarantine_reasons": {},
-      "prefilter_pass_rate": 0.0
-    },
-    "Sakshi": {
-      "documents": 10,
-      "prefilter_skipped": 10,
-      "extracted": 0,
-      "out_of_scope": 0,
-      "failed": 0,
-      "published": 0,
       "needs_review": 0,
       "quarantined": 0,
       "quarantine_reasons": {},
@@ -243,7 +231,7 @@
     },
     "The Hindu": {
       "documents": 120,
-      "prefilter_skipped": 118,
+      "prefilter_skipped": 119,
       "extracted": 0,
       "out_of_scope": 0,
       "failed": 0,
@@ -251,11 +239,11 @@
       "needs_review": 2,
       "quarantined": 0,
       "quarantine_reasons": {},
-      "prefilter_pass_rate": 0.017
+      "prefilter_pass_rate": 0.008
     },
     "The Indian Express": {
-      "documents": 400,
-      "prefilter_skipped": 271,
+      "documents": 0,
+      "prefilter_skipped": 0,
       "extracted": 0,
       "out_of_scope": 0,
       "failed": 0,
@@ -263,11 +251,11 @@
       "needs_review": 0,
       "quarantined": 0,
       "quarantine_reasons": {},
-      "prefilter_pass_rate": 0.323
+      "prefilter_pass_rate": null
     },
     "The Times of India": {
-      "documents": 45,
-      "prefilter_skipped": 45,
+      "documents": 46,
+      "prefilter_skipped": 46,
       "extracted": 0,
       "out_of_scope": 0,
       "failed": 0,
@@ -281,11 +269,11 @@
   "court_prefilter": [
     {
       "source": "Delhi High Court",
-      "listed": 522,
+      "listed": 542,
       "fetched": 40,
       "pdf_text_empty": 0,
-      "not_qualifying": 39,
-      "qualifying": 1
+      "not_qualifying": 40,
+      "qualifying": 0
     },
     {
       "source": "High Court of Jammu & Kashmir and Ladakh",
@@ -306,12 +294,12 @@
     {
       "source": "Indian Kanoon",
       "hits": 59,
-      "qualifying": 1,
-      "fetched": 1,
+      "qualifying": 0,
+      "fetched": 0,
       "search_errors": 0,
       "doc_errors": 0,
       "error_status": 0,
-      "already_seen": 30,
+      "already_seen": 31,
       "pages": 6
     }
   ]
