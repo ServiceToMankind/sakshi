@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T00:00:00Z",
+  "generated_at": "2026-12-29T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 2,
       "district": "Delhi",
       "longest_pending": {
-        "days": 360,
+        "days": 361,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 69,
+      "median_pending_days": 70,
       "pre_chargesheet": 12,
       "state": "DL",
       "total": 53,
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1398,
+        "days": 1399,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1398,
+      "median_pending_days": 1399,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 10,
@@ -144,10 +144,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 454,
+        "days": 455,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 454,
+      "median_pending_days": 455,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -265,10 +265,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 584,
+        "days": 585,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 361,
+      "median_pending_days": 362,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -375,10 +375,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1555,
+        "days": 1556,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 842,
+      "median_pending_days": 843,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -616,6 +616,18 @@
       "total": 3,
       "under_trial": 2,
       "under_trial_pct": 67
+    },
+    {
+      "acquittals": 0,
+      "convictions": 0,
+      "district": "Jaipur",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 2,
+      "state": "RJ",
+      "total": 3,
+      "under_trial": 1,
+      "under_trial_pct": 33
     },
     {
       "acquittals": 0,
@@ -1037,18 +1049,6 @@
       "total": 2,
       "under_trial": 0,
       "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 0,
-      "district": "Jaipur",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 1,
-      "state": "RJ",
-      "total": 2,
-      "under_trial": 1,
-      "under_trial_pct": 50
     },
     {
       "acquittals": 0,

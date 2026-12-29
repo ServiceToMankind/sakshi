@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "trackability": {
-    "total": 600,
+    "total": 601,
     "court_anchored": 158,
-    "rate": 0.2633
+    "rate": 0.2629
   },
   "states_covered": 26,
   "states_total": 36,
@@ -151,7 +151,7 @@
     },
     "RJ": {
       "active_sources": 0,
-      "records": 7,
+      "records": 8,
       "declared_gap": false
     },
     "SK": {

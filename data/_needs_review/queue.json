@@ -447,5 +447,92 @@
       "title": "Penetrative assault on a child — Delhi (2026) — FIR filed",
       "summary": "In December 2026, one person was accused of the penetrative assault on a child in Delhi. An FIR has been filed. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KL",
+      "district": "Unknown",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 354A(1)(I)",
+        "IPC 363",
+        "IPC 506",
+        "POCSO 4(1)",
+        "POCSO 3(A)",
+        "POCSO 8",
+        "POCSO 7",
+        "POCSO 11(IV)",
+        "POCSO 12"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [],
+      "court": {
+        "name": "Kerala High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pocso-quash-decision-to-marry-564307",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-29",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Penetrative assault on a child — Kerala (2026) — on trial",
+      "summary": "In December 2026, one person was accused of the penetrative assault on a child in Kerala. The charges also include kidnapping and criminal intimidation. A weapon was used or a threat was made. The case is under trial. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "UP",
+      "district": "Unspecified",
+      "incident_reported_date": "2026-12-28",
+      "offence_sections": [
+        "BNS 64(2)(J)",
+        "BNS 115(2)",
+        "BNS 351(2)",
+        "BNS 318(2)",
+        "BNS 319(2)",
+        "BNS 302"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "institutional_actions": [
+        "bail_granted"
+      ],
+      "court": {
+        "name": "Allahabad High Court",
+        "next_hearing": null
+      },
+      "title": "Allahabad High Court grants bail in rape and religious conversion case",
+      "summary": "Police registered a case of rape and unlawful religious conversion against one man. The case originated in Uttar Pradesh. During trial proceedings, testimony did not support the prosecution and alleged the complaint was forced. The Allahabad High Court granted bail to the accused man. The trial remains under way.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-bail-rape-conversion-case-bajrang-dal-dictated-fir-564220",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved as the record accurately reflects a specific reported case where the Allahabad High Court granted bail in a rape and conversion prosecution."
+    }
   }
 ]
