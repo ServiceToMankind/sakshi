@@ -1254,6 +1254,12 @@
       "last_seen": "2026-07-19",
       "outcome": "not_a_case"
     },
+    "11bd829231d76643b69db9c6ab4e543802224c1e0285b9abc26cfd76712dbd2d": {
+      "attempts": 0,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "outcome": "staged_pending"
+    },
     "11cd6cefa482b93299dc4c0359f5f64193bdac38d7f555a546351de3c23ead8e": {
       "attempts": 0,
       "first_seen": "2026-07-19",
@@ -6462,6 +6468,12 @@
       "last_seen": "2026-07-15",
       "outcome": "not_a_case"
     },
+    "59d4047fd8367c1d95a43a47b8972bd9b38d2a0614966616c226f0d226b643a3": {
+      "attempts": 0,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "outcome": "not_a_case"
+    },
     "5a1b5fbb390ace7686f681512d3ee4a388cef6b9dcd15ae6d0d10dcd3d5ef969": {
       "attempts": 0,
       "first_seen": "2026-07-27",
@@ -9633,8 +9645,8 @@
     "85cd4efb385f027702ba3b6fa43b356bcc3b98f9e8a4ba0f00f6293ef7611b74": {
       "attempts": 0,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-29",
+      "outcome": "published"
     },
     "85d4acbbcedb88dfb60f6eab94272d7eb078197b76538ab32dc13e8454868145": {
       "attempts": 0,
@@ -11477,6 +11489,12 @@
       "first_seen": "2026-07-15",
       "last_seen": "2026-07-15",
       "outcome": "not_a_case"
+    },
+    "a16e2fa083cd60c7c6d7b0beb5f8f9ed6425a2024c346446cd76152b7888c6d7": {
+      "attempts": 0,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "outcome": "out_of_scope"
     },
     "a17c9eb405babd3590cbcf17e334c79c657e023b7aa0b2f7e1334e18331e15a4": {
       "attempts": 0,
@@ -17901,8 +17919,8 @@
     "fed53143c0c9d6d625fa56450d9bde664c9ea9b840ef6f3a7a712671e8351e21": {
       "attempts": 0,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "outcome": "staged_pending"
+      "last_seen": "2026-12-29",
+      "outcome": "published"
     },
     "fee5b6b9c3d8125a965b396b13b0c8b88406749c353d3a05106658e330c5f1c5": {
       "attempts": 0,
