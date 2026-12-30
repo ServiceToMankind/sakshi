@@ -534,5 +534,88 @@
       "verified": true,
       "verification_note": "Approved as the record accurately reflects a specific reported case where the Allahabad High Court granted bail in a rape and conversion prosecution."
     }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Swaroop Nagar"
+      },
+      "state": "DL",
+      "district": "Delhi",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "sexual_assault",
+      "minor_involved": true,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "institutional_actions": [
+        "arrest_made"
+      ],
+      "court": {
+        "name": "Delhi High Court",
+        "next_hearing": null
+      },
+      "title": "Sexual assault involving a minor — Delhi (2026) — on trial",
+      "summary": "In December 2026, one person was arrested in Delhi for the sexual assault involving a minor. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/prosecutions-failure-to-produce-case-property-leading-to-repeated-court-appearances-of-sexual-offence-survivor-causes-secondary-victimisation-delhi-high-court-564311",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-30",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KL",
+      "district": "Unspecified",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 354A(1)(I)",
+        "IPC 363",
+        "IPC 506",
+        "POCSO 4(1)",
+        "POCSO 3(A)",
+        "POCSO 8",
+        "POCSO 7",
+        "POCSO 11(IV)",
+        "POCSO 12"
+      ],
+      "category": "pocso",
+      "minor_involved": true,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [],
+      "court": {
+        "name": "Kerala High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pocso-quash-decision-to-marry-564307",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-30",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Penetrative assault on a child — Unspecified (2026) — on trial",
+      "summary": "In December 2026, one person was accused of the penetrative assault on a child in Unspecified, Kerala. The charges also include kidnapping and criminal intimidation. A weapon was used or a threat was made. The case is under trial. Identifying details are withheld by law (POCSO s.23)."
+    }
   }
 ]

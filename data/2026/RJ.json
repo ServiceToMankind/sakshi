@@ -7,7 +7,7 @@
       "name": "Jaipur court",
       "next_hearing": null
     },
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Jaipur",
     "first_published": "2026-12-28",
     "id": "SKS-2026-RJ-000007",
@@ -38,7 +38,7 @@
     "accused_count": 2,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Jaipur",
     "first_published": "2026-12-29",
     "id": "SKS-2026-RJ-000008",
@@ -66,9 +66,66 @@
     "verified": true
   },
   {
+    "accused_count": 2,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 29,
+    "district": "Jaipur",
+    "first_published": "2026-12-30",
+    "id": "SKS-2026-RJ-000009",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": true,
+    "offence_sections": [],
+    "sources": [
+      {
+        "publisher": "Namasthe Telangana",
+        "retrieved": "2026-12-30",
+        "source_type": "news_article",
+        "url": "https://www.ntnews.com/news/jaipur-american-couple-arrested-child-exploitation-case-2596641",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "RJ",
+    "status": "FIR_FILED",
+    "summary": "In December 2026, two people were arrested in Jaipur, Rajasthan for the child sexual offence. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Jaipur (2026) — FIR filed",
+    "verified": true
+  },
+  {
+    "accused_count": 2,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 29,
+    "district": "Jaipur",
+    "first_published": "2026-12-30",
+    "id": "SKS-2026-RJ-000010",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": true,
+    "sources": [
+      {
+        "publisher": "Hindu Tamil Thisai",
+        "retrieved": "2026-12-30",
+        "source_type": "news_article",
+        "url": "https://www.hindutamil.in/news/india/thousands-of-videos-found-on-american-couples-mobile-phones",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "RJ",
+    "status": "UNDER_TRIAL",
+    "summary": "In December 2026, two people were arrested in Jaipur, Rajasthan for the child sexual offence. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Jaipur (2026) — on trial",
+    "verified": true
+  },
+  {
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 46,
+    "days_since_reported": 47,
     "district": "Banswara",
     "first_published": "2026-11-14",
     "id": "SKS-2026-RJ-000005",
@@ -101,7 +158,7 @@
       "name": "Supreme Court of India",
       "next_hearing": null
     },
-    "days_since_reported": 58,
+    "days_since_reported": 59,
     "district": "Jodhpur",
     "first_published": "2026-11-25",
     "id": "SKS-2026-RJ-000006",
@@ -135,7 +192,7 @@
     "accused_count": 4,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 78,
+    "days_since_reported": 79,
     "district": "Jaipur",
     "first_published": "2026-10-13",
     "id": "SKS-2026-RJ-000004",
@@ -165,7 +222,7 @@
   {
     "category": "other",
     "confidence": 0.95,
-    "days_since_reported": 115,
+    "days_since_reported": 116,
     "district": "Banswara",
     "first_published": "2026-09-05",
     "id": "SKS-2026-RJ-000002",
@@ -192,7 +249,7 @@
   {
     "category": "pocso",
     "confidence": 0.9,
-    "days_since_reported": 119,
+    "days_since_reported": 120,
     "district": "Kota",
     "first_published": "2026-09-10",
     "id": "SKS-2026-RJ-000003",
@@ -219,7 +276,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 150,
+    "days_since_reported": 151,
     "district": "Unknown",
     "first_published": "2026-08-18",
     "id": "SKS-2026-RJ-000001",

@@ -1,9 +1,45 @@
 [
   {
+    "accused_count": 10,
+    "category": "harassment",
+    "confidence": 0.95,
+    "court": {
+      "name": "Pune Court",
+      "next_hearing": "2027-01-03"
+    },
+    "days_since_reported": 0,
+    "district": "Pune",
+    "first_published": "2026-12-30",
+    "id": "SKS-2026-MH-000022",
+    "incident_reported_date": "2026-12-30",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": false,
+    "offence_sections": [
+      "BNS 74"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-30",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "MH",
+    "status": "FIR_FILED",
+    "summary": "Ten people were accused of committing sexual harassment and disrupting official work during a protest. The incident occurred in Pune district. Police registered a case under Bharatiya Nyaya Sanhita provisions and arrested one political leader. A local court placed the arrested person in police custody until January 3.",
+    "title": "Pune political leader arrested following sexual harassment complaint",
+    "verification_note": "Approved genuine report of arrest under BNS 74 in Pune, consistent with record core details.",
+    "verified": true
+  },
+  {
     "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 15,
+    "days_since_reported": 16,
     "district": "Nagpur",
     "first_published": "2026-12-14",
     "id": "SKS-2026-MH-000017",
@@ -34,7 +70,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 17,
+    "days_since_reported": 18,
     "district": "Thane",
     "first_published": "2026-12-12",
     "id": "SKS-2026-MH-000016",
@@ -63,7 +99,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.9,
-    "days_since_reported": 20,
+    "days_since_reported": 21,
     "district": "Mumbai",
     "first_published": "2026-12-09",
     "id": "SKS-2026-MH-000015",
@@ -96,7 +132,7 @@
       "name": "Special Sessions Court, Kalyan",
       "next_hearing": null
     },
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Thane",
     "first_published": "2026-12-17",
     "id": "SKS-2026-MH-000018",
@@ -131,7 +167,7 @@
     "court": {
       "name": "Bombay High Court"
     },
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Ahmednagar",
     "first_published": "2026-12-23",
     "id": "SKS-2026-MH-000019",
@@ -164,7 +200,7 @@
       "name": "Bombay High Court",
       "next_hearing": null
     },
-    "days_since_reported": 28,
+    "days_since_reported": 29,
     "district": "Ahilyanagar",
     "first_published": "2026-12-23",
     "id": "SKS-2026-MH-000020",
@@ -192,9 +228,46 @@
   },
   {
     "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Bombay High Court",
+      "next_hearing": null
+    },
+    "days_since_reported": 29,
+    "district": "Yavatmal",
+    "first_published": "2026-12-30",
+    "id": "SKS-2026-MH-000021",
+    "incident_reported_date": "2026-12",
+    "institutional_actions": [
+      "arrest_made",
+      "convicted",
+      "appeal_filed"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO 5"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-30",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/bombay-high-court-upholds-life-sentence-handed-down-to-man-for-raping-impregnating-12-year-old-granddaughter-maharashtra-yavatmal-101798604861164.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "MH",
+    "status": "CONVICTED",
+    "summary": "In December 2026, one person was arrested in Yavatmal, Maharashtra for the child sexual offence. The accused was convicted. An appeal against the verdict has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Yavatmal (2026) — convicted",
+    "verified": true
+  },
+  {
+    "accused_count": 1,
     "category": "rape",
     "confidence": 0.95,
-    "days_since_reported": 31,
+    "days_since_reported": 32,
     "district": "Mumbai",
     "first_published": "2026-11-28",
     "id": "SKS-2026-MH-000014",
@@ -225,7 +298,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 32,
+    "days_since_reported": 33,
     "district": "Nagpur",
     "first_published": "2026-11-27",
     "id": "SKS-2026-MH-000013",
@@ -254,7 +327,7 @@
     "accused_count": 1,
     "category": "harassment",
     "confidence": 0.95,
-    "days_since_reported": 46,
+    "days_since_reported": 47,
     "district": "Mumbai",
     "first_published": "2026-11-13",
     "id": "SKS-2026-MH-000010",
@@ -285,7 +358,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 47,
+    "days_since_reported": 48,
     "district": "Palghar",
     "first_published": "2026-11-12",
     "id": "SKS-2026-MH-000009",
@@ -320,7 +393,7 @@
       "name": "Chester Crown Court",
       "next_hearing": null
     },
-    "days_since_reported": 58,
+    "days_since_reported": 59,
     "district": "Mumbai",
     "first_published": "2026-11-14",
     "id": "SKS-2026-MH-000011",
@@ -352,7 +425,7 @@
     "accused_count": 4,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 58,
+    "days_since_reported": 59,
     "district": "Thane",
     "first_published": "2026-11-22",
     "id": "SKS-2026-MH-000012",
@@ -387,7 +460,7 @@
       "name": "Malegaon Court",
       "next_hearing": null
     },
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "Nashik",
     "first_published": "2026-10-17",
     "id": "SKS-2026-MH-000007",
@@ -418,7 +491,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 89,
+    "days_since_reported": 90,
     "district": "Nagpur",
     "first_published": "2026-10-18",
     "id": "SKS-2026-MH-000008",
@@ -447,7 +520,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.95,
-    "days_since_reported": 107,
+    "days_since_reported": 108,
     "district": "Mumbai",
     "first_published": "2026-09-13",
     "id": "SKS-2026-MH-000005",
@@ -477,7 +550,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 119,
+    "days_since_reported": 120,
     "district": "Unknown",
     "first_published": "2026-09-25",
     "id": "SKS-2026-MH-000006",
@@ -506,7 +579,7 @@
     "accused_count": 1,
     "category": "sexual_assault",
     "confidence": 0.9,
-    "days_since_reported": 130,
+    "days_since_reported": 131,
     "district": "Mumbai",
     "first_published": "2026-08-21",
     "id": "SKS-2026-MH-000003",
@@ -535,7 +608,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 150,
+    "days_since_reported": 151,
     "district": "Nagpur",
     "first_published": "2026-08-20",
     "id": "SKS-2026-MH-000001",
@@ -563,7 +636,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 150,
+    "days_since_reported": 151,
     "district": "Pune",
     "first_published": "2026-08-20",
     "id": "SKS-2026-MH-000002",
@@ -591,7 +664,7 @@
     "accused_count": 1,
     "category": "pocso",
     "confidence": 0.95,
-    "days_since_reported": 150,
+    "days_since_reported": 151,
     "district": "Thane",
     "first_published": "2026-08-29",
     "id": "SKS-2026-MH-000004",
