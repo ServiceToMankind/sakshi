@@ -8,7 +8,7 @@
       "name": "Delhi High Court",
       "next_hearing": null
     },
-    "days_since_reported": 2008,
+    "days_since_reported": 2009,
     "district": "South-East",
     "fir_ref": {
       "number": "358/2021",
@@ -65,7 +65,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 2099,
+    "days_since_reported": 2100,
     "district": "Outer District",
     "fir_ref": {
       "number": "129/2021",
@@ -109,7 +109,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 2130,
+    "days_since_reported": 2131,
     "district": "North West",
     "fir_ref": {
       "number": "122/2021",
@@ -164,7 +164,7 @@
       "name": "High Court of Delhi",
       "next_hearing": null
     },
-    "days_since_reported": 2160,
+    "days_since_reported": 2161,
     "district": "West",
     "fir_ref": {
       "number": "626/2021",
@@ -194,5 +194,41 @@
     "title": "Delhi High Court quashes rape FIR following settlement",
     "verification_note": "Approved as the Delhi High Court order confirming the quashing of FIR No. 626/2021 under IPC 376/406/506 matches the candidate record details.",
     "verified": true
+  },
+  {
+    "accused_count": 7,
+    "category": "pocso",
+    "confidence": 0.95,
+    "court": {
+      "name": "Fast Track Special Court (POCSO), Dwarka Courts",
+      "next_hearing": null
+    },
+    "days_since_reported": 2190,
+    "district": "South West Delhi",
+    "first_published": "2026-12-31",
+    "id": "SKS-2021-DL-000005",
+    "incident_reported_date": "2021-01",
+    "institutional_actions": [
+      "convicted"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Hindustan Times",
+        "retrieved": "2026-12-31",
+        "source_type": "news_article",
+        "url": "https://www.hindustantimes.com/india-news/7-convicted-for-kidnapping-sexually-exploiting-12-year-old-girl-in-delhi-101798639675848.html",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "DL",
+    "status": "CONVICTED",
+    "summary": "In January 2021, seven people were accused of the child sexual offence in South West Delhi, Delhi. A weapon was used or a threat was made. The accused were convicted. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — South West Delhi (2021) — convicted",
+    "verified": true,
+    "weapon_or_threat": true
   }
 ]
