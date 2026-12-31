@@ -617,5 +617,77 @@
       "title": "Penetrative assault on a child — Unspecified (2026) — on trial",
       "summary": "In December 2026, one person was accused of the penetrative assault on a child in Unspecified, Kerala. The charges also include kidnapping and criminal intimidation. A weapon was used or a threat was made. The case is under trial. Identifying details are withheld by law (POCSO s.23)."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "DL",
+      "district": "Delhi",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "sexual_assault",
+      "minor_involved": true,
+      "status": "APPEAL_PENDING",
+      "institutional_actions": [
+        "appeal_filed"
+      ],
+      "court": {
+        "name": "Delhi High Court",
+        "next_hearing": null
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/compensation-to-sexual-assault-survivors-must-be-disbursed-in-phases-to-safeguard-their-future-needs-delhi-high-court-564387",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-31",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true,
+      "title": "Sexual assault involving a minor — Delhi (2026) — appeal pending",
+      "summary": "In December 2026, a case of sexual assault involving a minor was registered in Delhi. An appeal is pending. Identifying details are withheld by law (POCSO s.23)."
+    }
+  },
+  {
+    "reasons": [
+      "possible_child_case"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Swaroop Nagar"
+      },
+      "state": "DL",
+      "district": "Delhi",
+      "incident_reported_date": "2026-12",
+      "offence_sections": [],
+      "category": "sexual_assault",
+      "minor_involved": true,
+      "status": "UNDER_TRIAL",
+      "accused_count": 1,
+      "institutional_actions": [
+        "arrest_made"
+      ],
+      "court": {
+        "name": "Delhi High Court",
+        "next_hearing": null
+      },
+      "title": "Sexual assault involving a minor — Delhi (2026) — on trial",
+      "summary": "In December 2026, one person was arrested in Delhi for the sexual assault involving a minor. The case is under trial. Identifying details are withheld by law (POCSO s.23).",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/prosecutions-failure-to-produce-case-property-leading-to-repeated-court-appearances-of-sexual-offence-survivor-causes-secondary-victimisation-delhi-high-court-564311",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2026-12-31",
+          "url_carries_identifying_slug": true
+        }
+      ],
+      "verified": true
+    }
   }
 ]
