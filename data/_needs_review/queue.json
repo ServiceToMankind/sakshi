@@ -689,5 +689,48 @@
       ],
       "verified": true
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "fir_ref": {
+        "station": "Kotwali Bikapur"
+      },
+      "state": "UP",
+      "district": "Ayodhya",
+      "incident_reported_date": "2026-12-31",
+      "offence_sections": [
+        "BNS 64(1)",
+        "BNS 352",
+        "BNS 351(3)"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "FIR_FILED",
+      "accused_count": 1,
+      "weapon_or_threat": true,
+      "institutional_actions": [
+        "bail_granted"
+      ],
+      "court": {
+        "name": "Allahabad High Court",
+        "next_hearing": null
+      },
+      "title": "Allahabad High Court declines to dismiss rape FIR in Ayodhya",
+      "summary": "One man was accused of committing sexual assault and issuing death threats in Ayodhya. Police registered an FIR following the report. The High Court declined to dismiss the criminal case against the accused. The court directed police not to arrest the man until they file their investigation report. The investigation into the case is currently under way.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-mala-fides-plea-quash-rape-fir-564469",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2027-01-01"
+        }
+      ],
+      "verified": true,
+      "verification_note": "Approved genuine reported rape case involving proceedings before the Allahabad High Court refusing to quash an FIR registered in Ayodhya."
+    }
   }
 ]
