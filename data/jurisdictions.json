@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T00:00:00Z",
+  "generated_at": "2027-01-01T00:00:00Z",
   "jurisdictions": [
     {
       "acquittals": 3,
       "convictions": 2,
       "district": "Delhi",
       "longest_pending": {
-        "days": 363,
+        "days": 364,
         "id": "SKS-2026-DL-000066"
       },
-      "median_pending_days": 72,
+      "median_pending_days": 73,
       "pre_chargesheet": 12,
       "state": "DL",
       "total": 53,
@@ -17,14 +17,14 @@
       "under_trial_pct": 42
     },
     {
-      "acquittals": 0,
+      "acquittals": 1,
       "convictions": 3,
       "district": "Hyderabad",
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 14,
       "state": "TG",
-      "total": 26,
+      "total": 27,
       "under_trial": 4,
       "under_trial_pct": 15
     },
@@ -69,10 +69,10 @@
       "convictions": 0,
       "district": "South Delhi",
       "longest_pending": {
-        "days": 1401,
+        "days": 1402,
         "id": "SKS-2023-DL-000007"
       },
-      "median_pending_days": 1401,
+      "median_pending_days": 1402,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 10,
@@ -144,10 +144,10 @@
       "convictions": 3,
       "district": "Tiruvannamalai",
       "longest_pending": {
-        "days": 457,
+        "days": 458,
         "id": "SKS-2025-TN-000001"
       },
-      "median_pending_days": 457,
+      "median_pending_days": 458,
       "state": "TN",
       "total": 7,
       "under_trial": 1,
@@ -265,10 +265,10 @@
       "convictions": 0,
       "district": "East",
       "longest_pending": {
-        "days": 587,
+        "days": 588,
         "id": "SKS-2025-DL-000002"
       },
-      "median_pending_days": 364,
+      "median_pending_days": 365,
       "pre_chargesheet": 2,
       "state": "DL",
       "total": 5,
@@ -322,6 +322,18 @@
       "total": 5,
       "under_trial": 1,
       "under_trial_pct": 20
+    },
+    {
+      "acquittals": 0,
+      "convictions": 1,
+      "district": "Thane",
+      "longest_pending": null,
+      "median_pending_days": null,
+      "pre_chargesheet": 3,
+      "state": "MH",
+      "total": 5,
+      "under_trial": 0,
+      "under_trial_pct": 0
     },
     {
       "acquittals": 0,
@@ -399,10 +411,10 @@
       "convictions": 1,
       "district": "South West",
       "longest_pending": {
-        "days": 1558,
+        "days": 1559,
         "id": "SKS-2022-DL-000001"
       },
-      "median_pending_days": 845,
+      "median_pending_days": 846,
       "state": "DL",
       "total": 4,
       "under_trial": 3,
@@ -437,18 +449,6 @@
       "longest_pending": null,
       "median_pending_days": null,
       "pre_chargesheet": 4,
-      "state": "MH",
-      "total": 4,
-      "under_trial": 0,
-      "under_trial_pct": 0
-    },
-    {
-      "acquittals": 0,
-      "convictions": 1,
-      "district": "Thane",
-      "longest_pending": null,
-      "median_pending_days": null,
-      "pre_chargesheet": 2,
       "state": "MH",
       "total": 4,
       "under_trial": 0,
