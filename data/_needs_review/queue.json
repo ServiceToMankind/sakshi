@@ -732,5 +732,46 @@
       "verified": true,
       "verification_note": "Approved genuine reported rape case involving proceedings before the Allahabad High Court refusing to quash an FIR registered in Ayodhya."
     }
+  },
+  {
+    "reasons": [
+      "live_blog_only"
+    ],
+    "record": {
+      "state": "KA",
+      "district": "Ramanagara",
+      "offence_sections": [
+        "IPC 376",
+        "IPC 420",
+        "IPC 114",
+        "IPC 201",
+        "IPC 120B"
+      ],
+      "category": "rape",
+      "minor_involved": false,
+      "status": "UNDER_TRIAL",
+      "accused_count": 6,
+      "institutional_actions": [
+        "chargesheet_filed"
+      ],
+      "court": {
+        "name": "III Additional District and Sessions Judge, Ramanagara",
+        "next_hearing": "2027-02-02"
+      },
+      "title": "Karnataka court summons CID official over missing rape accused",
+      "summary": "A self-styled godman was charged with rape and related offences involving disciples. Six people were accused in the case. The case is registered in Ramanagara district. Police filed a chargesheet, but the primary accused remains absconding. The court summoned a senior investigation officer to explain why the accused has not been produced.",
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://www.livelaw.in/news-updates/sessions-court-directs-cid-sp-remain-present-court-securing-presence-swamy-nityananda-564576",
+          "publisher": "LiveLaw",
+          "source_type": "legal_press",
+          "retrieved": "2027-01-02"
+        }
+      ],
+      "incident_reported_date": "2027-01-02",
+      "verified": true,
+      "verification_note": "The core details regarding the rape prosecution, court, location, and applicable IPC provisions align with the source report."
+    }
   }
 ]

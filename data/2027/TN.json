@@ -1,0 +1,33 @@
+[
+  {
+    "accused_count": 1,
+    "category": "pocso",
+    "confidence": 0.95,
+    "days_since_reported": 1,
+    "district": "Tirunelveli",
+    "first_published": "2027-01-02",
+    "id": "SKS-2027-TN-000001",
+    "incident_reported_date": "2027-01",
+    "institutional_actions": [
+      "arrest_made"
+    ],
+    "minor_involved": true,
+    "offence_sections": [
+      "POCSO"
+    ],
+    "sources": [
+      {
+        "publisher": "Daily Thanthi",
+        "retrieved": "2027-01-02",
+        "source_type": "news_article",
+        "url": "https://www.dailythanthi.com/news/tamilnadu/tirunelveli-sexual-harassment-of-a-schoolgirl-young-man-arrested-under-pocso-act",
+        "url_carries_identifying_slug": true
+      }
+    ],
+    "state": "TN",
+    "status": "FIR_FILED",
+    "summary": "In January 2027, one person was arrested in Tirunelveli, Tamil Nadu for the child sexual offence. An FIR has been filed. Identifying details are withheld by law (POCSO s.23).",
+    "title": "Child sexual offence — Tirunelveli (2027) — FIR filed",
+    "verified": true
+  }
+]
