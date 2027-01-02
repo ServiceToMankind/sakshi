@@ -9330,6 +9330,12 @@
       "last_seen": "2026-07-24",
       "outcome": "not_a_case"
     },
+    "806a5b5f7b7719eb0af63bd0bc83d9f8d14bca83b67e5ebf3c84a00bb2f26d7b": {
+      "attempts": 0,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "outcome": "staged_pending"
+    },
     "806b7c1777c3a8cc914c07c10e8d29abad36c9f2fdb641c8946bcd1ba35e391b": {
       "attempts": 0,
       "first_seen": "2026-07-30",
@@ -10791,8 +10797,8 @@
     "95040fb1a5edc4b84fdf240f730283abc4ab5b0d3b5d2976b845582a5b619c07": {
       "attempts": 0,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "outcome": "staged_pending"
+      "last_seen": "2027-01-02",
+      "outcome": "published"
     },
     "950c2ada8c23f67fce6e7e4ef9e11c79616fc4698338de0e53c05ef442f37d60": {
       "attempts": 0,
@@ -14769,8 +14775,8 @@
     "d1490fc0d5d14edc6a8b58b25e1623a6494dfaa1c6fd62240dba099bea6fc3d7": {
       "attempts": 0,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "outcome": "staged_pending"
+      "last_seen": "2027-01-02",
+      "outcome": "published"
     },
     "d1898c4e1f5baf725df84d607d2006b94af78f5a7ac8636f3aaf60c7cfaeac6c": {
       "attempts": 0,
